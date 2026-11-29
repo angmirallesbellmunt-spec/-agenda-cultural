@@ -1,101 +1,6 @@
 {
-  "generated_at": "2026-11-28T13:10:42.476405+00:00",
+  "generated_at": "2026-11-29T13:31:04.857418+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-b377db94dab3",
-      "title": "EL CERCLE: cultura de club i música electrònica",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/EL-CERCLE_Premsa_Sessio03.jpg",
-      "municipality": "Olot",
-      "venue": "Club Stromboli",
-      "category": null,
-      "description": "El Cercle arriba a la tercera sessió de la temporada amb una nova tarda de música electrònica al Club Stromboli, amb el pd garrotxí Aldix, un apassionat de l’electro i el techno en constant recerca de sons nous, i B-Frank a la cabina que, amb més de vint anys de trajectòria, es manté fidel al techno més contundent i l’ underground . Després del seu pas pel Cercle durant la primera temporada, torna amb una sessió més hipnòtica, profunda i progressiva, sense perdre la força que caracteritza el seu so. Organitza: EL CERCLE",
-      "url": "https://www.olotcultura.cat/agenda/acte/el-cercle-cultura-de-club-i-musica-electronica-4/",
-      "source": "Olot Cultura",
-      "date_start": "2026-11-28",
-      "date_end": "2026-11-28",
-      "sessions": [
-        {
-          "date": "2026-11-28",
-          "time": "20:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-7a4fd8f27968",
-      "title": "Matèria Reservada",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Materia-reservada.jpg",
-      "municipality": "Olot",
-      "venue": "Orfeó Popular Olotí",
-      "category": null,
-      "description": "Tot el que succeeix a Matèria Reservada són fets reals que van tenir lloc a Londres els anys 1960 i 1961. La pregunta que planteja l’obra és, sens dubte: quin paper podem representar els anomenats “ciutadans normals i corrents”, els que només viuen i subsisteixen en aquesta societat que han construït i en la que el més important és el poder? Només es pot pensar que per l’ésser humà no hi hauria d’haver res impossible i no té per què resignar-se a la realitat en la qual vivim. Direcció: Jaime Blanch Ajudant de direcció: Tat Soler Repartiment: Fina Carré, Joan Carré, Andreu Planella, Anna Martí, Abril Solé, Sandra Vilarassa, Miquel Bosch. Llums i so: putxy, Blai Llagostera i Lluc Peracaula. Cartell: Ramon Almeda Organitza: Orfeó Popular Olotí",
-      "url": "https://www.olotcultura.cat/agenda/acte/materia-reservada-3/",
-      "source": "Olot Cultura",
-      "date_start": "2026-11-28",
-      "date_end": "2026-11-28",
-      "sessions": [
-        {
-          "date": "2026-11-28",
-          "time": "19:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-1696377b7688",
-      "title": "Tarda Solidària a favor de La Marató de TV3",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/10/Marato-2026-esbart.jpg",
-      "municipality": "Olot",
-      "venue": "Casa Cultural d’Andalusia",
-      "category": null,
-      "description": "L’Esbart Olot i la Casa Cultural d’Andalusia de la Garrotxa organitzen la dotzena edició de la Tarda Solidària a favor de La Marató de TV3. La jornada reunirà deu grups de dansa, que actuaran amb l’objectiu de col·laborar amb La Marató. Organitzen: Esbart Olot i Casa Cultural d’Andalusia de la Garrotxa.",
-      "url": "https://www.olotcultura.cat/agenda/acte/tarda-solidaria-a-favor-de-la-marato-de-tv3-2/",
-      "source": "Olot Cultura",
-      "date_start": "2026-11-28",
-      "date_end": "2026-11-28",
-      "sessions": [
-        {
-          "date": "2026-11-28",
-          "time": "17:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-280b3b7a803f",
-      "title": "“Entre pedra i pedra”, de Manu vb Tintoré",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/Manu-Tintoree_agenda-web.jpg",
-      "municipality": "Olot",
-      "venue": "L’Àmbit – Espai d’Art",
-      "category": null,
-      "description": null,
-      "url": "https://www.olotcultura.cat/agenda/acte/entre-pedra-i-pedra-de-manu-vb-tintore/",
-      "source": "Olot Cultura",
-      "date_start": "2026-11-28",
-      "date_end": "2026-11-28",
-      "sessions": [
-        {
-          "date": "2026-11-28",
-          "time": "20:30"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-ea603b187524",
-      "title": "“Jean Valjean”, de Éric Besnard",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/10/Jean-Valjean.jpg",
-      "municipality": "Olot",
-      "venue": "Espai Cràter",
-      "category": null,
-      "description": "L’any 1815, Jean Valjean surt del presidi després de dinou anys de condemna i es troba destrossat i rebutjat per tothom. Sense rumb i sense que ningú vulgui acollir-lo, acaba trobant refugi a casa d’un home d’Església, que viu amb la seva germana i la seva serventa. Davant d’aquest gest inesperat de bondat, Jean Valjean dubta i, durant aquella nit decisiva, haurà de decidir quin camí vol seguir i en quin tipus d’home vol convertir-se. La Direcció General d’Afers Religiosos (DGAR) organitza la Mostra de Cinema Espiritual de Catalunya , un certamen cinematogràfic anual que té com a objectius posar en valor l’espiritualitat a través del cinema, fer visibles les diferents manifestacions religioses i contribuir al diàleg interreligiós i la cohesió social. Organitza: Direcció General d’Afers Religiosos (DGAR) i Espai Cràter",
-      "url": "https://www.olotcultura.cat/agenda/acte/jean-valjean-de-eric-besnard/",
-      "source": "Olot Cultura",
-      "date_start": "2026-11-28",
-      "date_end": "2026-11-28",
-      "sessions": [
-        {
-          "date": "2026-11-28",
-          "time": "18:00"
-        }
-      ]
-    },
     {
       "id": "Cultura Banyoles-03fb4aa36250",
       "title": "Cor de cambra Noctes",
@@ -112,25 +17,6 @@
         {
           "date": "2026-11-29",
           "time": "18:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-feda5ac35a43",
-      "title": "Joc de cadires",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/10/joc-de-cadires_agenda-web.jpg",
-      "municipality": "Olot",
-      "venue": "Parc Miquel Martí i Pol",
-      "category": null,
-      "description": "Una família s’asseu a taula. Cadascú ocupa la seva cadira i el seu lloc, com s’ha fet sempre. I ningú es pregunta qui li va assignar aquest lloc ni perquè, com passa amb les coses que simplement són “així”. Però què passaria si un dia algú s’asseu en un lloc diferent al que li toca? Un espectacle que explora els límits de les nostres cadires precisament, com això mateix, com un joc. Un intercanvi de punts de vista que ens porten irremeiablement a experimentar una de les capacitats humanes més importants per comprendre el món i a qui ens envolta: l’empatia. Organitza: Associació de Veïns del barri de Sant Cristòfol i Mas Bernat i Olot Cultura",
-      "url": "https://www.olotcultura.cat/agenda/acte/joc-de-cadires/",
-      "source": "Olot Cultura",
-      "date_start": "2026-11-29",
-      "date_end": "2026-11-29",
-      "sessions": [
-        {
-          "date": "2026-11-29",
-          "time": "12:00"
         }
       ]
     },
@@ -558,7 +444,7 @@
       "image": "https://cultura.banyoles.cat/img/image/fotos/9884.png?w=1500&aoe=1&q=80&h=1000&zc=1&f=png",
       "municipality": "Banyoles",
       "venue": null,
-      "category": "Teatre i dansa",
+      "category": "Biblioteca",
       "description": "Taller de papiroflèxia per a la creació i decoració d’insectes i altres invertebrats fets amb papiroflèxia. A càrrec de Vidalfont Paper. Organitza: Museu Darder de Banyoles, Ajuntament de Banyoles. Amb el suport de: Diputació de Girona, Generalitat de Catalunya. Departament de Cultura.",
       "url": "https://cultura.banyoles.cat/ca/programacio/c/34169-pleguem-cuques.html",
       "source": "Cultura Banyoles",
@@ -1499,13 +1385,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 70,
-      "events_published": 70,
+      "events_found": 64,
+      "events_published": 64,
       "rejected_no_valid_image": 0,
-      "with_image": 70,
-      "with_sessions": 70,
-      "with_venue": 70,
-      "with_municipality": 70
+      "with_image": 64,
+      "with_sessions": 64,
+      "with_venue": 64,
+      "with_municipality": 64
     },
     {
       "connector": "connectors.celra",
