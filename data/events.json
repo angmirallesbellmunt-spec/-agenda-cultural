@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:46:42.593924+00:00",
+  "generated_at": "2026-12-03T03:58:45.508048+00:00",
   "events": [
     {
       "id": "Olot Cultura-80a5bfa247dc",
@@ -17,6 +17,25 @@
         {
           "date": "2026-12-04",
           "time": "21:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-cbf5ca8d075c",
+      "title": "Mostra de maquetes “Racons i edificis de les Planes d’Hostoles”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/albert-mares_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Hospital d’Olot i comarcal de la Garrotxa",
+      "category": null,
+      "description": "L’exposició Racons i edificis de les Planes d’Hostoles és una mostra de maquetes d’Albert Marés que recrea diferents espais i edificis del seu poble. Aquesta iniciativa té també una vessant solidària, ja que neix de la voluntat d’agrair l’acompanyament i l’atenció rebuts durant el procés de malaltia de la seva dona a l’Hospital d’Olot i de contribuir a la tasca de la Fundació Oncolliga. La inauguració de la mostra es farà el 4 de desembre al vestíbul de l’Hospital. Organitza: Fundació Hospital d’Olot i Comarcal de la Garrotxa",
+      "url": "https://www.olotcultura.cat/agenda/acte/mostra-de-maquetes-racons-i-edificis-de-les-planes-dhostoles/",
+      "source": "Olot Cultura",
+      "date_start": "2026-12-04",
+      "date_end": "2026-12-04",
+      "sessions": [
+        {
+          "date": "2026-12-04",
+          "time": null
         }
       ]
     },
@@ -477,6 +496,25 @@
       ]
     },
     {
+      "id": "Olot Cultura-b05da36b84af",
+      "title": "Xerrada explicativa del procés de creació comunitària “Qui cura la Quikura?”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/quicura-la-quikura.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Olot Cultura obre una nova convocatòria per formar part d’un procés de creació comunitària que enguany gira al voltant d’una pregunta essencial: qui cura la Quikura? Aquest projecte pren com a punt de partida la figura simbòlica de la Quikura per representar totes aquelles persones que dediquen gran part de la seva vida a cuidar els altres. Conduït per l’actriu i pedagoga teatral Sílvia de la Rosa, el taller s’adreça tant a persones cuidadores (familiars o professionals) com a qualsevol persona interessada a explorar aquesta realitat, sense necessitat de tenir experiència prèvia en teatre. Les sessions es duran a terme tots els dimecres de febrer a maig del 2027, de 10 a 12 h, al Teatre Principal d’Olot. Culminarà amb la creació col·lectiva d’una peça teatral que s’estrenarà de manera oberta al públic el maig, al Teatre Principal d’Olot. La participació en el projecte té un preu de 10 euros i les inscripcions es poden fer a través del correu laboractori@olot.cat . Per tal de conèixer el projecte amb més profunditat, resoldre dubtes sobre el funcionament del taller i acabar de decidir si formar-ne part, s’ha programat una xerrada de presentació oberta a tothom al Teatre Principal d’Olot. MÉS INFORMACIÓ SOBRE EL PROJECTE",
+      "url": "https://www.olotcultura.cat/agenda/acte/xerrada-explicativa-del-proces-de-creacio-comunitaria-qui-cura-la-quikura/",
+      "source": "Olot Cultura",
+      "date_start": "2026-12-16",
+      "date_end": "2026-12-16",
+      "sessions": [
+        {
+          "date": "2026-12-16",
+          "time": "11:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-770ca688c27b",
       "title": "Arts Simfònica Jove",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/07/12-19-concert-de-nadal-agenda-web.jpg",
@@ -572,6 +610,25 @@
       ]
     },
     {
+      "id": "Olot Cultura-151f6247af5a",
+      "title": "Taller: “És Nadal i falta el teu nom”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/es-nadal-i-falta-el-teu-nom_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Hospital d’Olot i comarcal de la Garrotxa",
+      "category": null,
+      "description": "Un espai per compartir i adquirir recursos per poder afrontar aquestes festes quan estem en dol. A càrrec de Berta Galindo, psicooncòloga de la Fundació Oncolliga Girona i amb la participació de diversos testimonis. La sessió es durà a terme a l’Espai Comunitari de consultes externes de l’Hospital d’Olot. Organitza: Fundació Oncolliga i Fundació Hospital d’Olot i Comarcal de la Garrotxa",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-es-nadal-i-falta-el-teu-nom/",
+      "source": "Olot Cultura",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-18",
+      "sessions": [
+        {
+          "date": "2026-12-18",
+          "time": "18:30"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-25f9640e7af5",
       "title": "“Retrats amb intenció”",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Retrats-amb-intencio-Pol-Serra.jpg",
@@ -663,6 +720,25 @@
         {
           "date": "2026-12-19",
           "time": "12:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-d073154b7486",
+      "title": "Cobla Bisbal Jove",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/bisbal-jove_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "De la mà de la Cobla Bisbal Jove neix el projecte Funk & Cobla, el qual fusiona l’estil de la música funk amb les sonoritats i instruments característics de la cobla. Així doncs, aquesta formació ens ofereix un repertori que recupera els clàssics del funk de Stevie Wonder, James Brown, The Jackson 5, Amy Winehouse, Earth Wind & Fire, etc., combinats amb sardanes versionades al més pur estil funk, a més d’alguns temes propis composts per membres interns de la Cobla Bisbal Jove. És una mescla de sonoritats que segur que no us deixarà indiferents! Organitza: Cobla Bisbal Jove amb la col·laboració de la Diputació de Girona",
+      "url": "https://www.olotcultura.cat/agenda/acte/cobla-bisbal-jove/",
+      "source": "Olot Cultura",
+      "date_start": "2026-12-20",
+      "date_end": "2026-12-20",
+      "sessions": [
+        {
+          "date": "2026-12-20",
+          "time": "18:00"
         }
       ]
     },
@@ -1309,13 +1385,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 62,
-      "events_published": 62,
+      "events_found": 66,
+      "events_published": 66,
       "rejected_no_valid_image": 0,
-      "with_image": 62,
-      "with_sessions": 62,
-      "with_venue": 62,
-      "with_municipality": 62
+      "with_image": 66,
+      "with_sessions": 66,
+      "with_venue": 66,
+      "with_municipality": 66
     },
     {
       "connector": "connectors.celra",
