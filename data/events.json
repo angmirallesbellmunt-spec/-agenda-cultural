@@ -1,120 +1,6 @@
 {
-  "generated_at": "2026-12-04T05:21:37.196101+00:00",
+  "generated_at": "2026-12-05T13:32:02.880950+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-80a5bfa247dc",
-      "title": "Magmàtica: Nit d’electrònica i poesia",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/10/magmatica_nit-delectronica-i-poesia_web.jpg",
-      "municipality": "Olot",
-      "venue": "Sala El Torín",
-      "category": null,
-      "description": "Una nit en què poesia, música electrònica, experimentació sonora, visuals i performance es troben i avancen de la paraula fins a la pista de ball. La vetllada començarà amb Estiliterârilliure : un micro obert multidisciplinari (poesia, música, reflexions, dansa, teatre, clown,..) per donar veu als artistes del territori, i també hi haurà un taller de creació de samarretes de Magmàtica inspirades en versos de Mercè Bayona . A continuació, Konvent Klub , el projecte de clubbing del col·lectiu Konvent, transformarà l’espai en una experiència sonora, visual i col·lectiva. Hi participaran Valentina Risi «Coconauta» (DJ set), 1ldu (live set), les VJ Marta Lofi i Elsa Guerra i la poeta Raquel Santanera , que desplegarà la paraula poètica enmig de la sessió. Organitza: Magmàtica",
-      "url": "https://www.olotcultura.cat/agenda/acte/magmatica-nit-delectronica-i-poesia/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-04",
-      "date_end": "2026-12-04",
-      "sessions": [
-        {
-          "date": "2026-12-04",
-          "time": "21:30"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-cbf5ca8d075c",
-      "title": "Mostra de maquetes “Racons i edificis de les Planes d’Hostoles”",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/albert-mares_blog.jpg",
-      "municipality": "Olot",
-      "venue": "Hospital d’Olot i comarcal de la Garrotxa",
-      "category": null,
-      "description": "L’exposició Racons i edificis de les Planes d’Hostoles és una mostra de maquetes d’Albert Marés que recrea diferents espais i edificis del seu poble. Aquesta iniciativa té també una vessant solidària, ja que neix de la voluntat d’agrair l’acompanyament i l’atenció rebuts durant el procés de malaltia de la seva dona a l’Hospital d’Olot i de contribuir a la tasca de la Fundació Oncolliga. La inauguració de la mostra es farà el 4 de desembre al vestíbul de l’Hospital. Organitza: Fundació Hospital d’Olot i Comarcal de la Garrotxa",
-      "url": "https://www.olotcultura.cat/agenda/acte/mostra-de-maquetes-racons-i-edificis-de-les-planes-dhostoles/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-04",
-      "date_end": "2026-12-04",
-      "sessions": [
-        {
-          "date": "2026-12-04",
-          "time": null
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-63dc627f2a87",
-      "title": "Tarta Relena",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/07/12-04-Tarta-Relena-agenda-web.jpg",
-      "municipality": "Olot",
-      "venue": "Teatre Principal d’Olot",
-      "category": null,
-      "description": "Música i lletres que plasmen la tensió i el misteri del que no comprenem Tarta Relena presenta un nou disc que flirteja amb les nocions del pensament tràgic: diversos personatges que es troben davant conseqüències imparables, conegudes i desconegudes alhora. Una mescla conceptual d’allò que el destí ens té preparat, la nostra set de coneixement i la incapacitat per integrar versions futures de nosaltres mateixos. Tarta Relena neix el 2016 per part de dues cantants que exploren a cappella diferents estils de músiques vocals, amb l’àrea geogràfica del Mediterrani com a context de referència. El repertori que canten va des de músiques tradicionals fins a cançons d’autor, amb l’experimentació com a bandera i la combinació de tècniques vocals com a motor creatiu, sense por d’estirar els límits d’allò sacre i profà. Als arranjaments de Tarta Relena hi conviuen els timbres tan diferents de les dues veus i el so sintètic d’instruments i samples electrònics. Sempre buscant la complexitat en la senzillesa i la màxima expressió amb els mínims d’elements. Música: Marta Torrella i Helena Ros",
-      "url": "https://www.olotcultura.cat/agenda/acte/tarta-relena/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-04",
-      "date_end": "2026-12-04",
-      "sessions": [
-        {
-          "date": "2026-12-04",
-          "time": "20:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-c00e59bac12e",
-      "title": "“Aixopluc”",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/expo-ceramica-eme_agenda.jpg",
-      "municipality": "Olot",
-      "venue": "Biblioteca Marià Vayreda",
-      "category": null,
-      "description": "HORARI D'OBERTURA: De dilluns a dissabte de 9.30 a 13.30 i de 16 a 20 h / Durant les vacances escolars, dissabtes tancat",
-      "url": "https://www.olotcultura.cat/agenda/acte/aixopluc/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-04",
-      "date_end": "2026-12-04",
-      "sessions": [
-        {
-          "date": "2026-12-04",
-          "time": "20:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-18a36f844b50",
-      "title": "Tocs de flabiol: quarta trobada de flabiolaires d’Olot i la Garrotxa",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/Flabiolaires-2025_agenda-web.jpeg",
-      "municipality": "Olot",
-      "venue": "Església de Sant Esteve",
-      "category": null,
-      "description": "Com ja és tradició, els i les flabiolaires d’Olot i la Garrotxa es tornen a trobar per interpretar plegats nadales tradicionals pels racons de la Fira de Nadal. Més enllà de tocar, la trobada serveix també per a compartir vivències i informacions relacionades amb l’instrument i la música popular i tradicional en general. L’acte es clourà amb un dinar de germanor dels músics. Organitza: Flabiolaires d’Olot i la Garrotxa",
-      "url": "https://www.olotcultura.cat/agenda/acte/tocs-de-flabiol-quarta-trobada-de-flabiolaires-dolot-i-la-garrotxa/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-05",
-      "date_end": "2026-12-05",
-      "sessions": [
-        {
-          "date": "2026-12-05",
-          "time": "12:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-bd93dd464adb",
-      "title": "Vermut musical: Andrés Redondo",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/Andres-redondo.jpg",
-      "municipality": "Olot",
-      "venue": "La Volianna del Parc Nou",
-      "category": null,
-      "description": "Andrés Redondo ens proposa un recorregut acústic per grans cançons de tots els temps, amb versions de The Beatles, Bob Dylan, Coldplay, U2, El Último de la Fila, Sau i molts més. Una proposta propera i en acústic, perfecta per gaudir d’un vermut amb bona música, cançons conegudes i aquell ambient tranquil de La Volianna. Organitza: La Volianna del Parc Nou",
-      "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-andres-redondo/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-05",
-      "date_end": "2026-12-05",
-      "sessions": [
-        {
-          "date": "2026-12-05",
-          "time": "12:00"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-8c7d737c7af0",
       "title": "Entrada gratuïta als Museus d’Olot",
@@ -1385,13 +1271,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 66,
-      "events_published": 66,
+      "events_found": 60,
+      "events_published": 60,
       "rejected_no_valid_image": 0,
-      "with_image": 66,
-      "with_sessions": 66,
-      "with_venue": 66,
-      "with_municipality": 66
+      "with_image": 60,
+      "with_sessions": 60,
+      "with_venue": 60,
+      "with_municipality": 60
     },
     {
       "connector": "connectors.celra",
