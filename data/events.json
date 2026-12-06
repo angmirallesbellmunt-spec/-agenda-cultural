@@ -1,44 +1,6 @@
 {
-  "generated_at": "2026-12-05T13:32:02.880950+00:00",
+  "generated_at": "2026-12-06T13:38:48.264214+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-8c7d737c7af0",
-      "title": "Entrada gratuïta als Museus d’Olot",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2023/02/imatge_agenda_museus_gratis.jpg",
-      "municipality": "Olot",
-      "venue": "Museus d’Olot",
-      "category": null,
-      "description": "Com tots els primers diumenges de mes l’entrada als Museus d’Olot és gratuïta! Els Museus d’Olot apleguen tres centres patrimonials cadascun dedicat a una temàtica concreta a més de la Secció de ciències naturals. Compten amb una gestió conjunta per posar en valor elements singulars i identitaris d’Olot i comarca des de diferents punts de vista: art, artesania, ciències i història. Museu de la Garrotxa / Art i paisatge dels segles XIX i XX Museu dels Sants / Taller d’artesania i faràndula Casa Museu Can Trincheria / Història i vida del segle XVIII Consulteu els horaris de cada museu aquí.",
-      "url": "https://www.olotcultura.cat/agenda/acte/entrada-gratuita-als-museus-dolot-45/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-06",
-      "date_end": "2026-12-06",
-      "sessions": [
-        {
-          "date": "2026-12-06",
-          "time": "12:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-ca16883e524e",
-      "title": "Vermut musical: Aya i King",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/aya-i-king.jpg",
-      "municipality": "Olot",
-      "venue": "La Volianna del Parc Nou",
-      "category": null,
-      "description": "Aya & King es retroben per oferir-nos un viatge per la música afroamericana, des dels sons més clàssics fins a les propostes més contemporànies, sempre amb una mirada i una interpretació molt personals. Amb més de 200 concerts per tot Europa i una trajectòria vinculada a formacions com The Pepper Pots , així com col·laboracions amb artistes com Binky Griptite, Maxine Brown o Eli Paperboy Reed , porten a l’escenari tota l’experiència i passió acumulades al llarg dels anys. Una proposta plena de ritme, ànima i autenticitat per gaudir de la música en directe a La Volianna . Organitza: La Volianna del Parc Nou",
-      "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-aya-i-king/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-06",
-      "date_end": "2026-12-06",
-      "sessions": [
-        {
-          "date": "2026-12-06",
-          "time": "12:00"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-c4894dc5b770",
       "title": "Vermut musical: Alexis Music",
@@ -1271,13 +1233,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 60,
-      "events_published": 60,
+      "events_found": 58,
+      "events_published": 58,
       "rejected_no_valid_image": 0,
-      "with_image": 60,
-      "with_sessions": 60,
-      "with_venue": 60,
-      "with_municipality": 60
+      "with_image": 58,
+      "with_sessions": 58,
+      "with_venue": 58,
+      "with_municipality": 58
     },
     {
       "connector": "connectors.celra",
