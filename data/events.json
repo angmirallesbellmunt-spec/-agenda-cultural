@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:38:12.330372+00:00",
+  "generated_at": "2026-12-09T18:01:53.880793+00:00",
   "events": [
     {
       "id": "Cultura Banyoles-7ec1d75b4412",
@@ -553,25 +553,6 @@
       ]
     },
     {
-      "id": "Olot Cultura-d073154b7486",
-      "title": "Cobla Bisbal Jove",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/bisbal-jove_blog.jpg",
-      "municipality": "Olot",
-      "venue": "Sala El Torín",
-      "category": null,
-      "description": "De la mà de la Cobla Bisbal Jove neix el projecte Funk & Cobla, el qual fusiona l’estil de la música funk amb les sonoritats i instruments característics de la cobla. Així doncs, aquesta formació ens ofereix un repertori que recupera els clàssics del funk de Stevie Wonder, James Brown, The Jackson 5, Amy Winehouse, Earth Wind & Fire, etc., combinats amb sardanes versionades al més pur estil funk, a més d’alguns temes propis composts per membres interns de la Cobla Bisbal Jove. És una mescla de sonoritats que segur que no us deixarà indiferents! Organitza: Cobla Bisbal Jove amb la col·laboració de la Diputació de Girona",
-      "url": "https://www.olotcultura.cat/agenda/acte/cobla-bisbal-jove/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-20",
-      "date_end": "2026-12-20",
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "18:00"
-        }
-      ]
-    },
-    {
       "id": "Olot Cultura-1fec689bd809",
       "title": "Els Pastorets d’Olot",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Pastorets-Catolics-2026.jpg",
@@ -872,6 +853,25 @@
         {
           "date": "2027-01-22",
           "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-d073154b7486",
+      "title": "Cobla Bisbal Jove",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/bisbal-jove_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "De la mà de la Cobla Bisbal Jove neix el projecte Funk & Cobla, el qual fusiona l’estil de la música funk amb les sonoritats i instruments característics de la cobla. Així doncs, aquesta formació ens ofereix un repertori que recupera els clàssics del funk de Stevie Wonder, James Brown, The Jackson 5, Amy Winehouse, Earth Wind & Fire, etc., combinats amb sardanes versionades al més pur estil funk, a més d’alguns temes propis composts per membres interns de la Cobla Bisbal Jove. És una mescla de sonoritats que segur que no us deixarà indiferents! Organitza: Cobla Bisbal Jove amb la col·laboració de la Diputació de Girona",
+      "url": "https://www.olotcultura.cat/agenda/acte/cobla-bisbal-jove/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-24",
+      "date_end": "2027-01-24",
+      "sessions": [
+        {
+          "date": "2027-01-24",
+          "time": "18:00"
         }
       ]
     },
