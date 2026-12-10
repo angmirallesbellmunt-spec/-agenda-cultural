@@ -1,44 +1,6 @@
 {
-  "generated_at": "2026-12-09T18:01:53.880793+00:00",
+  "generated_at": "2026-12-10T19:54:07.759712+00:00",
   "events": [
-    {
-      "id": "Cultura Banyoles-7ec1d75b4412",
-      "title": "Postal de Nadal Manga",
-      "image": "https://cultura.banyoles.cat/img/image/fotos/10339.jpeg?w=1500&aoe=1&q=80&h=1000&zc=1",
-      "municipality": "Banyoles",
-      "venue": null,
-      "category": "Biblioteca",
-      "description": "Crea la teva postal de Nadal d’estil Manga i gaudeix d’una estona creativa mentre practiques aquesta estètica tan característica. Una proposta original per felicitar les festes nadalenques.",
-      "url": "https://cultura.banyoles.cat/ca/programacio/c/34231-postal-de-nadal-manga.html",
-      "source": "Cultura Banyoles",
-      "date_start": "2026-12-10",
-      "date_end": "2026-12-10",
-      "sessions": [
-        {
-          "date": "2026-12-10",
-          "time": "17:30"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-8f3a42bfa298",
-      "title": "Taula rodona amb arquitectes representants de la nova arquitectura garrotxina",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/07/visita-guiada-de-la-casa-a-la-placa_agenda-web.jpg",
-      "municipality": "Olot",
-      "venue": "Espai Cràter",
-      "category": null,
-      "description": "Activitat complementària a l’exposició “De la casa a la plaça: nous paisatges de l’arquitectura garrotxina” .",
-      "url": "https://www.olotcultura.cat/agenda/acte/68571/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-10",
-      "date_end": "2026-12-10",
-      "sessions": [
-        {
-          "date": "2026-12-10",
-          "time": "19:00"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-4bab449f237e",
       "title": "Cau de poesia",
@@ -453,7 +415,7 @@
       "sessions": [
         {
           "date": "2026-12-18",
-          "time": "18:30"
+          "time": "12:00"
         }
       ]
     },
@@ -895,6 +857,25 @@
       ]
     },
     {
+      "id": "Cultura Banyoles-a7cc211d74c7",
+      "title": "Neal Sugarman & the Soul Birds",
+      "image": "https://cultura.banyoles.cat/img/image/fotos/10354.jpeg?w=1500&aoe=1&q=80&h=1000&sx=0&sy=142.38&sw=1920&sh=1280",
+      "municipality": "Banyoles",
+      "venue": null,
+      "category": "Música",
+      "description": "Neal Sugarman, saxofonista tenor dels Dap-Kings i copropietari de Daptone Records, és una de les figures clau del renaixement del soul i el funk al segle XXI. Originari de la zona de Boston, el músic ha col·laborat amb artistes com Amy Winehouse, Eric Clapton, Mark Ronson o Sara Bareilles. A Banyoles es presenta amb The Soul Birds, tres músics imprescindibles de l’escena catalana: Dani Baraldés a la guitarra, Víctor Puertas a l’orgue i Anton Jarl a la bateria. Organitza: Festival Sax-O-Rama, Alter Sinergies En conveni amb: Ajuntament de Banyoles",
+      "url": "https://cultura.banyoles.cat/ca/programacio/c/34235-neal-sugarman-the-soul-birds.html",
+      "source": "Cultura Banyoles",
+      "date_start": "2027-01-29",
+      "date_end": "2027-01-29",
+      "sessions": [
+        {
+          "date": "2027-01-29",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-f4949c1d46dd",
       "title": "“La recerca del foc”, de Jean-Jaques Annau",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/la-recerca-del-foc_agenda-web.jpg",
@@ -1005,6 +986,25 @@
         {
           "date": "2027-02-26",
           "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Cultura Banyoles-6801580c08be",
+      "title": "Trio Fortuny",
+      "image": "https://cultura.banyoles.cat/img/image/fotos/10362.jpeg?w=1500&aoe=1&q=80&h=1000&zc=1",
+      "municipality": "Banyoles",
+      "venue": null,
+      "category": "Música",
+      "description": "Beethoven va portar la música de cambra —tota la seva música, en realitat— cap a nous horitzons expressius, combinant la intensitat dramàtica amb una gran llibertat formal. Avançada la seva sordesa, amb dificultats per sobreviure econòmicament i havent escrit ja el conegut Testament de Heiligenstadt , escriu els dos trios per a piano que escoltarem en aquest programa. En el Trio Geister , el contrast entre els seus moviments vius i el caràcter ombrívol del moviment central crea una atmosfera molt particular, que va donar origen al seu sobrenom, Fantasma . El Trio de l'Arxiduc , dedicat a l'arxiduc Rodolf d'Àustria, per la seva banda, es desenvolupa a partir d'una melodia àmplia i serena, que va passant d'un instrument a un altre i reapareix transformada al llarg de l'obra. Joel Bardolet, violí | Pau Codina, violoncel | Marc Heredia, piano Organitza: Joventuts Musicals de Banyoles En conveni amb: Ajuntament de Banyoles",
+      "url": "https://cultura.banyoles.cat/ca/programacio/c/34245-trio-fortuny.html",
+      "source": "Cultura Banyoles",
+      "date_start": "2027-02-27",
+      "date_end": "2027-02-27",
+      "sessions": [
+        {
+          "date": "2027-02-27",
+          "time": "20:00"
         }
       ]
     },
@@ -1123,6 +1123,44 @@
       ]
     },
     {
+      "id": "Cultura Banyoles-e8d5980de758",
+      "title": "Yeah No",
+      "image": "https://cultura.banyoles.cat/img/image/fotos/10383.png?w=1500&aoe=1&q=80&h=1000&zc=1&f=png",
+      "municipality": "Banyoles",
+      "venue": null,
+      "category": "Música",
+      "description": "Chris Speed, saxo tenor / Cuong Vu, trompeta / Skúli Sverrisson, baix / Jim Black, bateria Abans que esdevingués una paraula de moda difuminar gèneres i una estratègia de marca trencar barreres, Yeah NO ja estava redefinint el jazz als seus propis termes: autèntic, dinàmic i original sense complexos. Inicialment reunida a mitjans dels 90 com un experiment per descodificar i orquestrar improvisacions de grup, la banda -liderada pel saxofonista i clarinetista Chris Speed (The Bad Plus) juntament amb Jim Black, Skúli Sverrisson i el tromeptista Cuong Vu- va crear un llibre de música poc convencional que fusionava el jazz, rock, música popular oriental i minimalisme, impulsant plegats l'escena underground de jazz i música nova de Nova York cap a nous territoris. Prosperant en l'escena underground de Nova York de finals dels 90, Yeah NO va fer gires extensives pels Estats Units i Europa, establint un llegat vital a través de quatre enregistraments influents, incloent-hi Swell Henry (2004) i Emit (2000). Organitza: FEMJazz! Festival d'Emergències Musicals, Taller de Música de Banyoles i Joventuts Musicals de Banyoles En conveni amb: Ajuntament de Banyoles",
+      "url": "https://cultura.banyoles.cat/ca/programacio/c/34263-yeah-no.html",
+      "source": "Cultura Banyoles",
+      "date_start": "2027-05-06",
+      "date_end": "2027-05-06",
+      "sessions": [
+        {
+          "date": "2027-05-06",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Cultura Banyoles-6a46f07b89c5",
+      "title": "Trio Fortuny",
+      "image": "https://cultura.banyoles.cat/img/image/fotos/10381.jpeg?w=1500&aoe=1&q=80&h=1000&zc=1",
+      "municipality": "Banyoles",
+      "venue": null,
+      "category": "Música",
+      "description": "Joel Bardolet, violí | Pau Codina, violoncel | Marc Heredia, piano La exuberància melòdica de Robert Schumann, que ben bé podem escoltar en el seu Trio núm. 1 en Re menor , troba un llegat finisecular i en el segle XX a través de l'obra d'Amy Beach (que va estudiar des del postromanticisme alemany) i Mel Bonis (ja embeguda de l'impressionisme francès). Així, aquesta última juga amb l'evocació de dos moments del dia al seu Soir et Matin (Vesprada i Matinada), creant un ambient íntim i suggeridor. Per la seva banda, Beach, una de les autores més destacades dels Estats Units, construeix cap al final de la seva carrera el seu Trio en La menor com una peça de gran intensitat, malenconiosa i colorista. A aquestes tres obres s'hi sumarà la Toccata del compositor català Ferran Cruixent, el qual es mou entre reminiscències formals barroques i romàntiques, tractant els tres instruments com una única font sonora i erigint una peça de gran càrrega de dinàmiques i rítmiques. Organitza: Joventuts Musicals de Banyoles En conveni amb: Ajuntament de Banyoles",
+      "url": "https://cultura.banyoles.cat/ca/programacio/c/34261-trio-fortuny.html",
+      "source": "Cultura Banyoles",
+      "date_start": "2027-05-09",
+      "date_end": "2027-05-09",
+      "sessions": [
+        {
+          "date": "2027-05-09",
+          "time": "12:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-37456b2d05a2",
       "title": "Salut, ètica i IA: una ailança possible?",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/salut-ciencia-i-ia-grans-interrogants-de-la-ciencia.jpg",
@@ -1203,24 +1241,24 @@
     {
       "connector": "connectors.banyoles",
       "ok": true,
-      "events_found": 6,
-      "events_published": 6,
+      "events_found": 9,
+      "events_published": 9,
       "rejected_no_valid_image": 0,
-      "with_image": 6,
-      "with_sessions": 6,
+      "with_image": 9,
+      "with_sessions": 9,
       "with_venue": 0,
-      "with_municipality": 6
+      "with_municipality": 9
     },
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 57,
-      "events_published": 57,
+      "events_found": 56,
+      "events_published": 56,
       "rejected_no_valid_image": 0,
-      "with_image": 57,
-      "with_sessions": 57,
-      "with_venue": 57,
-      "with_municipality": 57
+      "with_image": 56,
+      "with_sessions": 56,
+      "with_venue": 56,
+      "with_municipality": 56
     },
     {
       "connector": "connectors.celra",
