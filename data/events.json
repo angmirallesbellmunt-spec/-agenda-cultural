@@ -1,82 +1,6 @@
 {
-  "generated_at": "2026-12-10T19:54:07.759712+00:00",
+  "generated_at": "2026-12-11T21:05:04.466816+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-4bab449f237e",
-      "title": "Cau de poesia",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2024/10/cau-de-poesia.jpg",
-      "municipality": "Olot",
-      "venue": "Casal Cívic i Comunitari",
-      "category": null,
-      "description": "Trobada oberta a tothom per compartir i gaudir de la poesia en un espai de trobada entre persones interessades en la paraula i la creació literària. Organitza: Amics de les Lletres Garrotxines",
-      "url": "https://www.olotcultura.cat/agenda/acte/cau-de-poesia-20/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-11",
-      "date_end": "2026-12-11",
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "time": "19:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-647774980a7b",
-      "title": "Marc Parrot i el Quartet Brossa",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/07/12-11-MarcParrotQuartetBrossa-agenda-web.jpg",
-      "municipality": "Olot",
-      "venue": "Sala El Torín",
-      "category": null,
-      "description": "Un repertori fresc i sorprenent, una nova manera d’interpretar cançons de Parrot i de donar veu als Brossa Marc Parrot i el Quartet Brossa uneixen talents en un espectacle innovador on les seves músiques es reinventen. Junts experimenten per trobar noves composicions i arranjaments inèdits, explorant nous camins sonors i artístics. Una proposta íntima i alhora vibrant on la fusió de sensibilitats i estils dona com a resultat un espectacle carregat d’emoció, de creativitat i de complicitat musical. Marc Parrot: veu i guitarra Aleix Puig Caminal: violí Pere Bartolomé Valls: violí Imma Lluch Revert: viola Marçal Ayats: violoncel",
-      "url": "https://www.olotcultura.cat/agenda/acte/marc-parrot-i-el-quartet-brossa/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-11",
-      "date_end": "2026-12-11",
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "time": "20:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-383ae938febd",
-      "title": "Recital poètic: “Aires”, Philippe Jaccottet",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/philippe-jaccottet-recital.jpg",
-      "municipality": "Olot",
-      "venue": "Els Catòlics",
-      "category": null,
-      "description": "És possible que el poeta desaparegui dels seus versos? Aquest és un exercici difícil que Jaccottet aconsegueix després de passar per un procés turmentós de l’ànima que el mena a una transformació, una transmutació. Inspirat en l’esperit de la poesia oriental i els paisatges alpins suïssos, sublima la ingravidesa de l’existència en pau amb un mateix a través d’objectes i éssers quotidians que troba en les seves caminades diàries. Fils de llum en la foscor dels nostres viaranys. Intèrprets: Rapsòdia veus literàries: veus poètiques Jordi Ballesteros: música Arantxa Villafranca: imatge Organitza: Rapsòdia veus literàries",
-      "url": "https://www.olotcultura.cat/agenda/acte/recital-poetic-aires-philippe-jaccottet/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-11",
-      "date_end": "2026-12-11",
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "time": "20:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-920bf41aca33",
-      "title": "“Èxode i exili del patrimoni artístic durant la Guerra Civil Espanyola (1936-1939)” i “A l’altra banda de la frontera: el retorn de les obres exiliades a Ginebra. El cas d’Olot”",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/07/Maria-de-Lluc-Serra-i-Arturo-Colorado.jpg",
-      "municipality": "Olot",
-      "venue": "Espai Cràter",
-      "category": null,
-      "description": "Arturo Colorado, catedràtic emèrit de la Universitat Complutense de Madrid, i expert en patrimoni artístic, guerra civil i postguerra, parlarà de l’evacuació de les col·leccions artístiques del Museu del Prado i de la situació general del patrimoni artístic espanyol evacuat des de Madrid el novembre del 1936, passant per Catalunya, en direcció a Ginebra. Seguidament, Maria de Lluc Serra, doctora en Història de l’Art, complementarà la ponència explicant el periple a Ginebra d’algunes obres del Museu de la Garrotxa. Aquesta xerrada forma part del cicle de conferències En peu de guerra! Entre runes i memòria: salvar l’art en temps de conflicte. Organtizen: PEHOC i Museus d’Olot",
-      "url": "https://www.olotcultura.cat/agenda/acte/exode-i-exili-del-patrimoni-artistic-durant-la-guerra-civil-espanyola-1936-1939-a-carrec-darturo-colorado-i-a-laltra-banda-de-la-frontera-el-retorn-de/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-11",
-      "date_end": "2026-12-11",
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "time": "19:00"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-c3e4c69230cf",
       "title": "Combinat de circ",
@@ -131,6 +55,25 @@
         {
           "date": "2026-12-12",
           "time": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-a785d64ed7b2",
+      "title": "Presentació del llibre d’Albert Om ‘Què dirà la gent’",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/IMG_7617.jpg",
+      "municipality": "Olot",
+      "venue": "Casal Marià",
+      "category": null,
+      "description": "El dissabte dia 12 de desembre a les 7 de la tarda tindrà lloc la presentació del llibre d’Albert Om ‘Què dirà la gent’ al Casal Marià. Presentarà Meius Ferrés, que donarà pas a la conversa amb el periodista Toni Soler.",
+      "url": "https://www.olotcultura.cat/agenda/acte/presentacio-del-llibre-dalbert-om-que-dira-la-gent/",
+      "source": "Olot Cultura",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-12",
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "time": "19:00"
         }
       ]
     },
@@ -1252,13 +1195,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 56,
-      "events_published": 56,
+      "events_found": 53,
+      "events_published": 53,
       "rejected_no_valid_image": 0,
-      "with_image": 56,
-      "with_sessions": 56,
-      "with_venue": 56,
-      "with_municipality": 56
+      "with_image": 53,
+      "with_sessions": 53,
+      "with_venue": 53,
+      "with_municipality": 53
     },
     {
       "connector": "connectors.celra",
