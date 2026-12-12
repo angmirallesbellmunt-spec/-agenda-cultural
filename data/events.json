@@ -1,101 +1,6 @@
 {
-  "generated_at": "2026-12-11T21:05:04.466816+00:00",
+  "generated_at": "2026-12-12T19:48:56.280727+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-c3e4c69230cf",
-      "title": "Combinat de circ",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/07/combinat-de-circ-amb-logo-guilla.jpg",
-      "municipality": "Olot",
-      "venue": "Teatre Principal d’Olot",
-      "category": null,
-      "description": "Diverses artistes i disciplines de circ s’uneixen a l’escenari El Col·lectiu de Professionals de Circ de Girona presenta amb molta il·lusió la 2a edició de Combinat de circ del CPCG, una proposta escènica que sorgeix d’un procés intens de creació col·lectiva. Un territori fèrtil on artistes de diverses disciplines comparteixen, barregen i reinventen els seus universos per donar forma a una peça única. En pocs dies de trobada i treball, les artistes experimenten, hibriden i transformen els seus materials físics i artístics. El resultat és un espectacle vibrant i ple de contrastos on cada disciplina s’entrellaça per construir un fil dramatúrgic sorprenent i emocionant al voltant d’un tema triat per la direcció artística. Un espai on diferents artistes de circ es troben per compartir, barrejar i transformar els seus universos. Durant aquest procés intens i breu de creació col·lectiva, les artistes experimenten, hibriden, desmunten i reinventen els seus materials físics i artístics sota la mirada d’una direcció escènica que guia i dona coherència. El resultat? Un espectacle únic, cada edició és un univers, on diverses disciplines del circ es teixeixen en un fil dramatúrgic que emociona i sorprèn. Un circ fresc, humà i fet a Girona. Guillem Gerones (cia.Ortiga) i Diana Pla – Direcció artística Gabi Fernandez – acrobàcia aèria, mans a mans i cant Pau Moniato – pallasso, acrobàcia i manipulació d’objectes Dorin Julivert – pallasso, acrobàcia i mans a mans Laura Marsal – acro-dansa i moviment Michaël Lecuyer – Música original Sergi Salvador – Creació de llums Rigging i producció – CPCG https://www.circgirona.cat/",
-      "url": "https://www.olotcultura.cat/agenda/acte/combinat-de-circ/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-12",
-      "date_end": "2026-12-12",
-      "sessions": [
-        {
-          "date": "2026-12-12",
-          "time": "18:30"
-        }
-      ]
-    },
-    {
-      "id": "Cultura Banyoles-5cee8f01dfed",
-      "title": "Escriptura medieval",
-      "image": "https://cultura.banyoles.cat/img/image/fotos/9655.jpeg?w=1500&aoe=1&q=80&h=1000&zc=1",
-      "municipality": "Banyoles",
-      "venue": null,
-      "category": "Teatre i dansa",
-      "description": "A l'època medieval, l'escriptura no estava a l'abast de tothom... qui escrivia? per què? què hi deien els documents... tot això en un món amb una estructura social molt marcada. A través dels documents ho descobrirem i nosaltres serem els escrivents de l'època.",
-      "url": "https://cultura.banyoles.cat/ca/programacio/c/34100-escriptura-medieval.html",
-      "source": "Cultura Banyoles",
-      "date_start": "2026-12-12",
-      "date_end": "2026-12-12",
-      "sessions": [
-        {
-          "date": "2026-12-12",
-          "time": "11:30"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-5542d7eb32d8",
-      "title": "Minerals que fan història",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Minerals-que-fan-historia.jpg",
-      "municipality": "Olot",
-      "venue": "Espai Cràter",
-      "category": null,
-      "description": "Des de la prehistòria, els minerals i les seves propietats han despertat la curiositat de les persones i han tingut un paper fonamental en el desenvolupament de les societats. En aquest taller descobrirem quins minerals s’amaguen en els objectes quotidians i coneixerem els impactes ambientals i socials de la seva extracció. Finalment, ens posarem en la pell d’enginyers i enginyeres per dissenyar un nou invent a partir de roques i minerals. Edat recomanada: Famílies amb infants amb edats entre 8 i 12 anys. Organitza: Espai Cràter",
-      "url": "https://www.olotcultura.cat/agenda/acte/minerals-que-fan-historia-3/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-12",
-      "date_end": "2026-12-12",
-      "sessions": [
-        {
-          "date": "2026-12-12",
-          "time": "17:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-a785d64ed7b2",
-      "title": "Presentació del llibre d’Albert Om ‘Què dirà la gent’",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/IMG_7617.jpg",
-      "municipality": "Olot",
-      "venue": "Casal Marià",
-      "category": null,
-      "description": "El dissabte dia 12 de desembre a les 7 de la tarda tindrà lloc la presentació del llibre d’Albert Om ‘Què dirà la gent’ al Casal Marià. Presentarà Meius Ferrés, que donarà pas a la conversa amb el periodista Toni Soler.",
-      "url": "https://www.olotcultura.cat/agenda/acte/presentacio-del-llibre-dalbert-om-que-dira-la-gent/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-12",
-      "date_end": "2026-12-12",
-      "sessions": [
-        {
-          "date": "2026-12-12",
-          "time": "19:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-ddd4909dd192",
-      "title": "Taller de Nadal: “Els tions que volen convertir-se en desitjos”",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/taller-tions-web.jpg",
-      "municipality": "Olot",
-      "venue": "Oficina de Turisme d’Olot",
-      "category": null,
-      "description": "Taller de Nadal al voltant de la temàtica del tió. Una activitat emmarcada dins el cicle de tallers creatius, adreçats a infants de 3 a 8 anys, inspirats en l’artesania, la natura, la cultura popular i l’imaginari d’Olot i la Garrotxa. Organitza: Oficina de Turisme d’Olot",
-      "url": "https://www.olotcultura.cat/agenda/acte/taller-de-nadal-els-tions-que-volen-convertir-se-en-desitjos/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-12",
-      "date_end": "2026-12-12",
-      "sessions": [
-        {
-          "date": "2026-12-12",
-          "time": "12:00"
-        }
-      ]
-    },
     {
       "id": "Cultura Banyoles-ea4ad4d8fa00",
       "title": "Pleguem cuques",
@@ -358,7 +263,7 @@
       "sessions": [
         {
           "date": "2026-12-18",
-          "time": "12:00"
+          "time": "19:00"
         }
       ]
     },
@@ -1184,24 +1089,24 @@
     {
       "connector": "connectors.banyoles",
       "ok": true,
-      "events_found": 9,
-      "events_published": 9,
+      "events_found": 8,
+      "events_published": 8,
       "rejected_no_valid_image": 0,
-      "with_image": 9,
-      "with_sessions": 9,
+      "with_image": 8,
+      "with_sessions": 8,
       "with_venue": 0,
-      "with_municipality": 9
+      "with_municipality": 8
     },
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 53,
-      "events_published": 53,
+      "events_found": 49,
+      "events_published": 49,
       "rejected_no_valid_image": 0,
-      "with_image": 53,
-      "with_sessions": 53,
-      "with_venue": 53,
-      "with_municipality": 53
+      "with_image": 49,
+      "with_sessions": 49,
+      "with_venue": 49,
+      "with_municipality": 49
     },
     {
       "connector": "connectors.celra",
