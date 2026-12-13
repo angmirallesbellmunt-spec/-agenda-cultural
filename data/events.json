@@ -1,63 +1,6 @@
 {
-  "generated_at": "2026-12-12T19:48:56.280727+00:00",
+  "generated_at": "2026-12-13T19:14:17.516793+00:00",
   "events": [
-    {
-      "id": "Cultura Banyoles-ea4ad4d8fa00",
-      "title": "Pleguem cuques",
-      "image": "https://cultura.banyoles.cat/img/image/fotos/9884.png?w=1500&aoe=1&q=80&h=1000&zc=1&f=png",
-      "municipality": "Banyoles",
-      "venue": null,
-      "category": "Biblioteca",
-      "description": "Taller de papiroflèxia per a la creació i decoració d’insectes i altres invertebrats fets amb papiroflèxia. A càrrec de Vidalfont Paper. Organitza: Museu Darder de Banyoles, Ajuntament de Banyoles. Amb el suport de: Diputació de Girona, Generalitat de Catalunya. Departament de Cultura.",
-      "url": "https://cultura.banyoles.cat/ca/programacio/c/34169-pleguem-cuques.html",
-      "source": "Cultura Banyoles",
-      "date_start": "2026-12-13",
-      "date_end": "2026-12-13",
-      "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "11:00"
-        }
-      ]
-    },
-    {
-      "id": "Cultura Banyoles-f9ded908f96b",
-      "title": "South Side Stomper",
-      "image": "https://cultura.banyoles.cat/img/image/fotos/9753.jpeg?w=1500&aoe=1&q=80&h=1000&sx=0&sy=0&sw=1493.26&sh=995.51",
-      "municipality": "Banyoles",
-      "venue": null,
-      "category": "Música",
-      "description": "South Side Stompers reviu l’esperit del jazz dels anys vint i trenta amb un viatge sonor per Nova Orleans, Chicago i Nova York. Entre melodies icòniques, arranjaments propis i improvisacions, el grup recupera l’energia i l’encant dels primers grans temples del jazz. Organitza: Joventuts Musicals de Banyoles En conveni amb: Ajuntament de Banyoles",
-      "url": "https://cultura.banyoles.cat/ca/programacio/c/34162-south-side-stomper.html",
-      "source": "Cultura Banyoles",
-      "date_start": "2026-12-13",
-      "date_end": "2026-12-13",
-      "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "18:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-5922bcbf45ab",
-      "title": "‘La dona que va cridar tant, que es va buidar’, de Maria Ten",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/07/la-dona-que-va-cridar.jpg",
-      "municipality": "Olot",
-      "venue": "Els Catòlics",
-      "category": null,
-      "description": "Quan estàs plena de merda, l’únic que pots fer és buidar-te. Una actriu de teatre amb tots els seus maldecaps diaris, dialoga amb els diferents personatges femenins de les obres més conegudes de l’Àngel Guimerà, amb la Blanca, de Mar i Cel, amb la Marta de Terra Baixa, amb la Maria Rosa de títol homònim, i amb l’Àgata de la Filla del Mar. Un monòleg que ens posa davant de la cara, de manera directe amb un teatre fresc i modern, totes les pressions que rep una dona només pel fet d’haver nascut dona en aquest món i perseguir els seus anhels. Organitza: Secció Dramàtica del Centre Catòlic d’Olot",
-      "url": "https://www.olotcultura.cat/agenda/acte/la-dona-que-va-cridar-tant-que-es-va-buidar-de-maria-ten/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-13",
-      "date_end": "2026-12-13",
-      "sessions": [
-        {
-          "date": "2026-12-13",
-          "time": "18:00"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-cdbdb39da9db",
       "title": "Hora del conte: Contes de reis, caganers i tions",
@@ -1089,24 +1032,24 @@
     {
       "connector": "connectors.banyoles",
       "ok": true,
-      "events_found": 8,
-      "events_published": 8,
+      "events_found": 6,
+      "events_published": 6,
       "rejected_no_valid_image": 0,
-      "with_image": 8,
-      "with_sessions": 8,
+      "with_image": 6,
+      "with_sessions": 6,
       "with_venue": 0,
-      "with_municipality": 8
+      "with_municipality": 6
     },
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 49,
-      "events_published": 49,
+      "events_found": 48,
+      "events_published": 48,
       "rejected_no_valid_image": 0,
-      "with_image": 49,
-      "with_sessions": 49,
-      "with_venue": 49,
-      "with_municipality": 49
+      "with_image": 48,
+      "with_sessions": 48,
+      "with_venue": 48,
+      "with_municipality": 48
     },
     {
       "connector": "connectors.celra",
