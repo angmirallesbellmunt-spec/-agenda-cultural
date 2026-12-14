@@ -1,25 +1,6 @@
 {
-  "generated_at": "2026-12-13T19:14:17.516793+00:00",
+  "generated_at": "2026-12-14T21:06:39.694490+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-cdbdb39da9db",
-      "title": "Hora del conte: Contes de reis, caganers i tions",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/07/1-4.jpg",
-      "municipality": "Olot",
-      "venue": "Biblioteca Marià Vayreda",
-      "category": null,
-      "description": "Espectacle de contes plens de personatges nadalencs com el Tió, un Caganer despistat o uns Reis de l’Orient ben atrafegats. Cal descobrir-los i sentir-los ben abrigats!",
-      "url": "https://www.olotcultura.cat/agenda/acte/hora-del-conte-contes-de-reis-caganers-i-tions/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-14",
-      "date_end": "2026-12-14",
-      "sessions": [
-        {
-          "date": "2026-12-14",
-          "time": "17:30"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-d4f14e923ee5",
       "title": "Club de lectura: ‘El futur és una petita flama’, de Jordi Nopca",
@@ -344,6 +325,25 @@
       ]
     },
     {
+      "id": "Olot Cultura-124efbc24557",
+      "title": "Recital de poesia: Maria-Mercè Marçal: la dona sense duanes",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/recital-de-poesia-Maria-Merce-Marcal_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "El recital de poesia de Nadal, que ja és tradició, serà obert a tothom i anirà a càrrec dels alumnes de l’Institut Montsacopa. Aquest recital, amb muntatge audiovisual, consistirà en una selecció antològica de poemes de la Maria-Mercè Marçal. Organitza: Institut Montsacopa",
+      "url": "https://www.olotcultura.cat/agenda/acte/recital-de-poesia-maria-merce-marcal-la-dona-sense-duanes/",
+      "source": "Olot Cultura",
+      "date_start": "2026-12-21",
+      "date_end": "2026-12-21",
+      "sessions": [
+        {
+          "date": "2026-12-21",
+          "time": "19:30"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-d800bd955979",
       "title": "Laboratori de mons volcànics",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Laboratori-de-mons-volcanics.jpg",
@@ -477,6 +477,25 @@
       ]
     },
     {
+      "id": "Olot Cultura-4bbca0285de9",
+      "title": "Vermut musical: La Veu del Bosc",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/la-veu-del-bosc_blog.jpg",
+      "municipality": "Olot",
+      "venue": "La Volianna del Parc Nou",
+      "category": null,
+      "description": "La Veu del Bosc és cançó d’autor en català de desenvolupament personal, amb un estil únic que combina rumba, folk, música electrònica i mil influències amb un rap poètic carregat de valors i ètica. Des de l’Empordà, Narcís Massa construeix una cançó en directe amb un pedal de loop , en un concert ple d’alegria que inspira el públic a créixer i a estimar. Organitza: La Volianna del Parc Nou",
+      "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-la-veu-del-bosc/",
+      "source": "Olot Cultura",
+      "date_start": "2026-12-27",
+      "date_end": "2026-12-27",
+      "sessions": [
+        {
+          "date": "2026-12-27",
+          "time": "12:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-3e30adc1ed74",
       "title": "Minerals que fan història",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Minerals-que-fan-historia.jpg",
@@ -515,6 +534,25 @@
       ]
     },
     {
+      "id": "Olot Cultura-968a5196e97f",
+      "title": "Vermut musical: Paxofon",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/paxofon_blog.jpg",
+      "municipality": "Olot",
+      "venue": "La Volianna del Parc Nou",
+      "category": null,
+      "description": "Cantautor gironí que alterna la presentació del seu projecte propi de folk rock d’autor i el nou treball discogràfic amb aquest espectacle de versions acústiques. Amb guitarra acústica, veu o harmònica, prepara al gust un còctel d’energia i sensibilitat que s’adapta a les necessitats del moment amb un repertori ampli que parteix de clàssics internacionals del pop i rock de tots els temps fins a temes més actuals d’àmbit nacional. Des de Neil Young, Beatles o Johnny Cash, passant per Bob Marley, David Bowie, The Police, fins a Oasis, Jason Mraz o Mclan, Fito, Los Rodriguez o Sopa de Cabra, Joan Colomo… Organitza: La Volianna del Parc Nou",
+      "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-paxofon/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-01",
+      "date_end": "2027-01-01",
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "time": "12:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-41422645e97e",
       "title": "Els Pastorets d’Olot",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/10/pastorets-orfeo_guilla_agenda-web.jpg",
@@ -530,6 +568,25 @@
         {
           "date": "2027-01-02",
           "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-1dfdeb6a6c76",
+      "title": "Vermut musical: Dos a la carta",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/2-a-la-carta_blog.jpg",
+      "municipality": "Olot",
+      "venue": "La Volianna del Parc Nou",
+      "category": null,
+      "description": "Dos a la carta és un projecte de versions en format acústic pensat per aquells que volen formar part de l’espectacle. El duet a cada concert presenta un menú musical on el públic pot escollir què vol escoltar. Després de 12 anys de trajectòria musical amb el grup The Blackiss s’endinsen en un espectacle més proper, més ampli i on el públic se sent més involucrat. Dins el seu llarg repertori hi pots trobar versions de Lady Gaga, John Lennon, Jarabe de palo, Gipsy Kings, Dover, Alanis Morissette, Los Manolos, Monica Naranjo, Maná, Natalie Imbruglia, La oreja de Van Gogh, Queen… i molts més! Organitza: La Volianna del Parc Nou",
+      "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-dos-a-la-carta/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-02",
+      "date_end": "2027-01-02",
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "time": "12:00"
         }
       ]
     },
@@ -553,6 +610,139 @@
       ]
     },
     {
+      "id": "Olot Cultura-ef5c02fb77fc",
+      "title": "Vermut musical: 31 Hours",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/31-hours_blog.jpg",
+      "municipality": "Olot",
+      "venue": "La Volianna del Parc Nou",
+      "category": null,
+      "description": "Duo acústic de versions pop-rock dels anys 90 fins l’actualitat. El nostre repertori, format per cançons icòniques i atemporals, està adaptat per a generar un ambient íntim i elegant en bars musicals, restaurants i esdeveniments. Melodies inoblidables d’artistes com Coldplay, Radiohead, Nirvana, Kings of Leon i clàssics com The Beatles o Frank Sinatra, formen una actuació apta per tots els públics que farà les delícies dels més melòmans. La música sensible i emotiva del duet es combina amb una interacció genuïna amb el públic, compartint anècdotes personals i intrahistòries sobre les cançons interpretades. Organitza: La Volianna del Parc Nou",
+      "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-31-hours/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-06",
+      "date_end": "2027-01-06",
+      "sessions": [
+        {
+          "date": "2027-01-06",
+          "time": "12:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-9a65791c6e25",
+      "title": "Cau de poesia",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2024/10/cau-de-poesia.jpg",
+      "municipality": "Olot",
+      "venue": "Casal Cívic i Comunitari",
+      "category": null,
+      "description": "Trobada oberta a tothom per compartir i gaudir de la poesia en un espai de trobada entre persones interessades en la paraula i la creació literària. Organitza: Amics de les Lletres Garrotxines",
+      "url": "https://www.olotcultura.cat/agenda/acte/cau-de-poesia-21/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-08",
+      "date_end": "2027-01-08",
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-0974943690d9",
+      "title": "Cine club: “Naza”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/naza_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Cines Olot",
+      "category": null,
+      "description": "NAZA , dels cineastes israelians Yuval Abraham i Rachel Szor , es construeix a través de les entrevistes a diversos agents anònims de les FDI (Forces de Defensa d’Israel), que descriuen els mecanismes mitjançant els quals han aconseguit reduir Gaza a enderrocs i convertir-la en inhabitable. Però sobretot el documental parla de la capacitat de la burocràcia moderna i de les administracions estatals per deformar qüestions ètiques i convertir-les en problemes tècnics, per deshumanitzar allò inherentment humà i amagar la barbàrie. NAZA també parla de llibertat, pel que fa als drets bàsics, a la llibertat d’expressió, a la intimitat, però sobretot el dret a existir. Direcció: Yuval Abraham, Rachel Szor Guió: Yuval Abraham, Rachel Szor Producció: Harry Davies , Lindsay Poulton , James Wilson , Jonathan Glazer Fotografia: Rachel Szor So: Robert Farr , Lars Ginzel , Benjamin Hörbe Muntatge: Yuval Abraham, Harry Davies, Rachel Szor Intèrprets: Yuval Abraham Organitza: Cine Club",
+      "url": "https://www.olotcultura.cat/agenda/acte/cine-club-naza/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-08",
+      "date_end": "2027-01-08",
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "time": "21:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-e00bef0f9d13",
+      "title": "Taller familiar: Laboratori de mons volcànics",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Laboratori-de-mons-volcanics.jpg",
+      "municipality": "Olot",
+      "venue": "Espai Cràter",
+      "category": null,
+      "description": "Què fa tan especials els volcans de la Garrotxa? En aquest taller explorarem les formes, els colors i els elements que caracteritzen el nostre paisatge volcànic. A partir d’aquesta descoberta, crearem els nostres minimons volcànics, un espai on imaginar, experimentar i crear les nostres històries volcàniques. Organitza: Espai Cràter",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-familiar-laboratori-de-mons-volcanics/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-09",
+      "date_end": "2027-01-09",
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "time": "10:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-b802c688f49c",
+      "title": "Espectacle solidari amb la Marató 3Cat: Xou impro",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/activitat-blog.jpg",
+      "municipality": "Olot",
+      "venue": "Els Catòlics",
+      "category": null,
+      "description": "A la venda a la Residència La Caritat o el mateix dia 30 minuts abans a taquilla si en queden disponibles.",
+      "url": "https://www.olotcultura.cat/agenda/acte/espectacle-solidari-amb-la-marato-3cat-xou-impro/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-10",
+      "date_end": "2027-01-10",
+      "sessions": [
+        {
+          "date": "2027-01-10",
+          "time": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-580ebb057ede",
+      "title": "Club de lectura: ‘Els ocells’, de Tarjei Vesaas",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/els-ocells_agenda.png",
+      "municipality": "Olot",
+      "venue": "Biblioteca Marià Vayreda",
+      "category": null,
+      "description": "Places limitades a 20 persones. Inscripcions a partir del 15 de desembre a les 18 h al taulell de la Biblioteca Marià Vayreda",
+      "url": "https://www.olotcultura.cat/agenda/acte/club-de-lectura-els-ocells-de-tarjei-vesaas/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-12",
+      "date_end": "2027-01-12",
+      "sessions": [
+        {
+          "date": "2027-01-12",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-fe946e54e869",
+      "title": "“Oportunitats de mobilitat internacional per a joves de 14 a 30 anys”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/oportunitats-mobilitat-internacional_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Espai Cràter",
+      "category": null,
+      "description": "Es donaran a conèixer diferents oportunitats de mobilitat internacional (estudis, voluntariats, pràctiques, feina…) de curta i llarga durada, s’explicaran el sistema de sol·licituds, terminis, preus, etc. Una xerrada emmarcada dins el cicle Aula de família.",
+      "url": "https://www.olotcultura.cat/agenda/acte/oportunitats-de-mobilitat-internacional-per-a-joves-de-14-a-30-anys/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-14",
+      "date_end": "2027-01-14",
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "time": "18:30"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-7eb8e0985af9",
       "title": "“Museus i guerra: confiscacions, restitucions i destruccions”",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/07/Emma-Nardi.jpg",
@@ -568,6 +758,25 @@
         {
           "date": "2027-01-15",
           "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-16cbc99838a0",
+      "title": "Vermut musical: DJ disco 80 Olot",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/dj-disco-80-olot_blog.jpg",
+      "municipality": "Olot",
+      "venue": "La Volianna del Parc Nou",
+      "category": null,
+      "description": "Acurada selecció musical de la millor música disco dels anys 70 i 80. Impossible no viatjar al passat de la mà de la millor música dance “d’abans d’ahir”. Viatgem junts? Organitza: La Volianna del Parc Nou",
+      "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-dj-disco-80-olot/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-16",
+      "date_end": "2027-01-16",
+      "sessions": [
+        {
+          "date": "2027-01-16",
+          "time": "12:00"
         }
       ]
     },
@@ -591,6 +800,120 @@
       ]
     },
     {
+      "id": "Olot Cultura-8ba41cb7931e",
+      "title": "Hora del conte: Contes dels germans Grimm",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/19GENER_ALMA-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Biblioteca Marià Vayreda",
+      "category": null,
+      "description": "L’Alma, amb la narració i diversos objectes i titelles, desvelarà tres dels contes escrits pels germans Grimm. A El sastre valent , mentre un jove sastre es prepara una llesca de pa amb melmelada, apareixen set mosques empipadores amb ganes de tastar el berenar. Per evitar-ho, el jove agafa un tros de roba i d’un sol cop les mata totes. Content, es penja un cinturó on escriu “set d’un cop”. A Els músics de Bremen , en una granja, un ase sent que el seu amo ha decidit vendre’l perquè el troba massa vell. L’animal, trist i decebut, decideix fugir i anar a la ciutat de Bremen a fer-se músic. A La Caputxeta Vermella , una nena alegre i espavilada ha d’anar a casa de la seva àvia a portar-li el berenar perquè aquesta està molt malalta. Pel camí, un llop afamat i golafre la persegueix.",
+      "url": "https://www.olotcultura.cat/agenda/acte/hora-del-conte-contes-dels-germans-grimm/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-19",
+      "date_end": "2027-01-19",
+      "sessions": [
+        {
+          "date": "2027-01-19",
+          "time": "17:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-0ebc25b530d9",
+      "title": "Mapadeball",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Mapadeball-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Desenes de joves ballen una creació de dansa contemporània Mapadeball és un projecte en què nois i noies d’instituts aprenen a expressar-se a través de la dansa i el moviment. Durant el curs, treballen amb artistes i professors, descobreixen com es crea una coreografia i assagen junts fins a fer una actuació en un teatre davant de famílies, amics i altres alumnes. Mapadeball ofereix una vivència transformadora. A través del llenguatge del moviment, es fomenten valors com la inclusió i la cooperació, trencant prejudicis i demostrant que tothom és vàlid per pujar a l’escenari. Aquest curs es presenta una coreografia de Magí Serra i Jaume Cot titulada Escala 1:1000 , que és una proposta pedagògica i artística que posa el focus en el moviment i la seva relació amb el so i la música. Explora com els dos elements es relacionen, trobant-se, desenganxant-se, unint-se o ignorant-se. La proposta convida els joves a veure l’art escènic com un refugi: un espai on el temps funciona diferent, un lloc per entendre’s i descobrir-se, un bon espai per explorar allò que sovint se subestima. Els alumnes observen la seva realitat immediata i la documenten a través d’àudio, vídeo, text, fotografia o dibuix. Amb l’alumnat de 2n d’ESO i els professors i professores de l’IECor de Maria, l’IE Greda i l’IE Escola Pia. Formadora: Marta Mora",
+      "url": "https://www.olotcultura.cat/agenda/acte/mapadeball-7/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-19",
+      "date_end": "2027-01-19",
+      "sessions": [
+        {
+          "date": "2027-01-19",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-1c7b806fab60",
+      "title": "Mapadeball",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Mapadeball-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Desenes de joves ballen una creació de dansa contemporània Mapadeball és un projecte en què nois i noies d’instituts aprenen a expressar-se a través de la dansa i el moviment. Durant el curs, treballen amb artistes i professors, descobreixen com es crea una coreografia i assagen junts fins a fer una actuació en un teatre davant de famílies, amics i altres alumnes. Mapadeball ofereix una vivència transformadora. A través del llenguatge del moviment, es fomenten valors com la inclusió i la cooperació, trencant prejudicis i demostrant que tothom és vàlid per pujar a l’escenari. Aquest curs es presenta una coreografia de Magí Serra i Jaume Cot titulada Escala 1:1000 , que és una proposta pedagògica i artística que posa el focus en el moviment i la seva relació amb el so i la música. Explora com els dos elements es relacionen, trobant-se, desenganxant-se, unint-se o ignorant-se. La proposta convida els joves a veure l’art escènic com un refugi: un espai on el temps funciona diferent, un lloc per entendre’s i descobrir-se, un bon espai per explorar allò que sovint se subestima. Els alumnes observen la seva realitat immediata i la documenten a través d’àudio, vídeo, text, fotografia o dibuix. Amb l’alumnat de 2n d’ESO i els professors i professores de l’IECor de Maria, l’IE Greda i l’IE Escola Pia. Formadora: Marta Mora",
+      "url": "https://www.olotcultura.cat/agenda/acte/mapadeball-8/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-20",
+      "date_end": "2027-01-20",
+      "sessions": [
+        {
+          "date": "2027-01-20",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-5c8887d50873",
+      "title": "Secrets",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/SECRETS-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Clown i teatre visual i d’objectes És una proposta íntima, còmica i poètica pensada per a un públic adult (més de 12 anys), amb un format cuidat i adaptable a espais no convencionals, que genera una experiència molt propera amb els espectadors. Partim d’un treball de recerca i d’observació d’allò quotidià per escriure la dramatúrgia i, a partir d’aquí, improvisem amb el personatge i els objectes. Entrellacem escenes còmiques i gamberres protagonitzades pel personatge Stefi amb escenes poètiques mitjançant el teatre visual i d’objectes. La protagonista és una dona gran, l’Stefi, que ens mostra el seu particular univers d’una manera íntima i propera. Ens condueix a un espai secret on habiten els secrets i el personatge. Entrellaçant escenes còmiques i gamberres protagonitzades pel personatge Stefi amb escenes poètiques mitjançant el teatre visual i d’objectes. On guardem els secrets? Què pesen els secrets? Quant val un secret? Quan et diuen no ho diguis, què passa? Com es van modificant quan passen del bocaorella. Són necessaris els secrets? Què passa amb els secrets quan són descoberts? Segons la crítica de Zirkólika, es tracta d’una proposta que destaca per la seva sensibilitat, imaginació i capacitat de transformar un univers íntim en una experiència compartida amb el públic. Idea i producció: Cia. Anna Confetti Dramatúrgia: Xavier Bobés i Anna Alavedra Direcció del teatre d’objectes i visual: Xavier Bobés Escenografia i attrezzo: Pep Aymerich, Miquel Ollé i Anna Alavedra Personatge Stefi: Anna Confetti Disseny de llums: Sergi Torns Música original: Joan Bramon Regidor a escena: Mika Lecuyer Tècnic de so i llums: Pol García Comunicació: Anna Codina",
+      "url": "https://www.olotcultura.cat/agenda/acte/secrets-2/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-21",
+      "date_end": "2027-01-21",
+      "sessions": [
+        {
+          "date": "2027-01-21",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-bb56820c6fca",
+      "title": "Secrets",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/SECRETS-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Clown i teatre visual i d’objectes És una proposta íntima, còmica i poètica pensada per a un públic adult (més de 12 anys), amb un format cuidat i adaptable a espais no convencionals, que genera una experiència molt propera amb els espectadors. Partim d’un treball de recerca i d’observació d’allò quotidià per escriure la dramatúrgia i, a partir d’aquí, improvisem amb el personatge i els objectes. Entrellacem escenes còmiques i gamberres protagonitzades pel personatge Stefi amb escenes poètiques mitjançant el teatre visual i d’objectes. La protagonista és una dona gran, l’Stefi, que ens mostra el seu particular univers d’una manera íntima i propera. Ens condueix a un espai secret on habiten els secrets i el personatge. Entrellaçant escenes còmiques i gamberres protagonitzades pel personatge Stefi amb escenes poètiques mitjançant el teatre visual i d’objectes. On guardem els secrets? Què pesen els secrets? Quant val un secret? Quan et diuen no ho diguis, què passa? Com es van modificant quan passen del bocaorella. Són necessaris els secrets? Què passa amb els secrets quan són descoberts? Segons la crítica de Zirkólika, es tracta d’una proposta que destaca per la seva sensibilitat, imaginació i capacitat de transformar un univers íntim en una experiència compartida amb el públic. Idea i producció: Cia. Anna Confetti Dramatúrgia: Xavier Bobés i Anna Alavedra Direcció del teatre d’objectes i visual: Xavier Bobés Escenografia i attrezzo: Pep Aymerich, Miquel Ollé i Anna Alavedra Personatge Stefi: Anna Confetti Disseny de llums: Sergi Torns Música original: Joan Bramon Regidor a escena: Mika Lecuyer Tècnic de so i llums: Pol García Comunicació: Anna Codina",
+      "url": "https://www.olotcultura.cat/agenda/acte/secrets-3/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-21",
+      "date_end": "2027-01-21",
+      "sessions": [
+        {
+          "date": "2027-01-21",
+          "time": "21:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-d4ac1f33186e",
+      "title": "Cine Club: “Fatherland”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/fatherland_blog.jpeg",
+      "municipality": "Olot",
+      "venue": "Cines Olot",
+      "category": null,
+      "description": "FATHERLAND se centra en la relació entre l’escriptor i Premi Nobel Thomas Mann i la seva filla Erika, actriu, escriptora i pilot de carreres. La història arrenca l’estiu de 1949, en plena Guerra Freda, quan pare i filla emprenen un viatge emocional i desafiant en un Buik negre a través d’una Alemanya en ruïnes. El seu periple els porta des de Frankfort (dominada pels Estats Units), fins a la Weimar controlada per la Unió Soviètica. Thomas Mann s’ha d’enfrontar a una pàtria dividida i a una profunda fractura familiar. Una pel·lícula que explora temes com la identitat, la família, l’amor i la culpa enmig l’agitació i la confusió que va generar l’Europa de la postguerra. Organitza: Cine Club Olot",
+      "url": "https://www.olotcultura.cat/agenda/acte/cine-club-fatherland/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-22",
+      "date_end": "2027-01-22",
+      "sessions": [
+        {
+          "date": "2027-01-22",
+          "time": "21:30"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-42acee5c5a71",
       "title": "Què ens ensenyen els infants sobre innovació mèdica?",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/cor-interrogants-de-la-ciencia.jpg",
@@ -610,6 +933,82 @@
       ]
     },
     {
+      "id": "Olot Cultura-0c5c9c35bcfb",
+      "title": "Raúl Rodríguez",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/RAUL-RODRIGUEZ-agenda-web.jpeg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "Un viatge sonor que fusiona flamenc amb múltiples estils Raúl Rodríguez presenta, en aquest espectacle en viu, les composicions dels seus tres llibres-disc, i culmina, així, la seva trilogia creativa sobre l’antropomúsica dels sons del Carib afroandalús. Amb el seu propi instrument, el Tres Flamenco, i acompanyat per Juanfe Pérez (baix) i Jimmy González (bateria), en aquest 3F Power Trio , Raúl Rodríguez ens ofereix un directe que parteix del flamenc i obre les seves fronteres cap a músiques com el rock, el jazz, el son, la troba, el blues, l’afrobeat, la cobla i la psicodèlia dins de la música constantment viva i en evolució que demostra la capacitat integradora de la cultura andalusa. Raúl Rodríguez: Tres Flamenco i veu Juanfe Pérez: baix Jimmy González: bateria",
+      "url": "https://www.olotcultura.cat/agenda/acte/raul-rodriguez/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-23",
+      "date_end": "2027-01-23",
+      "sessions": [
+        {
+          "date": "2027-01-23",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-8f183b4e56fe",
+      "title": "Taller d’enquadernació",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/taller-enquadernacio_museu-sants-2027.jpeg",
+      "municipality": "Olot",
+      "venue": "Museu dels Sants",
+      "category": null,
+      "description": "Endinsa’t en el món de l’enquadernació artesanal i converteix cartrons, papers i fils en un llibret únic i original. Aprendràs, pas a pas, un dels tipus de relligat japonès i com s’elaboren unes cobertes de protecció. No cal experiència prèvia, només curiositat i ganes de deixar-te portar pel procés i crear una peça especial. Organitzen Museus d’Olot i La Iera",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-denquadernacio/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-23",
+      "date_end": "2027-01-23",
+      "sessions": [
+        {
+          "date": "2027-01-23",
+          "time": "10:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-92fb06583d59",
+      "title": "Taller familiar: Minerals que fan història",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Minerals-que-fan-historia.jpg",
+      "municipality": "Olot",
+      "venue": "Espai Cràter",
+      "category": null,
+      "description": "Des de la prehistòria, els minerals i les seves propietats han despertat la curiositat de les persones i han tingut un paper fonamental en el desenvolupament de les societats. En aquest taller descobrirem quins minerals s’amaguen en els objectes quotidians i coneixerem els impactes ambientals i socials de la seva extracció. Finalment, ens posarem en la pell d’enginyers i enginyeres per dissenyar un nou invent a partir de roques i minerals. Organitza: Espai Cràter",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-familiar-minerals-que-fan-historia/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-23",
+      "date_end": "2027-01-23",
+      "sessions": [
+        {
+          "date": "2027-01-23",
+          "time": "10:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-7a387dfe879b",
+      "title": "Xerrada: “El Gabinet de curiositats de Can Bolòs, un llegat científic i cultural conservat in situ a la mateixa casa, únic a Europa”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/gabinet-de-cursiositat-can-bolos_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Espai Cràter",
+      "category": null,
+      "description": "Una conferència per conèixer l’excepcionalitat del Gabinet de curiositats de Can Bolòs i els treballs de restauració, conservació i documentació impulsats per l’Ajuntament d’Olot i la família Bolòs, amb l’assessorament científic de l’Institut Botànic de Barcelona. Ho organitzen: Museus d’Olot i Espai Cràter (Ajuntament d’Olot) Amb la col·laboració de: PEHOC",
+      "url": "https://www.olotcultura.cat/agenda/acte/xerrada-el-gabinet-de-curiositats-de-can-bolos-un-llegat-cientific-i-cultural-conservat-in-situ-a-la-mateixa-casa-unic-a-europa/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-23",
+      "date_end": "2027-01-23",
+      "sessions": [
+        {
+          "date": "2027-01-23",
+          "time": "11:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-d073154b7486",
       "title": "Cobla Bisbal Jove",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/bisbal-jove_blog.jpg",
@@ -618,6 +1017,25 @@
       "category": null,
       "description": "De la mà de la Cobla Bisbal Jove neix el projecte Funk & Cobla, el qual fusiona l’estil de la música funk amb les sonoritats i instruments característics de la cobla. Així doncs, aquesta formació ens ofereix un repertori que recupera els clàssics del funk de Stevie Wonder, James Brown, The Jackson 5, Amy Winehouse, Earth Wind & Fire, etc., combinats amb sardanes versionades al més pur estil funk, a més d’alguns temes propis composts per membres interns de la Cobla Bisbal Jove. És una mescla de sonoritats que segur que no us deixarà indiferents! Organitza: Cobla Bisbal Jove amb la col·laboració de la Diputació de Girona",
       "url": "https://www.olotcultura.cat/agenda/acte/cobla-bisbal-jove/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-24",
+      "date_end": "2027-01-24",
+      "sessions": [
+        {
+          "date": "2027-01-24",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-a0d6f2fa283b",
+      "title": "Me la bufa",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Me-la-bufa-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Espectacle d’humor solidari amb Creu Roja A l’escenari, músics i improvisadors juguen plegats. Cada escena es construeix a partir del que diu el públic, que proposa i marca el rumb de tot plegat. Un dels punts forts de l’espectacle és la xaranga Bufant Fort Street Band, que acompanya i potencia cada esquetx dels membres Del Gremi. El seu potencial no s’esgota en una funció, ja que és un organisme viu: cada espectacle és una nova oportunitat per incorporar novetats, explorar nous codis i sorprendre el públic. Lluny de repetir-se, el format apunta a créixer, evolucionar i consolidar-se com una experiència sempre fresca i imprevisible. Direcció artística: Anna Aumatell i Genís Casals Improvisadors: Anna Aumatell, Genís Casals i Tere Solà",
+      "url": "https://www.olotcultura.cat/agenda/acte/me-la-bufa-2/",
       "source": "Olot Cultura",
       "date_start": "2027-01-24",
       "date_end": "2027-01-24",
@@ -644,6 +1062,44 @@
         {
           "date": "2027-01-24",
           "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-d77dc04fa33f",
+      "title": "“Menjar, créixer i descobrir: l’alimentació dels 0 als 3 anys”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/menjar-creixer-i-descobrir_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Escola Bressol La Gredera del Morrot",
+      "category": null,
+      "description": "Durant aquesta xerrada parlarem de la introducció dels aliments en la primera infància, des de l’inici de l’alimentació complementària fins a la consolidació d’uns hàbits saludables. Compartirem recomanacions pràctiques per acompanyar aquest procés de manera segura, respectuosa i adaptada a les necessitats de cada infant. Una xerrada emmarcada dins el cicle Aula de família.",
+      "url": "https://www.olotcultura.cat/agenda/acte/menjar-creixer-i-descobrir-lalimentacio-dels-0-als-3-anys/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-25",
+      "date_end": "2027-01-25",
+      "sessions": [
+        {
+          "date": "2027-01-25",
+          "time": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-635e01f816ad",
+      "title": "Morning Sun",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Morning-sun-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Tres dones, tres vides que es despleguen amb les seves alegries i els seus misteris, amb les seves victòries i les seves derrotes “M’he tornat una mica invisible. Ningú em mira. No com abans. Arribes a una edat i la gent deixa de mirar-te. Deixen d’observar-te.” La ciutat està viva. Joni Mitchell canta, els amics i els amants van i venen, i els clients habituals del bar de sempre canvien. A mesura que passen els anys, la vida d’una dona es revela amb tota la seva complexitat i misteri en aquest apassionant text sobre mares i filles i inicis i finals a la ciutat de Nova York. Autoria: Simon Stephens Traducció: Adriana Nadal Direcció: Pau Roca Intèrprets: Míriam Iscla, Anna Güell i Mima Garriga Escenografia: Paula Bosch Vestuari: Pol Cornudella Il·luminació: Quim Algora Música i so: Guillem Rodríguez Moviment: Alba Sáez",
+      "url": "https://www.olotcultura.cat/agenda/acte/morning-sun/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-29",
+      "date_end": "2027-01-29",
+      "sessions": [
+        {
+          "date": "2027-01-29",
+          "time": "20:00"
         }
       ]
     },
@@ -686,6 +1142,215 @@
       ]
     },
     {
+      "id": "Olot Cultura-829b8bdc0a0e",
+      "title": "Ray Gelato – Enric Peidro Quintet",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/RAY-GELATO-ENRIC-PEIDRO-3-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "Dos mestres del saxo al capdavant d’un quintet consolidat que transmet complicitat, energia i elegància Els saxofonistes tenors Ray Gelato i Enric Peidro no necessiten presentació per als amants del swing i el jazz clàssic, ja que ambdós compten amb una trajectòria més que sòlida, extenses discografies i col·laboracions i aparicions en infinitat de festivals de l’escena internacional. Quasi deu anys després del seu primer concert junts coliderant aquest quintet, la formació s’ha convertit en un projecte estable que els dos saxofonistes han decidit mantenir actiu al marge dels altres compromisos professionals i amb el qual han actuat en gran nombre de festivals i clubs de jazz de tot Europa.",
+      "url": "https://www.olotcultura.cat/agenda/acte/ray-gelato-enric-peidro-quintet/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-30",
+      "date_end": "2027-01-30",
+      "sessions": [
+        {
+          "date": "2027-01-30",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-b6e411b2f4f3",
+      "title": "Taller de màscares de Carnaval",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Taller-mascares-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Museu dels Sants",
+      "category": null,
+      "description": "Només han d'agafar entrada els infants. Recomanat a partir de 4 anys. Els infants han de venir acompanyants d’un adult",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-de-mascares-de-carnaval/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-30",
+      "date_end": "2027-01-30",
+      "sessions": [
+        {
+          "date": "2027-01-30",
+          "time": "11:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-7c600cf137cd",
+      "title": "Vermut musical: Kincalla",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/kincalla_blog.jpg",
+      "municipality": "Olot",
+      "venue": "La Volianna del Parc Nou",
+      "category": null,
+      "description": "Kincalla és una banda de rock formada el 2015 a Olot. Amb influències del rock clàssic dels anys 70 i 80, combinem riffs contundents i melodies amb caràcter. Les seves lletres neixen d’experiències reals i reflexions personals que connecten amb el públic. Mantenen viu l’esperit del rock sense renunciar a una personalitat pròpia i una mirada actual. Organitza: La Volianna del Parc Nou",
+      "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-kincalla/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-30",
+      "date_end": "2027-01-30",
+      "sessions": [
+        {
+          "date": "2027-01-30",
+          "time": "12:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-f05a05688f0f",
+      "title": "Dansem!",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Dansem-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "La dansa de la Garrotxa balla contra la pobresa i l’exclusió social Al Teatre Principal d’Olot s’hi veuran tots els tipus de danses que es fan a la Garrotxa. Des dels clàssics tutús fins als vestits de farbalans, passant per les espardenyes de vetes i els peus descalços. Gairebé tots els grups, escoles, esbarts i altres associacions de la comarca que es dediquen a la dansa seran presents en aquest acte solidari amb Càritas Garrotxa, que ens convidarà a estimar i a viure la justícia tot construint una societat més compromesa en la defensa de la dignitat i la igualtat per a tothom. Organitza: Càritas Garrotxa Amb la participació de l’Esbart d’Olot, Capoeira Comanegra, Casa Cultural D’Andalusia, CorArt – Eva Durban, Escola Violetta Arp, Esbart Marboleny, Art Movement Break Dance, Grimaldidance, Agrupació Sardanista Olot, Country qui pugui, Marta Munyoz, Phax Said Cheik Ahamada, Marta Martínez i Gimnàs Ani Totfitness Amb la col·laboració de Mònica Font",
+      "url": "https://www.olotcultura.cat/agenda/acte/dansem-2/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-31",
+      "date_end": "2027-01-31",
+      "sessions": [
+        {
+          "date": "2027-01-31",
+          "time": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-3e4f7644678a",
+      "title": "Vermut musical: Soulight duo",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/soulight_blog.jpg",
+      "municipality": "Olot",
+      "venue": "La Volianna del Parc Nou",
+      "category": null,
+      "description": "Soulight és un duo integrat per Arantza Lacasa a la veu i Marcelo Valente a la guitarra elèctrica. El so del duo pulsa entre el soul, el blues, el jazz i “el patrimoni sonor del Brasil”, creant una atmosfera càlida i emotiva. Soulight convida al públic a endinsar-se en un viatge sonor amb ànima de ritme i sensibilitat melòdica. Organitza: La Volianna del Parc Nou",
+      "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-soulight-duo/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-31",
+      "date_end": "2027-01-31",
+      "sessions": [
+        {
+          "date": "2027-01-31",
+          "time": "12:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-3d4f4c238593",
+      "title": "Acorar",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/ACORAR-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Acorar transforma una escena quotidiana en una reflexió universal sobre la identitat i la memòria col·lectiva Acorar és una reflexió sobre la identitat col·lectiva dels pobles, sobre què és allò que ens defineix, sobre què és allò que fa que —encara— existeixi la nostra comunitat. El text pren per excusa narrativa la descripció d’una jornada de matances a Mallorca. I d’aquí el títol de l’espectacle. La d’acorar era una feina reservada al més expert, perquè no és gens senzilla de fer, i avui en dia ben pocs en saben. A partir d’un minúscul fet casolà, oferim una visió universal que provoca una reflexió en l’espectador sobre el seu món més íntim. Arribarem a la secreta intimitat de cada un perquè allò que oferim és universal. Celebrem tots junts el desè aniversari d’ Acorar , el multipremiat text de Toni Gomila, que des de la seva estrena, l’any 2011, no ha baixat dels escenaris. Com diu Gomila, “veurem si han envellit les idees i els passatges d’aquell dia de matances, si aquesta rondalla que hem fet viure a tants i tants indrets encara conserva un bri de vigència. Mentre sigui així, així l’anirem explicant per pobles i ciutats as long as a hundred of us remain alive ”. Text i interpretació: Toni Gomila Direcció: Rafel Duran Ajudant de direcció: Antònia Jaume Espai escènic i vestuari: Rafel Lladó Il·luminació i so: Rafel Febrer Vídeo: Jaume Miralles Pintura tèxtil: Pere Terrassa Màscara: Margalida Munar Veus en off: Antònia Jaume i Miquel Torrens",
+      "url": "https://www.olotcultura.cat/agenda/acte/acorar/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-04",
+      "date_end": "2027-02-04",
+      "sessions": [
+        {
+          "date": "2027-02-04",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-0cd95f77bfe0",
+      "title": "“Quan parlem de límits, a què ens referim? Per què són IMPORTANTS? Què vol dir posar límits amb respecte i amor?”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/quan-parlem-de-limits_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Escola Bressol La Gredera del Morrot",
+      "category": null,
+      "description": "Acompanyar a créixer a les nostres criatures implica posar límits. Aquesta és una tasca sovint difícil, confosa i plena de responsabilitat. Trobar-hi el sentit i saber com gestionar el dia a dia amb les nostres criatures sense castigar i sense que “tot valgui” és un dels reptes dels nostres temps. En aquest espai en parlarem i hi reflexionarem. Xerrada emmarcada dins el cicle Aula de família.",
+      "url": "https://www.olotcultura.cat/agenda/acte/quan-parlem-de-limits-a-que-ens-referim-per-que-son-importants-que-vol-dir-posar-limits-amb-respecte-i-amor/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-04",
+      "date_end": "2027-02-04",
+      "sessions": [
+        {
+          "date": "2027-02-04",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-6fc7a4364935",
+      "title": "Tura Sala",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Tura-Sala-Front-1-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "La cantant garrotxina i finalista d’ Eufòria presenta en directe el seu disc de debut Tura Sala és una cantant i compositora garrotxina de vint-i-sis anys establerta a Barcelona que s’ha guanyat un espai propi dins de l’escena musical emergent. La seva trajectòria combina l’experiència escènica com a actriu i cantant solista, arran del seu pas pel concurs de talent català Eufòria 25/26 (finalista), amb una visió artística molt personal, expressada a través d’un projecte en solitari honest, directe i amb identitat pròpia. Després del llançament dels seus primers senzills en català, que han tingut una gran acollida, Tura Sala continua consolidant el so i la identitat artística dins de l’escena catalana amb el seu disc Pilot(o) automàtic(o) , que recull totes les seves experiències en un directe magnètic i molt enèrgic per a aquest 2027.",
+      "url": "https://www.olotcultura.cat/agenda/acte/tura-sala/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-05",
+      "date_end": "2027-02-05",
+      "sessions": [
+        {
+          "date": "2027-02-05",
+          "time": "22:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-3afcb7963d2d",
+      "title": "Garrotxinàrius",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/casum-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "PREU: taller: 5 euros anticipada i 6 euros a taquilla; ball: 10 euros anticipada i 12 euros a taquilla; tallers+ball: 10 euros",
+      "url": "https://www.olotcultura.cat/agenda/acte/garrotxinarius-6/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-06",
+      "sessions": [
+        {
+          "date": "2027-02-06",
+          "time": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-f7a91cb491e3",
+      "title": "Garrotxinàrius: ball i concert",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/casum-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "PREU: taller: 5 euros anticipada i 6 euros a taquilla; ball: 10 euros anticipada i 12 euros a taquilla; tallers+ball: 10 euros",
+      "url": "https://www.olotcultura.cat/agenda/acte/garrotxinarius-duplicate-1/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-06",
+      "sessions": [
+        {
+          "date": "2027-02-06",
+          "time": "22:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-3a4267a32492",
+      "title": "Visita guiada al Gabinet de curiositats de Can Bolòs",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/gabinet-de-cursiositat-can-bolos_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Can Bolòs",
+      "category": null,
+      "description": "El valor i la singularitat del Gabinet de curiositats de Can Bolòs rau en la seva excepcional col·lecció de botànica, zoologia, fòssils, minerals, gravats o pintures, i també en la seva extensa biblioteca. Entrar al Gabinet és com entrar en una cambra de meravelles del segle XVIII congelada en el temps. Com si encara hi poguéssim trobar al farmacèutic i naturalista Francesc Xavier de Bolòs treballant a la taula del seu despatx rodejat de llibres, classificant i etiquetant tota mena d’objectes de la seva extraordinària col·lecció científica. Ho organitzen: Museus d’Olot i Espai Cràter (Ajuntament d’Olot) Amb la col·laboració de: PEHOC",
+      "url": "https://www.olotcultura.cat/agenda/acte/visita-guiada-al-gabinet-de-curiositats-de-can-bolos/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-06",
+      "sessions": [
+        {
+          "date": "2027-02-06",
+          "time": "10:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-b5c239c0278c",
       "title": "“El meu poble”, d’Albert Capel",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/el-meu-poble_agenda-web.jpg",
@@ -701,6 +1366,63 @@
         {
           "date": "2027-02-07",
           "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-0297ce0a09da",
+      "title": "Club de lectura: ‘La intrusa’, d’Irene Pujadas",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/la-intrusa_agenda.jpg",
+      "municipality": "Olot",
+      "venue": "Biblioteca Marià Vayreda",
+      "category": null,
+      "description": "Places limitades a 20 persones. Inscripcions a partir del 12 de gener a les 18 h al taulell de la Biblioteca Marià Vayreda",
+      "url": "https://www.olotcultura.cat/agenda/acte/club-de-lectura-la-intrusa-direne-pujadas/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-09",
+      "date_end": "2027-02-09",
+      "sessions": [
+        {
+          "date": "2027-02-09",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-f2c5e5faa535",
+      "title": "Espectacle de narració i objectes: Nangilima. Els contes d’Astrid Lindgren",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/9febrer_NANGILIMA-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Biblioteca Marià Vayreda",
+      "category": null,
+      "description": "Quan tenia vuit anys vaig trobar recer a la casa de Pippi Långstrump. M’adormia somiant tenir un mico, un cavall i dues trenes ben llargues. Astrid Lindgren, l’autora, era una escriptora plena d’arbres, de rius, de flors, d’aventures i de personatges entranyables. He escollit cinc històries basades en la seva vida i obra per narrar-les amb la boca, les mans i els boscos. Fixeu-vos-hi: se m’ha omplert el cos de paisatges! “Crec que va ser molt bonic ser nen a l’època dels cavalls, abans que per les carreteres i els camins pul·lulessin els automòbils. I quan veure un aeroplà era cosa rara.” (Astrid Lindgren)",
+      "url": "https://www.olotcultura.cat/agenda/acte/espectacle-de-narracio-i-objectes-nangilima-els-contes-dastrid-lindgren/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-09",
+      "date_end": "2027-02-09",
+      "sessions": [
+        {
+          "date": "2027-02-09",
+          "time": "17:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-c81b496c0d2a",
+      "title": "Història d’un lladre",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Historia-lladre-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Tres personatges històrics, dos de literaris i un altre de real (Don Quixot, Sancho Panza i Pere Rocaguinarda), es troben per casualitat enmig de l’espessor d’un bosc Una ficció possible dins d’un context històric determinat: un bosc als voltants de Barcelona del segle XVII. Uns buscaven el mar, que mai havien vist, i l’altre? Aquest és el misteri que hauran de resoldre tots plegats. El sentit de la recerca, d’aquell que dubta sobre quina decisió cabdal ha de prendre ara mateix. Sobre aquest dubte i la idea d’acceptar-se a un mateix, més enllà de les convencions socials i normatives. Què fer, a què o a qui ser fidel? A partir d’aquest gairebé enigma existencial, aquests tres personatges viuran situacions hilarants, plenes de poesia, música i humor, tot recordant que sovint els personatges clàssics dels nostres llibres ho han estat perquè també ens explicaven i ens narraven a nosaltres mateixos i els nostres dubtes. Un viatge iniciàtic per emprendre junts on les ensenyances d’uns i altres completen aquesta ficció rica i divertida en arguments, però que no està gens lluny d’una manera de viure fantasiosa i honesta, en definitiva, d’una altra manera de viure. La de tots aquells qui senten i pensen diferent. Un projecte creat des de l’admiració a la història que escriu Carles Batlle, capitanejada des de la música i l’espai sonor d’Arnau Obiols, i des de l’admiració a totes i cadascuna de les persones que hi treballen. Ja que des del primer dia a tots ens ha impactat, per tot el que explica i com ho explica. Deu ser que, d’alguna manera, el seu desig, l’hem convertit en el nostre. Direcció: Joan Arqué Dramatúrgia: Carles Batlle Intèrprets: Queralt Albinyana, Laura Calvet, Arnau Obiols i Ireneu Tranis Música i espai sonor: Arnau Obiols Espai: Adrià Pinar Disseny i construcció de titelles: Carlos Gallardo Hernández Vestuari: Rosa Lugo Il·luminació: Anna Boix Disseny del so: Marc Jódar",
+      "url": "https://www.olotcultura.cat/agenda/acte/historia-dun-lladre/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-11",
+      "date_end": "2027-02-11",
+      "sessions": [
+        {
+          "date": "2027-02-11",
+          "time": "20:00"
         }
       ]
     },
@@ -724,6 +1446,120 @@
       ]
     },
     {
+      "id": "Olot Cultura-1c93e1fcbfea",
+      "title": "Inauguració de l’exposició de Joan Carrillo",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Carrillo-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala Oberta 2 del Museu de la Garrotxa Entrada gratuïta Més informació de l’exposició en aquest enllaç . Entrada gratuïta",
+      "category": null,
+      "description": null,
+      "url": "https://www.olotcultura.cat/agenda/acte/inauguracio-de-lexposicio-de-joan-carrillo/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-13",
+      "date_end": "2027-02-13",
+      "sessions": [
+        {
+          "date": "2027-02-13",
+          "time": "12:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-5e90da66f3e6",
+      "title": "Taller de vidre. Crea el teu colibrí de vidre",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/taller-de-vidre-museu-dels-sants-2027.jpg",
+      "municipality": "Olot",
+      "venue": "Museu dels Sants",
+      "category": null,
+      "description": "Gaudeix d’una experiència única per endinsar-te al món del vidre. Una oportunitat per aprendre el procés de tall, polit, soldadura… i convertir-te en vitraller per un dia. Un tastet a través del qual et submergiràs en la màgia dels colors, reflexos i textures fins a acabar creant un colibrí de vidre que et podràs endur a casa. No cal experiència prèvia. Organitzen Museus d’Olot i La Iera",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-de-vidre-crea-el-teu-colibri-de-vidre/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-13",
+      "date_end": "2027-02-13",
+      "sessions": [
+        {
+          "date": "2027-02-13",
+          "time": "10:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-737995d04c82",
+      "title": "Lear",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Lear-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Un text breu, directe i incisiu, que ens obliga a preguntar-nos si ens agrada realment el teatre que veiem i si estem d’acord amb el paper que té en la nostra societat Un crític teatral que fa anys que està retirat es veu empès a assistir a una representació d’ El rei Lear en un dels teatres més importants de Barcelona. L’experiència li suscita un enfilall de reflexions sobre l’obra, el teatre català i el món de la cultura, cosa que posa per escrit, unes setmanes més tard, en un text en què les va entreteixint amb records personals. Aquest és el plantejament de Lear , l’obra amb què Francesc Meseguer va guanyar el XLI Premi Born de Teatre 2016 i que ha estat publicada recentment per Arola Editors. Creació: Col·lectiu 124 km Direcció: Laia Rodríguez San Juan i Josep Maria Gifreu Dramatúrgia i interpretació: Francesc Meseguer Il·luminació i audiovisuals: Josep Maria Gifreu Vestuari i escenografia: Laia Rodríguez San Juan Col·laboració: La Filanda (La Garriga) i El Foment (Sant Joan Despí)",
+      "url": "https://www.olotcultura.cat/agenda/acte/lear/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-18",
+      "date_end": "2027-02-18",
+      "sessions": [
+        {
+          "date": "2027-02-18",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-425d21603faf",
+      "title": "Passejant amb Santiago Rusiñol",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Dossier_PassejantSantiagoRusinol-1-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Biblioteca Marià Vayreda",
+      "category": null,
+      "description": "Una invitació a redescobrir l’obra i el pensament d’un dels grans referents de la cultura catalana: Santiago Rusiñol. Un artista polifacètic que va saber capturar l’esperit de la seva època amb una mirada crítica i poètica. Aquest espectacle valora la vigència dels textos de Rusiñol, utilitzant el teatre com a vehicle per reflexionar sobre temes universals com la llibertat, l’art i la condició humana. Amb un enfocament contemporani i captivador, ens transporta a un món on la cultura i la tradició es troben amb els reptes de la modernitat.",
+      "url": "https://www.olotcultura.cat/agenda/acte/passejant-amb-santiago-rusinol/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-18",
+      "date_end": "2027-02-18",
+      "sessions": [
+        {
+          "date": "2027-02-18",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-7f65bd381e53",
+      "title": "Jofre Bardagí interpreta Serrat",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/foto-juan-miguel-morales-23-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Un recorregut emocional pel cançoner de Serrat amb una acurada posada en escena Un concert que neix a partir del projecte discogràfic Jofre Bardagí interpreta Serrat i que porta a l’escenari una selecció de cançons fonamentals del repertori del mestre, revisitades des d’una mirada contemporània, personal i profundament honesta. Lluny de l’homenatge convencional o de l’exercici nostàlgic, Bardagí proposa una lectura actual d’aquestes cançons, respectant sempre la seva essència, però permetent-se explorar-les des de nous paisatges sonors i emocionals. El resultat és un espectacle que dialoga amb l’obra de Serrat des del present, reivindicant la vigència i la universalitat d’unes cançons que continuen interpel·lant-nos avui. La relació de Jofre Bardagí amb l’obra de Joan Manuel Serrat va molt més enllà de l’admiració artística. En Jofre és fill de Josep Maria Bardagí, una de les figures més importants de la música popular catalana que, durant anys, va ser un dels músics de referència d’ El noi del Poble Sec , participant com a guitarrista, arranjador i director musical en nombrosos projectes i gires del cantautor. Hi ha cançons que formen part de la memòria col·lectiva. Cançons que han acompanyat diverses generacions i que continuen trobant nous significats amb el pas del temps. L’obra de Joan Manuel Serrat pertany a aquesta categoria excepcional.",
+      "url": "https://www.olotcultura.cat/agenda/acte/jofre-bardagi-interpreta-serrat/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-19",
+      "date_end": "2027-02-19",
+      "sessions": [
+        {
+          "date": "2027-02-19",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-2e8cdcf8eb64",
+      "title": "Mons naturals",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/exposicio-mons-naturals_blog.jpg",
+      "municipality": "Olot",
+      "venue": "La Volianna del Parc Nou",
+      "category": null,
+      "description": "Ferran Guerrero és un artista que explora la bellesa salvatge i fràgil de la natura a través de la tinta i el traç. La seva obra neix del contrast entre l’ordre i el caos, entre la línia controlada i el gest visceral. Amb una estètica que oscil·la entre el grunge i l’expressiu, Guerrero converteix cada animal, muntanya o escletxa de roca en una forma viva, plena d’energia i emoció. El seu llenguatge visual es construeix amb línies que bateguen, taques que respiren i textures que evoquen matèria i ànima. No busca la perfecció formal, sinó la veritat del moviment, la tensió del traç, el desordre que revela essència. Darrere de cada obra hi ha un diàleg amb la natura, una observació atenta dels seus silencis i rugits, dels seus cabells despentinats i la seva vulnerabilitat. L’univers de Ferran Guerrero és un crit i una carícia alhora. Un recordatori que el món natural continua sent un espai de rebel·lia i poesia i que el traç, quan surt de les entranyes, pot convertir la tinta en pell, el paper en respir i el caos en veritat. Organitza: La Volianna del Parc Nou",
+      "url": "https://www.olotcultura.cat/agenda/acte/mons-naturals/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-19",
+      "date_end": "2027-02-19",
+      "sessions": [
+        {
+          "date": "2027-02-19",
+          "time": null
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-1834b206df2d",
       "title": "Què tenen en comú un huracà i la vida? Biodiversitat i termodinàmica",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/vida-i-huraca-grans-interrogants-de-la-ciencia.jpg",
@@ -743,6 +1579,63 @@
       ]
     },
     {
+      "id": "Olot Cultura-df30754a9861",
+      "title": "Inauguració de l’exposició “Leonci Quera, del cànon a la innovació”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Quera-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala Oberta del Museu de la Garrotxa",
+      "category": null,
+      "description": "Més informació de l’exposició en aquest enllaç . També hi haurà l’obertura de l’exposició participativa de la Sala Oberta 3: “Fes-te un Quera”.",
+      "url": "https://www.olotcultura.cat/agenda/acte/inauguracio-de-lexposicio-leonci-quera-del-canon-a-la-innovacio/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-20",
+      "date_end": "2027-02-20",
+      "sessions": [
+        {
+          "date": "2027-02-20",
+          "time": "12:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-003adc522abc",
+      "title": "Taller familiar: Laboratori de mons volcànics",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Laboratori-de-mons-volcanics.jpg",
+      "municipality": "Olot",
+      "venue": "Espai Cràter",
+      "category": null,
+      "description": "Què fa tan especials els volcans de la Garrotxa? En aquest taller explorarem les formes, els colors i els elements que caracteritzen el nostre paisatge volcànic. A partir d’aquesta descoberta, crearem els nostres minimons volcànics, un espai on imaginar, experimentar i crear les nostres històries volcàniques. Organitza: Espai Cràter",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-familiar-laboratori-de-mons-volcanics-2/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-20",
+      "date_end": "2027-02-20",
+      "sessions": [
+        {
+          "date": "2027-02-20",
+          "time": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-b24c6d45461b",
+      "title": "La truita",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/La-Truita-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "La truita parla d’amor, de menjar, de família, de mort, de valors universals, de comunitarisme, d’avui en dia A La truita , una parella que s’acosta a l’edat de jubilació acaba de mudar-se a un petit poble per obrir-hi una petita fleca ecològica. Casa nova, vida nova, diuen. Un diumenge, reuneixen les seves tres filles i les parelles respectives per l’aniversari del pare. La filla mitjana, però, arriba amb un peix: una truita. Lactopescovegetariana, no menjarà la vedella que ha preparat la seva mare amb tant d’amor. De fet, és principalment d’això que parlaran. Per què no fa com tothom? Què significa “tenir conviccions”? I conviccions de què, exactament? És adequat defensar les nostres conviccions quan fan mal als altres? Mentrestant, el pare té un anunci important per fer. Segons explica el seu autor, a La truita “volia parlar d’aquells en què no ens fixem, en els quals mai no ens interessem, invisibilitzats no per qüestions polítiques (que és el que fem amb els violents, els bojos o els pobres), sinó simplement per omissió, per falta d’interès. Aquells que, de generació en generació, pensen en el món, intenten representar-lo o representar-se’l, però que finalment no ho fan mai”. Autoria: Baptiste Amann Traducció: Carles Batlle Direcció: Ferran Utzet Intèrprets: Emma Vilarasau, Jordi Boixaderas, Maria Rodríguez, Carlota Olcina, Júlia Bonjoch Arnau Puig, Marc Bosch i Tai Fati Escenografia: Albert Pascual Disseny dels llums: Guillem Gelabert Disseny del so: Guillem Rodríguez Disseny audiovisual: Francesc Isern Treball de text: Sergi Belbel",
+      "url": "https://www.olotcultura.cat/agenda/acte/la-truita/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-21",
+      "date_end": "2027-02-21",
+      "sessions": [
+        {
+          "date": "2027-02-21",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-ec7af2c09d8b",
       "title": "“La deixa Vilagran”",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/la-deixa-vilagran_agenda-web.jpg",
@@ -757,6 +1650,82 @@
       "sessions": [
         {
           "date": "2027-02-21",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-669f958fda5e",
+      "title": "An-ki",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/0311.cia-ortiga-anki-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Una experiència escènica immersiva i multisensorial que combina titelles, objectes i sons. El públic no només mira i escolta, sinó que es mou i viu l’espai en primera persona An-ki és una experiència teatral immersiva i familiar. Un relat sobre l’origen i el destí de la humanitat. Prové de les arrels sumèries An (‘cel’) i Ki (‘terra’), que, conjuntament, signifiquen univers. An-ki és la veu de la terra, la llavor, l’arbre i el fruit. An-ki es la memòria del món. An-ki es l’imaginari que crea una nena, Adja, per sostenir la seva realitat, on ombres de gegants apareixen entre els boscos fent caure els seus somnis. Adja i la seva família buscaran les arrels del seu passat i l’esperança del seu futur, per fer front a l’existència deplorable a què s’enfronten. Direcció artística: Íngrid Codina i Guillem Geronès Autors: Íngrid Codina i Guillem Geronès Interpretació: Clara Centenera, Íngrid Codina i Guillem Geronès Música: Mika Lecuyer Il·luminació: Andreu Fàbregas i Albert Mossoll Escenografia: Rui Macedo i Guillem Geronès Mirada externa: Prisca Villa, Alejandro Santaforentina i David Martos",
+      "url": "https://www.olotcultura.cat/agenda/acte/an-ki-4/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-24",
+      "date_end": "2027-02-24",
+      "sessions": [
+        {
+          "date": "2027-02-24",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-6ec6aaf09c96",
+      "title": "An-ki",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/0311.cia-ortiga-anki-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Una experiència escènica immersiva i multisensorial que combina titelles, objectes i sons. El públic no només mira i escolta, sinó que es mou i viu l’espai en primera persona An-ki és una experiència teatral immersiva i familiar. Un relat sobre l’origen i el destí de la humanitat. Prové de les arrels sumèries An (‘cel’) i Ki (‘terra’), que, conjuntament, signifiquen univers. An-ki és la veu de la terra, la llavor, l’arbre i el fruit. An-ki es la memòria del món. An-ki es l’imaginari que crea una nena, Adja, per sostenir la seva realitat, on ombres de gegants apareixen entre els boscos fent caure els seus somnis. Adja i la seva família buscaran les arrels del seu passat i l’esperança del seu futur, per fer front a l’existència deplorable a què s’enfronten. Direcció artística: Íngrid Codina i Guillem Geronès Autors: Íngrid Codina i Guillem Geronès Interpretació: Clara Centenera, Íngrid Codina i Guillem Geronès Música: Mika Lecuyer Il·luminació: Andreu Fàbregas i Albert Mossoll Escenografia: Rui Macedo i Guillem Geronès Mirada externa: Prisca Villa, Alejandro Santaforentina i David Martos",
+      "url": "https://www.olotcultura.cat/agenda/acte/an-ki-3/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-25",
+      "date_end": "2027-02-25",
+      "sessions": [
+        {
+          "date": "2027-02-25",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-b269b506963d",
+      "title": "“La importància de la vaga i ‘La càrrega’ de Ramon Casas”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/la-carrega_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Espai Cràter",
+      "category": null,
+      "description": null,
+      "url": "https://www.olotcultura.cat/agenda/acte/la-importancia-de-la-vaga-i-la-carrega-de-ramon-casas/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-25",
+      "date_end": "2027-02-25",
+      "sessions": [
+        {
+          "date": "2027-02-25",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-3fa4bcc31e45",
+      "title": "An-ki",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/0311.cia-ortiga-anki-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Una experiència escènica immersiva i multisensorial que combina titelles, objectes i sons. El públic no només mira i escolta, sinó que es mou i viu l’espai en primera persona An-ki és una experiència teatral immersiva i familiar. Un relat sobre l’origen i el destí de la humanitat. Prové de les arrels sumèries An (‘cel’) i Ki (‘terra’), que, conjuntament, signifiquen univers. An-ki és la veu de la terra, la llavor, l’arbre i el fruit. An-ki es la memòria del món. An-ki es l’imaginari que crea una nena, Adja, per sostenir la seva realitat, on ombres de gegants apareixen entre els boscos fent caure els seus somnis. Adja i la seva família buscaran les arrels del seu passat i l’esperança del seu futur, per fer front a l’existència deplorable a què s’enfronten. Direcció artística: Íngrid Codina i Guillem Geronès Autors: Íngrid Codina i Guillem Geronès Interpretació: Clara Centenera, Íngrid Codina i Guillem Geronès Música: Mika Lecuyer Il·luminació: Andreu Fàbregas i Albert Mossoll Escenografia: Rui Macedo i Guillem Geronès Mirada externa: Prisca Villa, Alejandro Santaforentina i David Martos",
+      "url": "https://www.olotcultura.cat/agenda/acte/an-ki-5/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-26",
+      "date_end": "2027-02-26",
+      "sessions": [
+        {
+          "date": "2027-02-26",
           "time": "18:00"
         }
       ]
@@ -781,6 +1750,139 @@
       ]
     },
     {
+      "id": "Olot Cultura-504bc60d29f4",
+      "title": "An-ki",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/0311.cia-ortiga-anki-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Una experiència escènica immersiva i multisensorial que combina titelles, objectes i sons. El públic no només mira i escolta, sinó que es mou i viu l’espai en primera persona An-ki és una experiència teatral immersiva i familiar. Un relat sobre l’origen i el destí de la humanitat. Prové de les arrels sumèries An (‘cel’) i Ki (‘terra’), que, conjuntament, signifiquen univers. An-ki és la veu de la terra, la llavor, l’arbre i el fruit. An-ki es la memòria del món. An-ki es l’imaginari que crea una nena, Adja, per sostenir la seva realitat, on ombres de gegants apareixen entre els boscos fent caure els seus somnis. Adja i la seva família buscaran les arrels del seu passat i l’esperança del seu futur, per fer front a l’existència deplorable a què s’enfronten. Direcció artística: Íngrid Codina i Guillem Geronès Autors: Íngrid Codina i Guillem Geronès Interpretació: Clara Centenera, Íngrid Codina i Guillem Geronès Música: Mika Lecuyer Il·luminació: Andreu Fàbregas i Albert Mossoll Escenografia: Rui Macedo i Guillem Geronès Mirada externa: Prisca Villa, Alejandro Santaforentina i David Martos",
+      "url": "https://www.olotcultura.cat/agenda/acte/an-ki-6/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-27",
+      "date_end": "2027-02-27",
+      "sessions": [
+        {
+          "date": "2027-02-27",
+          "time": "16:45"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-98d59f128dbb",
+      "title": "An-ki",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/0311.cia-ortiga-anki-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Una experiència escènica immersiva i multisensorial que combina titelles, objectes i sons. El públic no només mira i escolta, sinó que es mou i viu l’espai en primera persona An-ki és una experiència teatral immersiva i familiar. Un relat sobre l’origen i el destí de la humanitat. Prové de les arrels sumèries An (‘cel’) i Ki (‘terra’), que, conjuntament, signifiquen univers. An-ki és la veu de la terra, la llavor, l’arbre i el fruit. An-ki es la memòria del món. An-ki es l’imaginari que crea una nena, Adja, per sostenir la seva realitat, on ombres de gegants apareixen entre els boscos fent caure els seus somnis. Adja i la seva família buscaran les arrels del seu passat i l’esperança del seu futur, per fer front a l’existència deplorable a què s’enfronten. Direcció artística: Íngrid Codina i Guillem Geronès Autors: Íngrid Codina i Guillem Geronès Interpretació: Clara Centenera, Íngrid Codina i Guillem Geronès Música: Mika Lecuyer Il·luminació: Andreu Fàbregas i Albert Mossoll Escenografia: Rui Macedo i Guillem Geronès Mirada externa: Prisca Villa, Alejandro Santaforentina i David Martos",
+      "url": "https://www.olotcultura.cat/agenda/acte/an-ki-7-2/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-27",
+      "date_end": "2027-02-27",
+      "sessions": [
+        {
+          "date": "2027-02-27",
+          "time": "18:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-9fc7c6af2c47",
+      "title": "Eduard Canimas",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Foto-Canimas-3-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "Canimas torna als escenaris amb un repertori que reflexiona sobre les pors, la vulnerabilitat i el renaixement personal Després de deu anys de silenci en una cova volcànica de la Garrotxa, Eduard Canimas reapareix amb La còsmica del caos , un projecte doble que uneix sota el mateix títol un llibre i un nou disc amb dotze cançons inèdites. El llibre recull totes les lletres de les seves cançons, des de “Zitzània” fins a avui, acompanyades de textos autobiogràfics. Pel que fa al disc i al concert en directe, La còsmica del caos és un viatge que neix de la força creativa del caos, de la vulnerabilitat que deixen els incendis vitals, de les pors més penetrants i del goig de travessar-les. Les cançons d’Eduard Canimas són com l’aigua que sorgeix de les deus més fondes de la terra. Eduard Canimas: veu i guitarra Xavi Lloses: piano i artefactes sonors David Ibáñez: guitarra elèctrica, baix, lap steel i ukulele",
+      "url": "https://www.olotcultura.cat/agenda/acte/eduard-canimas-4/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-27",
+      "date_end": "2027-02-27",
+      "sessions": [
+        {
+          "date": "2027-02-27",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-15238d1a19c3",
+      "title": "Inauguració de l’exposició “Fita a Olot. D’aprenent a mestre”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Fita-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Museu dels Sants Entrada gratuïta Més informació de l’exposició en aquest enllaç . Entrada gratuïta",
+      "category": null,
+      "description": null,
+      "url": "https://www.olotcultura.cat/agenda/acte/inauguracio-de-lexposicio-fita-a-olot-daprenent-a-mestre/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-27",
+      "date_end": "2027-02-27",
+      "sessions": [
+        {
+          "date": "2027-02-27",
+          "time": "12:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-46caf89026ad",
+      "title": "Jocs de taula en família",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/02-27-la-juganera-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Biblioteca Marià Vayreda",
+      "category": null,
+      "description": "Matí de jocs en família amb La Juganera. Les famílies podran conèixer i provar un munt de jocs de taula a càrrec d’uns professionals del joc.",
+      "url": "https://www.olotcultura.cat/agenda/acte/jocs-de-taula-en-familia-8/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-27",
+      "date_end": "2027-02-27",
+      "sessions": [
+        {
+          "date": "2027-02-27",
+          "time": "10:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-0cbde34d3f96",
+      "title": "Taller familiar: Minerals que fan història",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Minerals-que-fan-historia.jpg",
+      "municipality": "Olot",
+      "venue": "Espai Cràter",
+      "category": null,
+      "description": "Des de la prehistòria, els minerals i les seves propietats han despertat la curiositat de les persones i han tingut un paper fonamental en el desenvolupament de les societats. En aquest taller descobrirem quins minerals s’amaguen en els objectes quotidians i coneixerem els impactes ambientals i socials de la seva extracció. Finalment, ens posarem en la pell d’enginyers i enginyeres per dissenyar un nou invent a partir de roques i minerals. Organitza: Espai Cràter",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-familiar-minerals-que-fan-historia-2/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-27",
+      "date_end": "2027-02-27",
+      "sessions": [
+        {
+          "date": "2027-02-27",
+          "time": "10:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-c7b60c70e8f2",
+      "title": "Taller: Aprendre a llegir poesia en veu alta",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/olga-cercos_adults-1.jpg",
+      "municipality": "Olot",
+      "venue": "Biblioteca Marià Vayreda",
+      "category": null,
+      "description": "Aprendràs recursos i estratègies per preparar i realitzar una lectura de poesia en veu alta davant d’un públic. Milloraràs les teves competències de lectura en veu alta i treballaràs a partir d’enregistrament. Cal portar el mòbil amb la bateria carregada i poder enregistrar so.",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-aprendre-a-llegir-poesia-en-veu-alta/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-27",
+      "date_end": "2027-02-27",
+      "sessions": [
+        {
+          "date": "2027-02-27",
+          "time": "09:30"
+        }
+      ]
+    },
+    {
       "id": "Cultura Banyoles-6801580c08be",
       "title": "Trio Fortuny",
       "image": "https://cultura.banyoles.cat/img/image/fotos/10362.jpeg?w=1500&aoe=1&q=80&h=1000&zc=1",
@@ -796,6 +1898,63 @@
         {
           "date": "2027-02-27",
           "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-86220bc41a34",
+      "title": "An-ki",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/0311.cia-ortiga-anki-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Una experiència escènica immersiva i multisensorial que combina titelles, objectes i sons. El públic no només mira i escolta, sinó que es mou i viu l’espai en primera persona An-ki és una experiència teatral immersiva i familiar. Un relat sobre l’origen i el destí de la humanitat. Prové de les arrels sumèries An (‘cel’) i Ki (‘terra’), que, conjuntament, signifiquen univers. An-ki és la veu de la terra, la llavor, l’arbre i el fruit. An-ki es la memòria del món. An-ki es l’imaginari que crea una nena, Adja, per sostenir la seva realitat, on ombres de gegants apareixen entre els boscos fent caure els seus somnis. Adja i la seva família buscaran les arrels del seu passat i l’esperança del seu futur, per fer front a l’existència deplorable a què s’enfronten. Direcció artística: Íngrid Codina i Guillem Geronès Autors: Íngrid Codina i Guillem Geronès Interpretació: Clara Centenera, Íngrid Codina i Guillem Geronès Música: Mika Lecuyer Il·luminació: Andreu Fàbregas i Albert Mossoll Escenografia: Rui Macedo i Guillem Geronès Mirada externa: Prisca Villa, Alejandro Santaforentina i David Martos",
+      "url": "https://www.olotcultura.cat/agenda/acte/an-ki-8/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-28",
+      "date_end": "2027-02-28",
+      "sessions": [
+        {
+          "date": "2027-02-28",
+          "time": "12:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-53626f23b460",
+      "title": "An-ki",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/0311.cia-ortiga-anki-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Una experiència escènica immersiva i multisensorial que combina titelles, objectes i sons. El públic no només mira i escolta, sinó que es mou i viu l’espai en primera persona An-ki és una experiència teatral immersiva i familiar. Un relat sobre l’origen i el destí de la humanitat. Prové de les arrels sumèries An (‘cel’) i Ki (‘terra’), que, conjuntament, signifiquen univers. An-ki és la veu de la terra, la llavor, l’arbre i el fruit. An-ki es la memòria del món. An-ki es l’imaginari que crea una nena, Adja, per sostenir la seva realitat, on ombres de gegants apareixen entre els boscos fent caure els seus somnis. Adja i la seva família buscaran les arrels del seu passat i l’esperança del seu futur, per fer front a l’existència deplorable a què s’enfronten. Direcció artística: Íngrid Codina i Guillem Geronès Autors: Íngrid Codina i Guillem Geronès Interpretació: Clara Centenera, Íngrid Codina i Guillem Geronès Música: Mika Lecuyer Il·luminació: Andreu Fàbregas i Albert Mossoll Escenografia: Rui Macedo i Guillem Geronès Mirada externa: Prisca Villa, Alejandro Santaforentina i David Martos",
+      "url": "https://www.olotcultura.cat/agenda/acte/an-ki-9/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-28",
+      "date_end": "2027-02-28",
+      "sessions": [
+        {
+          "date": "2027-02-28",
+          "time": "16:45"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-2f357be92565",
+      "title": "An-ki",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/0311.cia-ortiga-anki-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Una experiència escènica immersiva i multisensorial que combina titelles, objectes i sons. El públic no només mira i escolta, sinó que es mou i viu l’espai en primera persona An-ki és una experiència teatral immersiva i familiar. Un relat sobre l’origen i el destí de la humanitat. Prové de les arrels sumèries An (‘cel’) i Ki (‘terra’), que, conjuntament, signifiquen univers. An-ki és la veu de la terra, la llavor, l’arbre i el fruit. An-ki es la memòria del món. An-ki es l’imaginari que crea una nena, Adja, per sostenir la seva realitat, on ombres de gegants apareixen entre els boscos fent caure els seus somnis. Adja i la seva família buscaran les arrels del seu passat i l’esperança del seu futur, per fer front a l’existència deplorable a què s’enfronten. Direcció artística: Íngrid Codina i Guillem Geronès Autors: Íngrid Codina i Guillem Geronès Interpretació: Clara Centenera, Íngrid Codina i Guillem Geronès Música: Mika Lecuyer Il·luminació: Andreu Fàbregas i Albert Mossoll Escenografia: Rui Macedo i Guillem Geronès Mirada externa: Prisca Villa, Alejandro Santaforentina i David Martos",
+      "url": "https://www.olotcultura.cat/agenda/acte/an-ki-10/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-28",
+      "date_end": "2027-02-28",
+      "sessions": [
+        {
+          "date": "2027-02-28",
+          "time": "18:30"
         }
       ]
     },
@@ -819,6 +1978,120 @@
       ]
     },
     {
+      "id": "Olot Cultura-8eee5841a7d7",
+      "title": "Faberllull: Un temps i un espai entre un lloc i un món",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/exposicio-faberllull.jpg",
+      "municipality": "Olot",
+      "venue": "Can Trincheria",
+      "category": null,
+      "description": "HORARI D'OBERTURA: De dimarts a divendres, de 10 a 13 h i de 16 a 19 h / Dissabtes, d'11 a 14 h i de 16 a 19 h / Diumenges i festius, d'11 a 14 h / Dilluns tancat",
+      "url": "https://www.olotcultura.cat/agenda/acte/faberllull-un-temps-i-un-espai-entre-un-lloc-i-un-mon/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-28",
+      "date_end": "2027-02-28",
+      "sessions": [
+        {
+          "date": "2027-02-28",
+          "time": "13:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-1821fabea800",
+      "title": "Un cotxe",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Un_coche-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Un diàleg entre un creador d’arts escèniques i un Renault 21: la trobada entre dos vells amics en hores baixes L’R21 encarna el paradís perdut de la infantesa i, alhora, l’optimisme econòmic i social de finals dels vuitanta i principis dels noranta a l’Estat espanyol. A partir d’aquesta relació, l’espectacle traça una història sentimental de l’automòbil com a símbol de llibertat, prosperitat i ascens social, avui travessat per la consciència dels seus límits. Entre la memòria personal i la història col·lectiva, l’espectacle proposa una reflexió crítica sobre el passat recent i la necessitat d’imaginar nous futurs. Sense voluntat didàctica ni moralitzadora, la peça permet abordar diverses qüestions que travessen el nostre present: la crisi de la mitjana edat i els imaginaris de masculinitat associats a la conducció, el qüestionament de les promeses de prosperitat que van acompanyar l’auge econòmic de la socialdemocràcia espanyola o la progressiva dissolució del mite de la classe mitjana. Al mateix temps, planteja la necessitat d’imaginar altres formes de vida col·lectiva en un context marcat pel declivi del model energètic i econòmic que va definir el final del segle XX. Amb: Pau Masaló Llorà, Xavier Masaló i M. Àngels Llorà Direcció: Pau Masaló Llorà Dramatúrgia: Ferran Dordal Lalueza i Pau Masaló Llorà Disseny de l’espai i il·luminació: Marc Salicrú Disseny del so: Adrià Girona Disseny del vestuari: Laila Rosato Veu R21: Jordi Oriol Una coproducció de Contenidos Superfluos i la Fundació Joan Brossa – Centre de les Arts Lliures",
+      "url": "https://www.olotcultura.cat/agenda/acte/un-cotxe/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-04",
+      "date_end": "2027-03-04",
+      "sessions": [
+        {
+          "date": "2027-03-04",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-55a2cc4a7f34",
+      "title": "Un cotxe",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Un_coche-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Un diàleg entre un creador d’arts escèniques i un Renault 21: la trobada entre dos vells amics en hores baixes L’R21 encarna el paradís perdut de la infantesa i, alhora, l’optimisme econòmic i social de finals dels vuitanta i principis dels noranta a l’Estat espanyol. A partir d’aquesta relació, l’espectacle traça una història sentimental de l’automòbil com a símbol de llibertat, prosperitat i ascens social, avui travessat per la consciència dels seus límits. Entre la memòria personal i la història col·lectiva, l’espectacle proposa una reflexió crítica sobre el passat recent i la necessitat d’imaginar nous futurs. Sense voluntat didàctica ni moralitzadora, la peça permet abordar diverses qüestions que travessen el nostre present: la crisi de la mitjana edat i els imaginaris de masculinitat associats a la conducció, el qüestionament de les promeses de prosperitat que van acompanyar l’auge econòmic de la socialdemocràcia espanyola o la progressiva dissolució del mite de la classe mitjana. Al mateix temps, planteja la necessitat d’imaginar altres formes de vida col·lectiva en un context marcat pel declivi del model energètic i econòmic que va definir el final del segle XX. Amb: Pau Masaló Llorà, Xavier Masaló i M. Àngels Llorà Direcció: Pau Masaló Llorà Dramatúrgia: Ferran Dordal Lalueza i Pau Masaló Llorà Disseny de l’espai i il·luminació: Marc Salicrú Disseny del so: Adrià Girona Disseny del vestuari: Laila Rosato Veu R21: Jordi Oriol Una coproducció de Contenidos Superfluos i la Fundació Joan Brossa – Centre de les Arts Lliures",
+      "url": "https://www.olotcultura.cat/agenda/acte/un-cotxe-1/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-05",
+      "date_end": "2027-03-05",
+      "sessions": [
+        {
+          "date": "2027-03-05",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-00773c56e11d",
+      "title": "Taller familiar: Laboratori de mons volcànics",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Laboratori-de-mons-volcanics.jpg",
+      "municipality": "Olot",
+      "venue": "Espai Cràter",
+      "category": null,
+      "description": "Què fa tan especials els volcans de la Garrotxa? En aquest taller explorarem les formes, els colors i els elements que caracteritzen el nostre paisatge volcànic. A partir d’aquesta descoberta, crearem els nostres minimons volcànics, un espai on imaginar, experimentar i crear les nostres històries volcàniques. Organitza: Espai Cràter",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-familiar-laboratori-de-mons-volcanics-3/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-06",
+      "date_end": "2027-03-06",
+      "sessions": [
+        {
+          "date": "2027-03-06",
+          "time": "10:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-7bcc1072d388",
+      "title": "Visita guiada al Gabinet de curiositats de Can Bolòs",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/gabinet-de-cursiositat-can-bolos_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Can Bolòs",
+      "category": null,
+      "description": "El valor i la singularitat del Gabinet de curiositats de Can Bolòs rau en la seva excepcional col·lecció de botànica, zoologia, fòssils, minerals, gravats o pintures, i també en la seva extensa biblioteca. Entrar al Gabinet és com entrar en una cambra de meravelles del segle XVIII congelada en el temps. Com si encara hi poguéssim trobar al farmacèutic i naturalista Francesc Xavier de Bolòs treballant a la taula del seu despatx rodejat de llibres, classificant i etiquetant tota mena d’objectes de la seva extraordinària col·lecció científica. Ho organitzen: Museus d’Olot i Espai Cràter (Ajuntament d’Olot) Amb la col·laboració de: PEHOC",
+      "url": "https://www.olotcultura.cat/agenda/acte/visita-guiada-al-gabinet-de-curiositats-de-can-bolos-2/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-06",
+      "date_end": "2027-03-06",
+      "sessions": [
+        {
+          "date": "2027-03-06",
+          "time": "10:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-207710371222",
+      "title": "A Step and a Half, Circ Nacional de Palestina",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Palestinian-Circus1-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Dansa, circ i teatre per explicar els reptes del poble palestí Step and a Half (Un pas i mig) és un espectacle de circ contemporani inspirat en la dansa folklòrica palestina dabkeh , i en particular en el seu pas icònic wahdeh w nos (‘un i mig’). La peça combina dansa tradicional, acrobàcia i teatre físic per construir un llenguatge escènic propi, i on el circ esdevé una extensió natural del cos, la comunitat i la vida quotidiana. A partir d’aquesta fusió, l’espectacle revisita el dabkeh més enllà del seu context festiu i el situa com a espai de memòria i resistència. El treball corporal col·lectiu, basat en el ritme, la repetició i la interdependència, reflecteix la força del grup davant l’adversitat i posa en relleu la importància de preservar el patrimoni cultural palestí. La peça aborda, des d’una mirada física i poètica, els reptes contemporanis del poble palestí, incidint en la relació entre identitat, territori i resistència cultural. Sense renunciar a la seva dimensió política, proposa una experiència escènica accessible i emocional que connecta amb públics diversos. L’espectacle es va presentar internacionalment al Glastonbury Festival 2025, dins la programació d’arts escèniques, consolidant la seva projecció fora del context local i situant-lo en circuits de creació contemporània amb mirada social. Step and a Half esdevé, així, un punt de trobada entre tradició i innovació, i una celebració de la identitat col·lectiva i la resistència a través del llenguatge universal del cos. Amb la col·laboració de la Garrotxa amb Palestina",
+      "url": "https://www.olotcultura.cat/agenda/acte/a-step-and-a-half-circ-nacional-de-palestina/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-07",
+      "date_end": "2027-03-07",
+      "sessions": [
+        {
+          "date": "2027-03-07",
+          "time": "17:30"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-c8575f9f3d34",
       "title": "“1 Home, 1 Dona”",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/1-home-1-dona_agenda-web.jpg",
@@ -834,6 +2107,196 @@
         {
           "date": "2027-03-07",
           "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-47e69b44f923",
+      "title": "Club de lectura: ‘Els nostres infinits dies comptats’, de Claire Fuller",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/els-nostres-infinits-dies-comptats_agenda.jpg",
+      "municipality": "Olot",
+      "venue": "Biblioteca Marià Vayreda",
+      "category": null,
+      "description": "Places limitades a 20 persones. Inscripcions a partir del 9 de febrer a les 18 h al taulell de la Biblioteca Marià Vayreda",
+      "url": "https://www.olotcultura.cat/agenda/acte/club-de-lectura-els-nostres-infinits-dies-comptats-de-claire-fuller/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-09",
+      "date_end": "2027-03-09",
+      "sessions": [
+        {
+          "date": "2027-03-09",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-0d2e8a27d574",
+      "title": "Hora del conte: ‘Els oficis oblidats (contes i oficis d’abans)’",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/9marc_ALbert-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Biblioteca Marià Vayreda",
+      "category": null,
+      "description": "Els contes populars són un gran magatzem de memòria i de records del passat, i aquesta vegada hi farem un viatge per aprendre les feines i els oficis dels protagonistes d’alguns dels contes més famosos. T’ha picat la curiositat? Vols saber quines feines i oficis eren els més populars fa cinquanta, cent o dos-cents anys? Sabries dir-me quina era la feina d’en Pere i el llop? O de l’àvia de la Caputxeta Vermella?",
+      "url": "https://www.olotcultura.cat/agenda/acte/hora-del-conte-els-oficis-oblidats-contes-i-oficis-dabans/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-09",
+      "date_end": "2027-03-09",
+      "sessions": [
+        {
+          "date": "2027-03-09",
+          "time": "17:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-1dee98d01979",
+      "title": "Persona",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Persona-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Lectura dramàtica escenificada i col·loqui posterior del text de l’espectacle que s’estrenarà a Olot la tardor del 2027 Anansi, el Senyor Aranya i amo de totes les històries, compareix davant del públic envoltat de màscares per explicar un conte. O potser una mentida. Perquè tota identitat comença sempre amb una història. A través de llegendes africanes, records autobiogràfics i episodis de la Catalunya contemporània, Anansi teixeix una teranyina de relats en què una màscara porta a una altra, i cada història revela una nova manera d’entendre qui som. A mig camí entre el conte, la poesia escènica i el metateatre, Anansi explora la identitat com una construcció narrativa: un conjunt de noms, records, mirades i creences que acabem confonent amb una veritat immutable. Com la seva pròpia teranyina, l’obra entrellaça mite i realitat, humor i filosofia, experiència viscuda i al·legoria, per recordar-nos que som les històries que ens expliquen, les que expliquem als altres i, sobretot, les que decidim creure. I que, al capdavall, tota màscara és una ficció. Però també una forma de realitat. Intèrpret: Usu Tambadou Text: Marcel Clement Direcció: Victòria Boixadera Espai sonor: Juli Aymi Disseny de l’espai: Marta Rodríguez Rojas",
+      "url": "https://www.olotcultura.cat/agenda/acte/persona/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-10",
+      "date_end": "2027-03-10",
+      "sessions": [
+        {
+          "date": "2027-03-10",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-ef57005cf7af",
+      "title": "Festival MOT 2027",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/mot-2027.jpg",
+      "municipality": "Olot",
+      "venue": "Olot",
+      "category": null,
+      "description": "Comissariat per David Guzman, el festival MOT 2027 està dedicat a la família en la literatura. Tota la informació al web del festiva l.",
+      "url": "https://www.olotcultura.cat/agenda/acte/festival-mot-2027/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-11",
+      "date_end": "2027-03-11",
+      "sessions": [
+        {
+          "date": "2027-03-11",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-f7af1130f089",
+      "title": "Festival MOT 2027",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/mot-2027.jpg",
+      "municipality": "Olot",
+      "venue": "Olot",
+      "category": null,
+      "description": "Comissariat per David Guzman, el festival MOT 2027 està dedicat a la família en la literatura. Tota la informació al web del festiva l.",
+      "url": "https://www.olotcultura.cat/agenda/acte/festival-mot-2027-2/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-12",
+      "date_end": "2027-03-12",
+      "sessions": [
+        {
+          "date": "2027-03-12",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-f47289fc9be3",
+      "title": "Festival MOT 2027",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/mot-2027.jpg",
+      "municipality": "Olot",
+      "venue": "Olot",
+      "category": null,
+      "description": "Comissariat per David Guzman, el festival MOT 2027 està dedicat a la família en la literatura. Tota la informació al web del festiva l.",
+      "url": "https://www.olotcultura.cat/agenda/acte/festival-mot-2027-2-2/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-13",
+      "date_end": "2027-03-13",
+      "sessions": [
+        {
+          "date": "2027-03-13",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-419524580cf4",
+      "title": "Taula rodona: “Un mar de possibilitats: descobrim el ventall d’oportunitats de continuïtat formativa”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/taula-rodona.-un-mar-de-possibilitats_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "Espai de diàleg i descoberta adreçat a famílies per conèixer les diferents opcions formatives després de l’ESO. A través de testimonis reals de joves i una conversa dinamitzada per una experta en orientació, es donaran a conèixer itineraris, oportunitats i experiències que ajudin a ampliar la mirada sobre els camins educatius i professionals possibles. Xerrada emmarcada dins el cicle Aula de família.",
+      "url": "https://www.olotcultura.cat/agenda/acte/taula-rodona-un-mar-de-possibilitats-descobrim-el-ventall-doportunitats-de-continuitat-formativa/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-16",
+      "date_end": "2027-03-16",
+      "sessions": [
+        {
+          "date": "2027-03-16",
+          "time": "18:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-4139e049efa0",
+      "title": "“La Barcelona del 1902, entorn urbà i social”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/la-carrega_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Espai Cràter",
+      "category": null,
+      "description": null,
+      "url": "https://www.olotcultura.cat/agenda/acte/la-barcelona-del-1902-entorn-urba-i-social/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-18",
+      "date_end": "2027-03-18",
+      "sessions": [
+        {
+          "date": "2027-03-18",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-20ad9ad74c8c",
+      "title": "Everafter",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Everafter-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Peça ambientada en un univers k-punk de superherois potencials Dins un règim de realisme capitalista, Everafter és el projecte pilot més ambiciós de la megacorporació WKW III. Es tracta d’una demo d’hiperrealitat playbour dissenyada per extreure rendibilitat de la promesa d’autorealització il·limitada. En aquesta demo viuen els seus set primers metahabitants, que esperen incessantment que el projecte esdevingui, reduint-los a becaris perpetus en una suspensió performativa del potencial. El públic accedeix a aquest multivers com un inversor que participa en una experiència de turista voyeur, observant de prop la realitat d’aquest món en construcció. Creada per Guillem Jiménez el 2019, laSADCUM és un projecte de dansa amb dues peces de petit format i dues de gran format. Aquestes s’han vist a espais com el Mercat de les Flors, Teatros del Canal de Madrid, De Singel d’Anvers, el CCCB o Paral·lel 62 de Barcelona, entre d’altres. També han format part de programes educatius i de mediació, i han dut a terme dues exposicions (“Classmates” el 2020 i “Twink twink twink” el 2022). Han rebut nombrosos premis pels seus diferents espectacles. Aquesta peça es presenta Olot en el marc del Mercat de les Flors en gira. Autoria: laSADCUM Direcció i coreografia: Guillem Jiménez Assistència en la coreografia: Marina Fueyo Interpretació: Judit Amengual, Laia Camps, Mei-Li Dong, Martí Forcada, Guillem Jiménez, Johann Pérez i Sau-Ching Wong Dramatúrgia: Yessi Perse i Roberto Fratini Composició musical: Alejandro Da Rocha i Guillem Jiménez Vestuari: Tes Rosmeri Escenografia: Guillem Jiménez Il·luminació: Oscila Disseny gràfic: Ahmad Hammoud Fotografia: Alan Gomis Vídeo: MerciXula Mirada externa: Vera Palomino, Javi Valls i Juan Galo Producció: Lila Brick (Muntsa Roca i Tina Martí) i Blanca Sartorius",
+      "url": "https://www.olotcultura.cat/agenda/acte/everafter/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-19",
+      "date_end": "2027-03-19",
+      "sessions": [
+        {
+          "date": "2027-03-19",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-8f2c8249238d",
+      "title": "Retrats de la natura",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/retrats-de-la-natura.jpg",
+      "municipality": "Olot",
+      "venue": "Escola Municipal d’Expressió",
+      "category": null,
+      "description": "Blanca Martí porta la fauna i el detall de la natura a l’Escola Municipal d’Expressió. Aquest hivern, l’espai expositiu de l’Escola Municipal d’Expressió d’Olot acull una exposició d’il·lustració científica i naturalista de Blanca Martí, il·lustradora de reconeguda trajectòria. La mostra ofereix un recull acurat d’obres que endinsen el visitant en el món de la natura i dels animals, amb peces dedicades a cabirols, granotes o ximpanzés. Aquesta exposició ens apropa a una mirada observadora, sensible i detallada de la fauna i dels entorns naturals, on l’estil de l’autora combina el rigor naturalista amb un domini impecable del gouache i l’acrílic, retornant-nos una mica al verd dels boscos. És una oportunitat magnífica per gaudir de la seva obra, especialment pensada per als amants de la natura, el dibuix i la il·lustració. L’exposició es podrà visitar del 8 de gener al 19 de març, a l’Escola Municipal d’Expressió d’Olot. No us perdeu aquesta immersió en el món de la il·lustració científica i naturalista! Organitza: Escola Municipal d’Expressió",
+      "url": "https://www.olotcultura.cat/agenda/acte/retrats-de-la-natura/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-19",
+      "date_end": "2027-03-19",
+      "sessions": [
+        {
+          "date": "2027-03-19",
+          "time": null
         }
       ]
     },
@@ -857,6 +2320,101 @@
       ]
     },
     {
+      "id": "Olot Cultura-f82722baba67",
+      "title": "Taller de llibret de textures",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Taller-llibret-de-textures-2027-1.jpg",
+      "municipality": "Olot",
+      "venue": "Museu dels Sants",
+      "category": null,
+      "description": "En aquest taller explorarem les possibilitats de la textura a través de l’estampació, el monotip, el traç i l’experimentació amb diferents eines i materials. Crearem un petit llibret amb el recull de textures en què cada pàgina serà una descoberta, un espai per jugar, provar i deixar emergir formes inesperades. Un procés d’exploració i experimentació que ens convida a despertar la creativitat i a gaudir del fet de crear. Organitzen: Museu dels Sants i La Iera",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-de-llibret-de-textures/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-20",
+      "date_end": "2027-03-20",
+      "sessions": [
+        {
+          "date": "2027-03-20",
+          "time": "10:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-631b44acc867",
+      "title": "Viktorija Pilatovic Quartet",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Foto-Viktorija-Pilatovic-quartet-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "Narració poètica, harmonies sofisticades, virtuosisme i una gran profunditat emocional Viktorija Pilatovic és una cantant de jazz, compositora i lletrista nascuda a Lituània, que destaca com una de les veus més originals del jazz actual. Amb quatre àlbums de música original, la seva obra ha estat difosa per NPR Live Sessions, DownBeat, RTVE i JazzinEurope. El saxofonista Greg Osby la descriu com “una de les millors de la nova onada de cantautors contemporanis”. Viktorija ha col·laborat amb icones internacionals com Michael League (Snarky Puppy), Banda Magda, Petros Klampanis (coproductor de Skybridges), Jorge Pardo, Antonio Serrano i Perico Sambeat. També apareix al costat de Sílvia Pérez Cruz a Voces , de Sambeat, i participa a Minimalism , d’Osby. Ha actuat en més de vint països i en festivals destacats com el Festival de Jazz de Madrid, Supernova Jazz Blast, Vilnius Mama Jazz, Sopot Jazz o Grenoble Metropole Jazz Festival, entre d’altres. És professora al Berklee College of Music (València) i a Musikene (Sant Sebastià). Actualment està de gira amb el seu quartet presentant la música del seu proper cinquè àlbum, Seven Letters , que es publicarà el 6 de febrer del 2027. Viktorija Pilatovic: veu i composicions Albert Palau: piano Miquel Álvarez: contrabaix Quique Ramírez: bateria",
+      "url": "https://www.olotcultura.cat/agenda/acte/viktorija-pilatovic-quartet/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-20",
+      "date_end": "2027-03-20",
+      "sessions": [
+        {
+          "date": "2027-03-20",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-edb655adac56",
+      "title": "Taller familiar: Laboratori de mons volcànics",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Laboratori-de-mons-volcanics.jpg",
+      "municipality": "Olot",
+      "venue": "Espai Cràter",
+      "category": null,
+      "description": "Què fa tan especials els volcans de la Garrotxa? En aquest taller explorarem les formes, els colors i els elements que caracteritzen el nostre paisatge volcànic. A partir d’aquesta descoberta, crearem els nostres minimons volcànics, un espai on imaginar, experimentar i crear les nostres històries volcàniques. Organitza: Espai Cràter",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-familiar-laboratori-de-mons-volcanics-4/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-26",
+      "date_end": "2027-03-26",
+      "sessions": [
+        {
+          "date": "2027-03-26",
+          "time": "16:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-ddf5826395d7",
+      "title": "Taller familiar: Minerals que fan història",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Minerals-que-fan-historia.jpg",
+      "municipality": "Olot",
+      "venue": "Espai Cràter",
+      "category": null,
+      "description": "Des de la prehistòria, els minerals i les seves propietats han despertat la curiositat de les persones i han tingut un paper fonamental en el desenvolupament de les societats. En aquest taller descobrirem quins minerals s’amaguen en els objectes quotidians i coneixerem els impactes ambientals i socials de la seva extracció. Finalment, ens posarem en la pell d’enginyers i enginyeres per dissenyar un nou invent a partir de roques i minerals. Organitza: Espai Cràter",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-familiar-minerals-que-fan-historia-3/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-27",
+      "date_end": "2027-03-27",
+      "sessions": [
+        {
+          "date": "2027-03-27",
+          "time": "17:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-340093386d22",
+      "title": "El botí",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/El-boti-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Una comèdia radicalment irreverent sobre la corrupció moral de la societat La història ens fa viure les peripècies d’un taüt, el corresponent cadàver i el substanciós botí fruit de l’assalt a un banc. Tot comença amb la mort de la senyora McLeavy. El seu fill Hal, juntament amb el seu amic Dennis, ha robat un banc i necessita amagar els diners. Decideixen ocultar el botí dins el taüt de la mare morta, buidant-ne el cos i col·locant-lo en un armari. El pare, el senyor McLeavy, és un catòlic devot i força ingenu. També apareix la infermera Fay, que aparentment cuida la família, però en realitat és una dona manipuladora amb interessos econòmics (s’ha casat diverses vegades amb homes moribunds per heretar-ne els diners). La situació es complica amb l’arribada de l’inspector Truscott, un policia corrupte i sospitós que investiga tant el robatori del banc com possibles irregularitats relacionades amb la mort. A mesura que avança l’obra, els personatges mostren una total manca d’escrúpols morals, i les institucions com la policia, l’Església i la família queden ridiculitzades. Com tots els escriptors satírics, Joe Orton era realista. Direcció: Miquel Gòrriz Traducció: Marc Rosich Amb: Pere Arquillué, Albert Pérez, Mari Ribera, Joan Esteve, Marc Tarrida Aribau i Roberto G. Alonso Escenografia: Max Glaenzel i Josep Iglesias Vestuari: Ariadna Parra Ajudant de direcció i moviment: Ferran Carvajal Il·luminació: Toni Ubach",
+      "url": "https://www.olotcultura.cat/agenda/acte/el-boti/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-02",
+      "date_end": "2027-04-02",
+      "sessions": [
+        {
+          "date": "2027-04-02",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-bfe096818caf",
       "title": "“Temps moderns”, de Charles Chaplin",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/Temps-moderns_agenda-web.jpg",
@@ -872,6 +2430,215 @@
         {
           "date": "2027-04-02",
           "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-63769334c9f1",
+      "title": "Ariel Brínguez",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Ariel-Bringuez-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "Una fusió d’arrels afrocubanes i jazz contemporani Latidos presenta Ariel Brínguez com a compositor i líder al capdavant d’un quintet de solidesa extraordinària. La seva música original combina una marcada força melòdica, arranjaments minuciosos i llibertat en la improvisació, en un repertori on la complicitat i la personalitat dels seus integrants són part essencial del seu so. L’arrel afrocubana es troba amb les influències adquirides durant més de dos dècades de vida i trajectòria artística a Europa, i dona forma a un llenguatge propi, fruit també de la seva evolució com a autor. Sense etiquetes ni fórmules previsibles, Latidos proposa un jazz de gran riquesa musical i emocional: una proposta que aconsegueix la seva màxima expressió en directe. Ariel Brínguez: saxo soprano i tenor, composició i direcció artística Iñigo Ruiz de Gordejuela: piano Yandi Martínez: contrabaix Javier Sánchez: guitarra Rodney Barreto, bateria.",
+      "url": "https://www.olotcultura.cat/agenda/acte/ariel-bringuez/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-03",
+      "date_end": "2027-04-03",
+      "sessions": [
+        {
+          "date": "2027-04-03",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-ff0478368bc9",
+      "title": "Visita guiada al Gabinet de curiositats de Can Bolòs",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/gabinet-de-cursiositat-can-bolos_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Can Bolòs",
+      "category": null,
+      "description": "El valor i la singularitat del Gabinet de curiositats de Can Bolòs rau en la seva excepcional col·lecció de botànica, zoologia, fòssils, minerals, gravats o pintures, i també en la seva extensa biblioteca. Entrar al Gabinet és com entrar en una cambra de meravelles del segle XVIII congelada en el temps. Com si encara hi poguéssim trobar al farmacèutic i naturalista Francesc Xavier de Bolòs treballant a la taula del seu despatx rodejat de llibres, classificant i etiquetant tota mena d’objectes de la seva extraordinària col·lecció científica. Ho organitzen: Museus d’Olot i Espai Cràter (Ajuntament d’Olot) Amb la col·laboració de: PEHOC",
+      "url": "https://www.olotcultura.cat/agenda/acte/visita-guiada-al-gabinet-de-curiositats-de-can-bolos-3/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-03",
+      "date_end": "2027-04-03",
+      "sessions": [
+        {
+          "date": "2027-04-03",
+          "time": "10:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-34e771be7da2",
+      "title": "We Fear – Episodi 6: La santedat de l’abisme",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/We-fear-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Lloc secret",
+      "category": null,
+      "description": "Una peça que s’inspira en les històries de santes i sants per parlar del present We Fear és un projecte d’arts en viu creat el 2017 que explora la dimensió polièdrica de la por com a emoció universal, defensiva i alhora paralitzant. A través de relats, imatges i accions performatives que combinen realitat i ficció, la peça s’adapta i evoluciona amb cada context local i moment històric. Concebut com un laboratori viu i un espai íntim de trobada, utilitza la ritualització escènica per activar comunitats, teixir memòria compartida i connectar les vivències concretes amb les universals. En el marc del festival Això al poble no li agradarà, We Fear presenta el seu sisè episodi: una proposta que deixa enrere el desassossec i el dol dels capítols anteriors per centrar-se en la recerca d’allò que ens dona pau i que ens sosté. El punt de partida es recolza en un imaginari molt arrelat a la nostra cultura: les vides de santes i sants. Prenent aquesta tradició per parlar del nostre avui —de la mateixa manera que els relats de miracles i santuaris van acompanyar durant generacions les pors i les incerteses col·lectives—, es busquen noves referències quotidianes per preguntar-se si ens podem imaginar altres maneres de viure. La peça final del capítol 6 es podrà veure a Pontós, en el marc del festival Això al poble no li agradarà 2027. A Olot acollirem la companyia en residència als Museus d’Olot i podrem veure un assaig o sortida de residència el 8 d’abril. Creació i interpretació: Eva Marichalar-Freixa i Jordi Duran Roldós I per acabar la jornada del festival Això al poble no li agradarà a Olot: de 19 a 22.30 h, a Cala Salchicha, exposicions, expressions, accions, degustacions i altres sorpreses!",
+      "url": "https://www.olotcultura.cat/agenda/acte/we-fear-episodi-6-la-santedat-de-labisme/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-08",
+      "date_end": "2027-04-08",
+      "sessions": [
+        {
+          "date": "2027-04-08",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-7a8118377e1f",
+      "title": "We Fear – Episodi 6: La santedat de l’abisme",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/We-fear-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Lloc secret",
+      "category": null,
+      "description": "Una peça que s’inspira en les històries de santes i sants per parlar del present We Fear és un projecte d’arts en viu creat el 2017 que explora la dimensió polièdrica de la por com a emoció universal, defensiva i alhora paralitzant. A través de relats, imatges i accions performatives que combinen realitat i ficció, la peça s’adapta i evoluciona amb cada context local i moment històric. Concebut com un laboratori viu i un espai íntim de trobada, utilitza la ritualització escènica per activar comunitats, teixir memòria compartida i connectar les vivències concretes amb les universals. En el marc del festival Això al poble no li agradarà, We Fear presenta el seu sisè episodi: una proposta que deixa enrere el desassossec i el dol dels capítols anteriors per centrar-se en la recerca d’allò que ens dona pau i que ens sosté. El punt de partida es recolza en un imaginari molt arrelat a la nostra cultura: les vides de santes i sants. Prenent aquesta tradició per parlar del nostre avui —de la mateixa manera que els relats de miracles i santuaris van acompanyar durant generacions les pors i les incerteses col·lectives—, es busquen noves referències quotidianes per preguntar-se si ens podem imaginar altres maneres de viure. La peça final del capítol 6 es podrà veure a Pontós, en el marc del festival Això al poble no li agradarà 2027. A Olot acollirem la companyia en residència als Museus d’Olot i podrem veure un assaig o sortida de residència el 8 d’abril. Creació i interpretació: Eva Marichalar-Freixa i Jordi Duran Roldós I per acabar la jornada del festival Això al poble no li agradarà a Olot: de 19 a 22.30 h, a Cala Salchicha, exposicions, expressions, accions, degustacions i altres sorpreses!",
+      "url": "https://www.olotcultura.cat/agenda/acte/we-fear-episodi-6-1/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-08",
+      "date_end": "2027-04-08",
+      "sessions": [
+        {
+          "date": "2027-04-08",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-2f420552211d",
+      "title": "“Ara ja sé les lletres… Despertem el gust per llegir en família”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/despertem-el-gust-per_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Espai Cràter",
+      "category": null,
+      "description": "Xerrada per a famílies del cicle inicial de primària, orientada a donar recursos, eines perquè les famílies motivin i acompanyin als infants que s’inicien en la lectura. (Hi haurà un taller orientat als infants en paral·lel). Xerrada emmarcada dins el cicle Aula de família.",
+      "url": "https://www.olotcultura.cat/agenda/acte/ara-ja-se-les-lletres-despertem-el-gust-per-llegir-en-familia/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-08",
+      "date_end": "2027-04-08",
+      "sessions": [
+        {
+          "date": "2027-04-08",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-29e1a676cc53",
+      "title": "Judit Neddermann & GIO Symphonia",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/JUDIT-NEDDERMANN-10-ANYS-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Deu anys de trajectòria marcada per la poètica de la vida i l’amor per la música “Quan canto amb orquestra sento la veu embolcallada, elevada i magnificada. Em desperta l’emoció i em connecta amb la bellesa de fer música, aquesta misteriosa i eterna recerca. És una sonoritat que em resulta natural tot i l’envergadura i que m’inspira enormement a l’hora de cantar.” La reconeguda cantant i compositora Judit Neddermann s’acompanya de la seva banda i la GIO Symphonia, sota la direcció de Joan Albert Amargós, per celebrar una trajectòria en constant evolució que arriba als deu anys. Judit Neddermann: veu, pandero quadrat i composició Joan Albert Amargós: direcció musical i arranjaments Pau Figueres: guitarra Adrià González: piano Isaac Coll: baix Dídac Fernández: bateria i percussió GIO Symphonia: orquestra",
+      "url": "https://www.olotcultura.cat/agenda/acte/judit-neddermann-gio-symphonia/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-09",
+      "date_end": "2027-04-09",
+      "sessions": [
+        {
+          "date": "2027-04-09",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-142ec739102f",
+      "title": "Núria Andorrà",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Nuria-Andorra-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "Una proposta escènica sensorial on la manipulació d’objectes metàl·lics genera un entorn acústic envoltant que connecta visió, tacte i oïda en temps real Reflectir és una experiència sonora i visual creada en directe per la percussionista Núria Andorrà i el creador sonor Roc Mateu. A través del ritme, de petits motors i de planxes metàl·liques que vibren i reflecteixen la llum, els dos artistes fan que la música cobri vida davant dels ulls del públic. L’espectacle juga amb l’espai: mentre els intèrprets toquen a l’escenari, el so viatja lliurement per tota la sala, apropant-se i allunyant-se dels espectadors. D’aquesta manera, el públic no només mira una actuació de percussió, sinó que se sent completament envoltat per una combinació de ressonàncies, moviment i llums en temps real.",
+      "url": "https://www.olotcultura.cat/agenda/acte/nuria-andorra/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-10",
+      "date_end": "2027-04-10",
+      "sessions": [
+        {
+          "date": "2027-04-10",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-502de54439fc",
+      "title": "Taller d’escultura amb xocolata",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/taller-xocolata-sants.jpg",
+      "municipality": "Olot",
+      "venue": "Museu dels Sants",
+      "category": null,
+      "description": "En aquest taller ens introduirem al món de la xocolata i a les diferents tècniques escultòriques que s’hi apliquen. Reconeixement de la matèria, desplegament de les diferents tècniques, part teòrica i pràctica, manipulació i acabats. Cada alumne crearà la seva obra i se l’endurà. Cal portar davantal. Organitzen: Museus d’Olot i La Iera",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-descultura-amb-xocolata/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-10",
+      "date_end": "2027-04-10",
+      "sessions": [
+        {
+          "date": "2027-04-10",
+          "time": "10:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-d1b27303d8d9",
+      "title": "El nostre refugi galàctic",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Refugi-galactic-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Espectacle intergeneracional immersiu Després de mesos caminant a través de deserts, boscos i valls, desenes de persones de totes les edats es troben en una clariana i es demanen què els ha dut allà. La resposta és el seu desig de ballar, de refer i de compartir la dansa ancestral de Laniakea, com un ritual immemorial. Hauran de construir un refugi, desxifrar mapes i dur a terme aventures galàctiques. Aquesta peça és la tercera part del projecte Falla , que la companyia ha desenvolupat per trobar les connexions entre els conceptes de cosmos, geologia, ancestralitat, memòria i futur. La companyia Azkona-Toloza explora les infinites possibilitats de la poesia i l’antropologia visual, la videocreació lo-fi, la performance i el moviment. Les seves últimes creacions se centren en la relectura de la història oficial i la creació documental pensada per a escena. Els seus treballs s’han presentat en nombrosos teatres i festivals nacionals i internacionals. Direcció i posada en escena: Azkona-Toloza Coreografia: Laida Azkona Goñi Dramatúrgia: Txalo Toloza-Fernández Assistència en la direcció: Raquel Cors Disseny espacial: Xesca Salvà i Azkona-Toloza Grafisme: MiprimerDrop Banda sonora original i disseny sonor: Rodrigo Rammsy Disseny dels llums: Ana Rovira Direcció tècnica: José Pablo Parra Varas Disseny del vestuari: Jorge Dutor Performers: Laida Azkona Goñi, João Lima, Carlota Grau i Txalo Toloza Veu en off: Lur Toloza Azkona",
+      "url": "https://www.olotcultura.cat/agenda/acte/el-nostre-refugi-galactic/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-11",
+      "date_end": "2027-04-11",
+      "sessions": [
+        {
+          "date": "2027-04-11",
+          "time": "17:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-3ec513fcfbbe",
+      "title": "Club de lectura: ‘El crepuscle del món’, de Werner Herzog",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/el-crepuscle-del-mon_agenda.jpg",
+      "municipality": "Olot",
+      "venue": "Biblioteca Marià Vayreda",
+      "category": null,
+      "description": "Places limitades a 20 persones. Inscripcions a partir del 9 de març a les 18 h al taulell de la Biblioteca Marià Vayreda",
+      "url": "https://www.olotcultura.cat/agenda/acte/club-de-lectura-el-crepuscle-del-mon-de-werner-herzog/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-13",
+      "date_end": "2027-04-13",
+      "sessions": [
+        {
+          "date": "2027-04-13",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-c0fa835342dc",
+      "title": "Sismògraf 2027",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/SISMOGRAF-2027.jpg",
+      "municipality": "Olot",
+      "venue": "Olot SISMÒGRAF Més informació a web del festival . SISMÒGRAF",
+      "category": null,
+      "description": null,
+      "url": "https://www.olotcultura.cat/agenda/acte/sismograf-2027/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-15",
+      "date_end": "2027-04-15",
+      "sessions": [
+        {
+          "date": "2027-04-15",
+          "time": "17:00"
         }
       ]
     },
@@ -895,6 +2662,196 @@
       ]
     },
     {
+      "id": "Olot Cultura-6eb2492767e4",
+      "title": "Sismògraf 2027",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/SISMOGRAF-2027.jpg",
+      "municipality": "Olot",
+      "venue": "Olot Més informació a web del festival .",
+      "category": null,
+      "description": null,
+      "url": "https://www.olotcultura.cat/agenda/acte/sismograf-2027-1/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-16",
+      "date_end": "2027-04-16",
+      "sessions": [
+        {
+          "date": "2027-04-16",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-3a68a84a1cb0",
+      "title": "La llegenda de Sant Jordi i taller de retrats",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/2Taller-Sant-Jordi-agenda-web-1.jpg",
+      "municipality": "Olot",
+      "venue": "Museu dels Sants",
+      "category": null,
+      "description": "Només han d'agafar entrada els infants. Recomanat a partir de 4 anys. Els infants han de venir acompanyants d’un adult.",
+      "url": "https://www.olotcultura.cat/agenda/acte/la-llegenda-de-sant-jordi-i-taller-de-retrats/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-17",
+      "date_end": "2027-04-17",
+      "sessions": [
+        {
+          "date": "2027-04-17",
+          "time": "11:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-21f833c28528",
+      "title": "Sismògraf 2027",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/SISMOGRAF-2027.jpg",
+      "municipality": "Olot",
+      "venue": "Olot Més informació a web del festival .",
+      "category": null,
+      "description": null,
+      "url": "https://www.olotcultura.cat/agenda/acte/sismograf-2027-2/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-17",
+      "date_end": "2027-04-17",
+      "sessions": [
+        {
+          "date": "2027-04-17",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-f05aacce0227",
+      "title": "Sismògraf 2027",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/SISMOGRAF-2027.jpg",
+      "municipality": "Olot",
+      "venue": "Olot Més informació a web del festival .",
+      "category": null,
+      "description": null,
+      "url": "https://www.olotcultura.cat/agenda/acte/sismograf-2027-4/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-18",
+      "date_end": "2027-04-18",
+      "sessions": [
+        {
+          "date": "2027-04-18",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-335c06229569",
+      "title": "Hora del conte: La llegenda de Sant Jordi",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/03/TradicionsSantJordi.jpg",
+      "municipality": "Olot",
+      "venue": "Biblioteca Marià Vayreda",
+      "category": null,
+      "description": null,
+      "url": "https://www.olotcultura.cat/agenda/acte/hora-del-conte-la-llegenda-de-sant-jordi-3/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-22",
+      "date_end": "2027-04-22",
+      "sessions": [
+        {
+          "date": "2027-04-22",
+          "time": "17:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-b395f55f3ba4",
+      "title": "Oriol Marès & Talal Fayad Quartet",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/oriol_talal-quartet91579_Bela-Adler-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "Jazz i música tradicional àrab per reflexionar sobre la identitat i el concepte de civilització El clarinetista català Oriol Marès i l’udista sirià Talal Fayad proposen una mirada contemporània a la Mediterrània a través d’un diàleg entre el jazz i la tradició àrab. En diàleg amb la cineasta brasilera Flavia Moraes, Uncivilized qüestiona la cultura, la identitat i el significat de civilitzat , a la recerca d’una resposta col·lectiva probablement impossible. Oriol Marès: clarinet, clarinet baix, gralla i mijwiz Talal Fayad: ud i ud elèctric Thodoris Ziarkas: contrabaix Lucas Zegrí: bateria, percussió i pad",
+      "url": "https://www.olotcultura.cat/agenda/acte/oriol-mares-talal-fayad-quartet/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-24",
+      "date_end": "2027-04-24",
+      "sessions": [
+        {
+          "date": "2027-04-24",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-4668f4d71eb5",
+      "title": "Orquestra de Músiques d’Arrel de Catalunya (OMAC)",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/FM2026_OMAC_TXUS-GARCIA_012_6U0A6507-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Trenta-quatre músics a escena ofereixen un viatge poètic que connecta el pensament de Casals amb els grans reptes del nostre present L’OMAC presenta una nova proposta de gran format que gira al voltant de la pau i els drets humans. Prenent com a punt de partida el llegat de Pau Casals, l’espectacle és un crit en defensa de la dignitat humana. La proposta genera una experiència que posa l’art al servei de la memòria i del compromís cívic, i reivindica Casals per l’excel·lència musical i pels valors ètics.",
+      "url": "https://www.olotcultura.cat/agenda/acte/orquestra-de-musiques-darrel-de-catalunya-omac-2/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-25",
+      "date_end": "2027-04-25",
+      "sessions": [
+        {
+          "date": "2027-04-25",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-d3f1c7d3ffd3",
+      "title": "Plàncton",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Placton-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Una peça de dansa que vol posar en relleu que les coses petites (i els éssers petits com els infants) són fonamentals per la vida La paraula plàncton prové del grec πλαγκτόν (‘plàncton’), i significa allò que va errant. Aquests microorganismes que habiten al fons marí són uns dels pocs éssers vius que no es poden traslladar per ells mateixos, sinó que es deixen arrossegar pels corrents marins. Plàncton és una peça de dansa que, partint del plàncton com a font d’inspiració, vol desenvolupar una experiència escènica multidisciplinària i endinsar-nos, a través del cos i el moviment, a un món on tot és possible. Un món on tot el que és petit agafa una gran rellevància. Un món on els cossos emeten llum i es mantenen en suspensió. La peça ens pregunta sobre la nostra relació com a humans amb els éssers diminuts que habiten sota l’aigua. Projecte: Col·lectiu Big Bouncers Direcció i creació: Anna Rubirola Creació i interpretació: Ursa Sekirnik, Mireia de Querol, Elena Lalucat i Ariadna Grau Assistència en la direcció: Elena Lalucat Assistència en la dramatúrgia: Carlota Grau Música original: Oriol Roca Disseny dels llums: Bernat Tresserra i Jou Serra Escenografia: Maria Alejandre i Estel Cristià Vestuari: Ursa Sekirnik Coordinació tècnica: Ivan Cascó",
+      "url": "https://www.olotcultura.cat/agenda/acte/plancton/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-27",
+      "date_end": "2027-04-27",
+      "sessions": [
+        {
+          "date": "2027-04-27",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-41b32cee1d2c",
+      "title": "Mètode rosa",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Metode-Rosa-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Un concert-espectacle de dansa amb cançons tradicionals, versions de Raphael, Alaska, Bosé, Llach, Edith Piaf, Gloria Gaynor o Queen Pere Faura reinterpreta, balla i canta en català cançons que formen part de la memòria col·lectiva de generacions de persones LGTBI, per rememorar el passat i qüestionar el present. Música i dansa invertida sobre invertits: així presenta Faura aquesta proposta, a mig camí entre un concert i un espectacle de dansa. Una proposta íntima i festiva amb cançons que són mites i himnes, com un acte interdisciplinari, poliamorós i fluid sobre la identitat, els armaris, la música i la dansa. Tots els textos i les cançons d’aquest espectacle són en llengua catalana. Un espectacle de Pere Faura Interpretació i composició musical: Niels Bekius i Pere Faura Disseny dels llums i cap tècnic: Arnau Sala Disseny sonor i tècnic de so: Adrià Juan Disseny i tècnic de vídeo: Mauri Serrado Disseny web i grafismes: Joan Escofet Disseny de vestuari: Ibai Luke Disseny de l’espai: Jaume Grau",
+      "url": "https://www.olotcultura.cat/agenda/acte/metode-rosa/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-29",
+      "date_end": "2027-04-29",
+      "sessions": [
+        {
+          "date": "2027-04-29",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-739202d9a139",
+      "title": "Èric Latorre",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Eric-la-torre-agenda-web.jpeg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "Una proposta de pop-rock amb elements electrònics carregada d’energia, emoció i històries personals Èric Latorre és un artista i compositor emergent olotí que, després de publicar quatre senzills, agafa embranzida per iniciar una nova etapa amb Vull ser , el seu primer projecte discogràfic. El divendres 30 d’abril, la sala El Torín serà l’escenari on tot prendrà vida: un concert de presentació amb banda per cantar, saltar, emocionar-se i compartir una nit molt especial. El primer gran pas d’un camí que tot just comença.",
+      "url": "https://www.olotcultura.cat/agenda/acte/eric-latorre/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-30",
+      "date_end": "2027-04-30",
+      "sessions": [
+        {
+          "date": "2027-04-30",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-855bdda6b70c",
       "title": "“Agatha’s Almanac”, d’Amalie Atkins",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/Agathas-Alamanac_agenda-web.jpg",
@@ -910,6 +2867,25 @@
         {
           "date": "2027-04-30",
           "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-3aced78050a9",
+      "title": "“Pedres, troncs i altres icones”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Carrillo-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala Oberta 2 del Museu de la Garrotxa",
+      "category": null,
+      "description": "HORARI D'OBERTURA: Feiners: de 10 a 13 i de 17 a 20 h / Dissabtes, diumenges i festius: d'11 a 14 h / Dilluns tancat",
+      "url": "https://www.olotcultura.cat/agenda/acte/pedres-troncs-i-altres-icones/",
+      "source": "Olot Cultura",
+      "date_start": "2027-05-02",
+      "date_end": "2027-05-02",
+      "sessions": [
+        {
+          "date": "2027-05-02",
+          "time": "20:00"
         }
       ]
     },
@@ -933,6 +2909,63 @@
       ]
     },
     {
+      "id": "Olot Cultura-363cbfddce72",
+      "title": "“Com poden les famílies promoure la salut emocional dels seus fills i filles adolescents?”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/com-poden-les-families-promoure-la-salut-emocional_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Pati de l’Hospici",
+      "category": null,
+      "description": "Parlarem dels principals canvis físics, emocionals i relacionals propis de l’adolescència, dels senyals que ens poden ajudar a identificar com es troben emocionalment els nostres fills i filles, i de les accions i els canvis en la dinàmica familiar que poden afavorir l’equilibri de tot el sistema. Xerrada emmarcada dins el cicle Aula de família.",
+      "url": "https://www.olotcultura.cat/agenda/acte/com-poden-les-families-promoure-la-salut-emocional-dels-seus-fills-i-filles-adolescents/",
+      "source": "Olot Cultura",
+      "date_start": "2027-05-06",
+      "date_end": "2027-05-06",
+      "sessions": [
+        {
+          "date": "2027-05-06",
+          "time": "18:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-5f5a7c098d4a",
+      "title": "La tercera fuga",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/La-tercera-fuga-espectacle-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Un cant a la vida, una reflexió sobre la identitat i una reivindicació del mestissatge La tercera fuga segueix el rastre d’una família durant cent anys d’història. El periple trepidant de tres generacions protagonistes de múltiples exilis. Una obra magna que viatja per tres països i per tres dècades diferents: Ucraïna, 1920; Buenos Aires,1970, i Barcelona, 2020. Victoria Szpunberg és un dels grans noms de l’autoria catalana contemporània i, amb la col·laboració d’Albert Pijuan, presenta aquest text de ficció inspirat en la seva història familiar. Aquest espectacle es presenta a Olot en el marc del TNC en gira. Idea original i direcció: Victoria Szpunberg Amb: Sasha Agranov, Emma Arquillué, Anna Castells, Marc Joy, Olga Onrubia, Carles Pedragosa, Carles Roig Ι Pau Escobar, Biel Rossell Pelfort, Fede Salgado, Magalí Sare, Clara Segura Crespo, Sergi Torrecilla i Ton Vieira Col·laboració en l’escriptura del text: Albert Pijuan Escenografia: Max Glaenzel i Sílvia Delagneau Vestuari: Sílvia Delagneau Il·luminació: Pedro Yagüe Coreografia i assessorament en el moviment escènic: María Cabeza de Vaca Composició i direcció musical: Dani Espasa Espai sonor i composició: Lucas Ariel Vallejos So: Iker Rañé ACTIVITAT RELACIONADA Projecte de mediació: Memòria i relats de vida: trobades per crear vincles a través de les nostres històries MÉS INFORMACIÓ",
+      "url": "https://www.olotcultura.cat/agenda/acte/la-tercera-fuga/",
+      "source": "Olot Cultura",
+      "date_start": "2027-05-07",
+      "date_end": "2027-05-07",
+      "sessions": [
+        {
+          "date": "2027-05-07",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-e7bc2430707f",
+      "title": "Visita guiada al Gabinet de curiositats de Can Bolòs",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/gabinet-de-cursiositat-can-bolos_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Can Bolòs",
+      "category": null,
+      "description": "El valor i la singularitat del Gabinet de curiositats de Can Bolòs rau en la seva excepcional col·lecció de botànica, zoologia, fòssils, minerals, gravats o pintures, i també en la seva extensa biblioteca. Entrar al Gabinet és com entrar en una cambra de meravelles del segle XVIII congelada en el temps. Com si encara hi poguéssim trobar al farmacèutic i naturalista Francesc Xavier de Bolòs treballant a la taula del seu despatx rodejat de llibres, classificant i etiquetant tota mena d’objectes de la seva extraordinària col·lecció científica. Ho organitzen: Museus d’Olot i Espai Cràter (Ajuntament d’Olot) Amb la col·laboració de: PEHOC",
+      "url": "https://www.olotcultura.cat/agenda/acte/visita-guiada-al-gabinet-de-curiositats-de-can-bolos-4/",
+      "source": "Olot Cultura",
+      "date_start": "2027-05-08",
+      "date_end": "2027-05-08",
+      "sessions": [
+        {
+          "date": "2027-05-08",
+          "time": "10:00"
+        }
+      ]
+    },
+    {
       "id": "Cultura Banyoles-6a46f07b89c5",
       "title": "Trio Fortuny",
       "image": "https://cultura.banyoles.cat/img/image/fotos/10381.jpeg?w=1500&aoe=1&q=80&h=1000&zc=1",
@@ -952,6 +2985,158 @@
       ]
     },
     {
+      "id": "Olot Cultura-b284e0cc6d9d",
+      "title": "Club de lectura: ‘Las malas’, de Camila Sosa Villada",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/las-malas_agenda.jpg",
+      "municipality": "Olot",
+      "venue": "Biblioteca Marià Vayreda",
+      "category": null,
+      "description": "Places limitades a 20 persones. Inscripcions a partir del 13 d’abril a les 18 h al taulell de la Biblioteca Marià Vayreda",
+      "url": "https://www.olotcultura.cat/agenda/acte/club-de-lectura-las-malas-de-camila-sosa-villada/",
+      "source": "Olot Cultura",
+      "date_start": "2027-05-11",
+      "date_end": "2027-05-11",
+      "sessions": [
+        {
+          "date": "2027-05-11",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-1d589c025b75",
+      "title": "Cartes a l’espai",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/cartes-a-lespai.jpg",
+      "municipality": "Olot",
+      "venue": "Escola d’Art d’Olot",
+      "category": null,
+      "description": "Què passa quan una obra d ’ art deixa de ser observada i comença a prendre vida? Cartes a l’espai és una caminada artística que ens convida a descobrir l’univers artístic de Leonci Quera des d’una perspectiva inesperada: la del cos, el moviment i la performance. Els alumnes de l’Escola d’Art d’Olot i l’artista Azu Momo han revisat el llegat artístic de Leonci Quera i l’han transformat en una experiència col·lectiva. Cartes a l’espai és un diàleg entre passat i present, entre escultura i arts vives, entre patrimoni i creació contemporània, entre acció artística i urbanisme, entre els espais que habitem i l’obra d’un artista que sempre havia somiat a ocupar els carrers, les places i els paisatges. Organitzen: Escola d’Art d’Olot i Museu de la Garrotxa",
+      "url": "https://www.olotcultura.cat/agenda/acte/cartes-a-lespai/",
+      "source": "Olot Cultura",
+      "date_start": "2027-05-14",
+      "date_end": "2027-05-14",
+      "sessions": [
+        {
+          "date": "2027-05-14",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-2c1984a5c4c0",
+      "title": "Inauguració de l’exposició d’Ester Font",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Ester-font-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala Oberta 2 del Museu de la Garrotxa Entrada gratuïta Més informació de l’exposició en aquest enllaç . Entrada gratuïta",
+      "category": null,
+      "description": null,
+      "url": "https://www.olotcultura.cat/agenda/acte/inauguracio-de-lexposicio-dester-font/",
+      "source": "Olot Cultura",
+      "date_start": "2027-05-15",
+      "date_end": "2027-05-15",
+      "sessions": [
+        {
+          "date": "2027-05-15",
+          "time": "12:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-4c809868ad96",
+      "title": "Jocs de taula en família",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/02-27-la-juganera-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Biblioteca Marià Vayreda",
+      "category": null,
+      "description": "Matí de jocs en família amb La Juganera. Les famílies podran conèixer i provar un munt de jocs de taula a càrrec d’uns professionals del joc.",
+      "url": "https://www.olotcultura.cat/agenda/acte/jocs-de-taula-en-familia-9/",
+      "source": "Olot Cultura",
+      "date_start": "2027-05-15",
+      "date_end": "2027-05-15",
+      "sessions": [
+        {
+          "date": "2027-05-15",
+          "time": "10:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-afa0b69eafbd",
+      "title": "Taller de xapes i imants per a la nevera",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/1-Taller-imants-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Museu dels Sants",
+      "category": null,
+      "description": "Només han d'agafar entrada els infants. Recomanat a partir de 4 anys. Els infants han de venir acompanyants d’un adult",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-de-xapes-i-imants-per-a-la-nevera/",
+      "source": "Olot Cultura",
+      "date_start": "2027-05-15",
+      "date_end": "2027-05-15",
+      "sessions": [
+        {
+          "date": "2027-05-15",
+          "time": "11:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-b01f18c26e2c",
+      "title": "Magalí Sare",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Magari-Sare-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "La mirada feminista i versàtil de Magalí Sare sobre la dona i el matrimoni a través de cançons d’arreu del món Artista inclassificable pel que fa a gènere musical i veu, Magalí Sare destaca per la seva versatilitat i qualitat interpretativa. És una cantant dúctil, multifacètica, amb molts matisos i impredictible. Els últims anys ha girat amb Esponja (2022) i reTORNAR (2023), que l’ha portat a actuar en països com França, Itàlia, Portugal, Alemanya, el Regne Unit, Àustria, Suïssa, Eslovàquia, la República Txeca, Hongria, Romania, Croàcia, Estònia, Corea del Sud i el Japó. El març del 2026 va presentar Descasada , el seu tercer àlbum com a cantautora. Un treball que és fruit de tres anys d’investigació i recerca de cançons d’orígens, èpoques i països diferents que brinden tota mena d’informació al voltant de la dona i el matrimoni. Un treball obertament feminista i que pretén generar sororitat a través d’històries antigues i contemporànies de dones que lluiten per intentar dominar el seu destí.",
+      "url": "https://www.olotcultura.cat/agenda/acte/magali-sare/",
+      "source": "Olot Cultura",
+      "date_start": "2027-05-16",
+      "date_end": "2027-05-16",
+      "sessions": [
+        {
+          "date": "2027-05-16",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-20c108ab5dfa",
+      "title": "Hora del conte: Contes amagats",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/20MAIG_OLGA-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Biblioteca Marià Vayreda",
+      "category": null,
+      "description": "Olga Cercós ens portarà una maleta farcida de contes que es comparteixen amb les famílies assistents. Després d’una estona d’exploració i lectura compartida de les històries, descobrirem quin és el punt d’unió d’aquells contes. Vine a veure què fan els personatges clàssics de la literatura infantil abans de sortir a escena. Descobreix els clàssics moderns de la il·lustració i el nom dels seus autors. Taller familiar de lectura amb contacontes en clau d’humor.",
+      "url": "https://www.olotcultura.cat/agenda/acte/hora-del-conte-contes-amagats/",
+      "source": "Olot Cultura",
+      "date_start": "2027-05-20",
+      "date_end": "2027-05-20",
+      "sessions": [
+        {
+          "date": "2027-05-20",
+          "time": "17:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-52b495147567",
+      "title": "Xou impro",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/XOU-IMPRO-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Un xou fresc, interactiu i per a totes les edats, on la improvisació és present d’inici a fi i fa que cada funció sigui una experiència única i irrepetible Aquest espectacle és una explosió d’humor i creativitat on res està escrit i tot és possible… El públic es converteix en el motor de cada funció aportant frases que els intèrprets transformen en escenes originals i divertides. Una proposta que demostra com la màgia del teatre en viu té un valor incomparable: el públic no només observa, sinó que es converteix en creador i còmplice dels moments que esclaten a l’escenari. Cada frase suggerida es transforma en humor fresc i en escenes inesperades, creant una connexió vibrant entre intèrprets i espectadors. Intèrprets: Anna Aumatell, Genís Casals i Tere Solà Tècnic: Pau Sala",
+      "url": "https://www.olotcultura.cat/agenda/acte/xou-impro-3/",
+      "source": "Olot Cultura",
+      "date_start": "2027-05-20",
+      "date_end": "2027-05-20",
+      "sessions": [
+        {
+          "date": "2027-05-20",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-37456b2d05a2",
       "title": "Salut, ètica i IA: una ailança possible?",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/salut-ciencia-i-ia-grans-interrogants-de-la-ciencia.jpg",
@@ -966,6 +3151,44 @@
       "sessions": [
         {
           "date": "2027-05-21",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-b237f552bcca",
+      "title": "Taller de tècniques bàsiques amb ceràmica",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/taller-de-ceramica-museu-sants-2027.jpeg",
+      "municipality": "Olot",
+      "venue": "Museu dels Sants",
+      "category": null,
+      "description": "Explorarem algunes de les tècniques de modelatge en fang o pastes toves i, d’aquesta manera, podràs imaginar, crear la peça de la teva elecció i endur-te-la a casa. Organitzen: Museus d’Olot i La Iera",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-de-tecniques-basiques-amb-ceramica/",
+      "source": "Olot Cultura",
+      "date_start": "2027-05-22",
+      "date_end": "2027-05-22",
+      "sessions": [
+        {
+          "date": "2027-05-22",
+          "time": "10:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-5732de1ae167",
+      "title": "La resistència íntima i altres pensaments",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/LA-RESISTENCIA-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Biblioteca Marià Vayreda",
+      "category": null,
+      "description": "Una proposta escènica de petit format que neix de la trobada entre filosofia, música i teatre A partir dels textos de Josep Maria Esquirol, l’espectacle explora qüestions essencials de l’existència contemporània: la lentitud, la bondat, la fragilitat, la cura, la proximitat i la necessitat de pensar com a forma de vida.",
+      "url": "https://www.olotcultura.cat/agenda/acte/la-resistencia-intima-i-altres-pensaments/",
+      "source": "Olot Cultura",
+      "date_start": "2027-05-27",
+      "date_end": "2027-05-27",
+      "sessions": [
+        {
+          "date": "2027-05-27",
           "time": "19:00"
         }
       ]
@@ -990,6 +3213,139 @@
       ]
     },
     {
+      "id": "Olot Cultura-7eee26497e37",
+      "title": "“Educar amb sentit (de l’humor!)”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/educar-amb-sentit_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Espai Cràter",
+      "category": null,
+      "description": "Perquè l’humor pot esdevenir un gran aliat per enfortir el vincle amb els nostres fills i filles i el seu aprenentatge. En aquesta xerrada parlarem de: – Què vol dir educar? – El temps, la clau de tot plegat – La importància del vincle família-escola – El sentit de l’humor, una eina indispensable – Eines i estratègies per fer des de casa Xerrada emmarcada dins el cicle Aula de família.",
+      "url": "https://www.olotcultura.cat/agenda/acte/educar-amb-sentit-de-lhumor/",
+      "source": "Olot Cultura",
+      "date_start": "2027-06-03",
+      "date_end": "2027-06-03",
+      "sessions": [
+        {
+          "date": "2027-06-03",
+          "time": "18:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-8cb3c40b0a59",
+      "title": "Taller de cistelleria",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/taller-cistelleria-museu-sants-2027.jpg",
+      "municipality": "Olot",
+      "venue": "Museu dels Sants",
+      "category": null,
+      "description": "Un tastet per iniciar-se al món de les fibres vegetals. Aprendrem a fer una bonica cistelleta i practicarem diferents tècniques de la cistelleria tradicional. Organitzen: Museus d’Olot i La Iera",
+      "url": "https://www.olotcultura.cat/agenda/acte/taller-de-cistelleria-2/",
+      "source": "Olot Cultura",
+      "date_start": "2027-06-05",
+      "date_end": "2027-06-05",
+      "sessions": [
+        {
+          "date": "2027-06-05",
+          "time": "10:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-fbfbd9946165",
+      "title": "Club de lectura KM 0: ‘Carolina’, de Jenni Rodà",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/carolina_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Biblioteca Marià Vayreda",
+      "category": null,
+      "description": "Places limitades a 20 persones. Inscripcions a partir de l’11 de maig, a les 18 h, al taulell de la Biblioteca Marià Vayreda a les 18 h al taulell de la Biblioteca Marià Vayreda",
+      "url": "https://www.olotcultura.cat/agenda/acte/club-de-lectura-km-0-carolina-de-jenni-roda/",
+      "source": "Olot Cultura",
+      "date_start": "2027-06-08",
+      "date_end": "2027-06-08",
+      "sessions": [
+        {
+          "date": "2027-06-08",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-560af396b8cc",
+      "title": "Nallar",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Nallar-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Un espectacle dedicat a la primera infància que uneix música, veu i moviment Nallar ens convida a entrar a un espai íntim i lluminós, de protecció i escalf, que ens connecta amb el sentit de pertinença. Un viatge a partir de la creació d’una llar que es va construint, a poc a poc, amb aquells elements que ens fan sentir a casa i acompanyat d’una sonoritat particular que parteix de la tradició d’arrel i del vincle que establim entre les persones i els animals a l’entorn rural. Idea original: Esther Westermeyer Autoria: Esther Westermeyer Intèrprets: Laia Piró Ι Berta Vidal, Neus Umbert i Esther Westermeyer Direcció: Maria Casellas Composició i direcció musical: Joana Gomila Coreografia i moviment: Ana Pérez Vestuari: Lluna Albert",
+      "url": "https://www.olotcultura.cat/agenda/acte/nallar/",
+      "source": "Olot Cultura",
+      "date_start": "2027-06-09",
+      "date_end": "2027-06-09",
+      "sessions": [
+        {
+          "date": "2027-06-09",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-edb63073e7bf",
+      "title": "Nallar",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Nallar-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot",
+      "category": null,
+      "description": "Un espectacle dedicat a la primera infància que uneix música, veu i moviment Nallar ens convida a entrar a un espai íntim i lluminós, de protecció i escalf, que ens connecta amb el sentit de pertinença. Un viatge a partir de la creació d’una llar que es va construint, a poc a poc, amb aquells elements que ens fan sentir a casa i acompanyat d’una sonoritat particular que parteix de la tradició d’arrel i del vincle que establim entre les persones i els animals a l’entorn rural. Idea original: Esther Westermeyer Autoria: Esther Westermeyer Intèrprets: Laia Piró Ι Berta Vidal, Neus Umbert i Esther Westermeyer Direcció: Maria Casellas Composició i direcció musical: Joana Gomila Coreografia i moviment: Ana Pérez Vestuari: Lluna Albert",
+      "url": "https://www.olotcultura.cat/agenda/acte/nallar-1/",
+      "source": "Olot Cultura",
+      "date_start": "2027-06-10",
+      "date_end": "2027-06-10",
+      "sessions": [
+        {
+          "date": "2027-06-10",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-dbfa05f12f5b",
+      "title": "Carda gràcia 2027",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/carda-gracia-2027.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot Més informació properament al web del festival .",
+      "category": null,
+      "description": null,
+      "url": "https://www.olotcultura.cat/agenda/acte/carda-gracia-2027/",
+      "source": "Olot Cultura",
+      "date_start": "2027-06-17",
+      "date_end": "2027-06-17",
+      "sessions": [
+        {
+          "date": "2027-06-17",
+          "time": "11:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-7afad7a2aeba",
+      "title": "Carda gràcia 2027",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/carda-gracia-2027.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot Més informació properament al web del festival .",
+      "category": null,
+      "description": null,
+      "url": "https://www.olotcultura.cat/agenda/acte/carda-gracia-2027-1/",
+      "source": "Olot Cultura",
+      "date_start": "2027-06-18",
+      "date_end": "2027-06-18",
+      "sessions": [
+        {
+          "date": "2027-06-18",
+          "time": "11:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-1d0552af5bba",
       "title": "Com ha canviat el paisatge de la Garrotxa els darrers 60.000 anys?",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/paisatge-la-garrotxa-grans-interrogants-de-la-ciencia.jpg",
@@ -1005,6 +3361,101 @@
         {
           "date": "2027-06-18",
           "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-aed8aed616bd",
+      "title": "Carda gràcia 2027",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/carda-gracia-2027.jpg",
+      "municipality": "Olot",
+      "venue": "Teatre Principal d’Olot Més informació properament al web del festival .",
+      "category": null,
+      "description": null,
+      "url": "https://www.olotcultura.cat/agenda/acte/carda-gracia-2027-2/",
+      "source": "Olot Cultura",
+      "date_start": "2027-06-19",
+      "date_end": "2027-06-19",
+      "sessions": [
+        {
+          "date": "2027-06-19",
+          "time": "11:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-08e8ee079bf1",
+      "title": "Roger Reyes & Cuarteto",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Roger-Reyes-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "Els grans clàssics del bolero i la cançó llatinoamericana Amb una veu de tenor inconfusible i una trajectòria sòlida que ha deixat empremta en formacions de referència com l’Orquestra Maravella, La Principal de la Bisbal i Els Montgrins, Roger Reyes presenta el seu treball més íntim i personal al capdavant del seu quartet acústic. Format entre l’essència càlida de la República Dominicana i l’escena musical catalana, el cantant s’endinsa en l’univers del bolero i la cançó llatinoamericana a través d’un homenatge sincer a la seva família i a les arrels que van despertar la seva passió per la música. Una proposta d’escolta atenta, calidesa acústica i elegància atemporal que revisita melodies immortals amb sensibilitat i mestratge interpretatiu.",
+      "url": "https://www.olotcultura.cat/agenda/acte/roger-reyes-cuarteto/",
+      "source": "Olot Cultura",
+      "date_start": "2027-06-19",
+      "date_end": "2027-06-19",
+      "sessions": [
+        {
+          "date": "2027-06-19",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-2fb6e7c1a0aa",
+      "title": "“Fes-te un Quera”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Fes-te-un-quera-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala Oberta 3 del Museu de la Garrotxa",
+      "category": null,
+      "description": "Vine a fer la teva escultura amb cola, paper i tisores i treu-la del Museu! “Fes-te un Quera” és una exposició participativa que proposa una activitat senzilla per fomentar la creativitat i l’experimentació artística amb materials convencionals: cola, paper i tisores. Leonci Quera ens va parlar d’un somni: que les seves escultures s’exposin a l’aire lliure. Que es trobin amb el paisatge, que hi dialoguin, que es caminin a tot volt, observant com el paisatge n’esdevé el fons i alhora el complement. No obstant això, gran part d’aquestes escultures han acabat exposades en recintes tancats o conservades en magatzems. És per això que convidem tothom a venir, fer el seu mini Quera i situar-lo a l’exterior del Museu, relacionant-lo amb el paisatge o l’espai públic, i promovent la relació entre art, espai i participació col·lectiva. Inauguració: dissabte 20 de febrer, 12 h, Hospici Activitat impulsada per la Xarxa Transversal, amb la col·laboració del CFGS de Producció de Personatge Escultòric de l’Escola d’Art d’Olot.",
+      "url": "https://www.olotcultura.cat/agenda/acte/fes-te-un-quera/",
+      "source": "Olot Cultura",
+      "date_start": "2027-08-08",
+      "date_end": "2027-08-08",
+      "sessions": [
+        {
+          "date": "2027-08-08",
+          "time": "12:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-72a2c2d5be9c",
+      "title": "“Fita Olot. D’aprenent a mestre”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Fita-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Museu dels Sants",
+      "category": null,
+      "description": "HORARI D'OBERTURA: Feiners: de 10 a 13 h i de 15 a 18 h / Dissabtes: d'11 a 14 h i de 16 a 19 h / Diumenges i festius: d'11 a 14 h / Dilluns tancat",
+      "url": "https://www.olotcultura.cat/agenda/acte/fita-olot-daprenent-a-mestre/",
+      "source": "Olot Cultura",
+      "date_start": "2027-08-08",
+      "date_end": "2027-08-08",
+      "sessions": [
+        {
+          "date": "2027-08-08",
+          "time": "13:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-1ae7435e324b",
+      "title": "“Leonci Quera, del cànon a la innovació”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Quera-agenda-web.jpg",
+      "municipality": "Olot",
+      "venue": "Sala Oberta del Museu de la Garrotxa",
+      "category": null,
+      "description": "HORARI D'OBERTURA: Feiners: de 10 a 13 h i de 17 a 20 h / Dissabtes: d'11 a 14 h i de 17 a 20 h / Diumenges i festius: d'11 a 14 h / Dilluns tancat",
+      "url": "https://www.olotcultura.cat/agenda/acte/leonci-quera-del-canon-a-la-innovacio/",
+      "source": "Olot Cultura",
+      "date_start": "2027-08-08",
+      "date_end": "2027-08-08",
+      "sessions": [
+        {
+          "date": "2027-08-08",
+          "time": "13:00"
         }
       ]
     },
@@ -1043,13 +3494,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 48,
-      "events_published": 48,
+      "events_found": 177,
+      "events_published": 177,
       "rejected_no_valid_image": 0,
-      "with_image": 48,
-      "with_sessions": 48,
-      "with_venue": 48,
-      "with_municipality": 48
+      "with_image": 177,
+      "with_sessions": 177,
+      "with_venue": 177,
+      "with_municipality": 177
     },
     {
       "connector": "connectors.celra",
