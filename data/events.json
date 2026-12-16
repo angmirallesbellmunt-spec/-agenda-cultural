@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:44:26.853074+00:00",
+  "generated_at": "2026-12-16T15:34:15.836411+00:00",
   "events": [
     {
       "id": "Olot Cultura-96ba54fe67db",
@@ -36,25 +36,6 @@
         {
           "date": "2026-12-16",
           "time": "18:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-b05da36b84af",
-      "title": "Xerrada explicativa del procés de creació comunitària “Qui cura la Quikura?”",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/quicura-la-quikura.jpg",
-      "municipality": "Olot",
-      "venue": "Teatre Principal d’Olot",
-      "category": null,
-      "description": "Olot Cultura obre una nova convocatòria per formar part d’un procés de creació comunitària que enguany gira al voltant d’una pregunta essencial: qui cura la Quikura? Aquest projecte pren com a punt de partida la figura simbòlica de la Quikura per representar totes aquelles persones que dediquen gran part de la seva vida a cuidar els altres. Conduït per l’actriu i pedagoga teatral Sílvia de la Rosa, el taller s’adreça tant a persones cuidadores (familiars o professionals) com a qualsevol persona interessada a explorar aquesta realitat, sense necessitat de tenir experiència prèvia en teatre. Les sessions es duran a terme tots els dimecres de febrer a maig del 2027, de 10 a 12 h, al Teatre Principal d’Olot. Culminarà amb la creació col·lectiva d’una peça teatral que s’estrenarà de manera oberta al públic el maig, al Teatre Principal d’Olot. La participació en el projecte té un preu de 10 euros i les inscripcions es poden fer a través del correu laboractori@olot.cat . Per tal de conèixer el projecte amb més profunditat, resoldre dubtes sobre el funcionament del taller i acabar de decidir si formar-ne part, s’ha programat una xerrada de presentació oberta a tothom al Teatre Principal d’Olot. MÉS INFORMACIÓ SOBRE EL PROJECTE",
-      "url": "https://www.olotcultura.cat/agenda/acte/xerrada-explicativa-del-proces-de-creacio-comunitaria-qui-cura-la-quikura/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-16",
-      "date_end": "2026-12-16",
-      "sessions": [
-        {
-          "date": "2026-12-16",
-          "time": "11:00"
         }
       ]
     },
@@ -232,7 +213,7 @@
     {
       "id": "Olot Cultura-c8bbb10ec2cb",
       "title": "Laboratori de mons volcànics",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Laboratori-de-mons-volcanics.jpg",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/laboratori-de-mons-volcanics.jpg",
       "municipality": "Olot",
       "venue": "Espai Cràter",
       "category": null,
@@ -327,7 +308,7 @@
     {
       "id": "Olot Cultura-d800bd955979",
       "title": "Laboratori de mons volcànics",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Laboratori-de-mons-volcanics.jpg",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/laboratori-de-mons-volcanics.jpg",
       "municipality": "Olot",
       "venue": "Espai Cràter",
       "category": null,
@@ -479,7 +460,7 @@
     {
       "id": "Olot Cultura-3e30adc1ed74",
       "title": "Minerals que fan història",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Minerals-que-fan-historia.jpg",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/minerals-que-fan-historia.jpg",
       "municipality": "Olot",
       "venue": "Espai Cràter",
       "category": null,
@@ -511,6 +492,25 @@
         {
           "date": "2026-12-31",
           "time": "11:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-220787e00d7e",
+      "title": "Ballada de sardanes: La primera ballada de l’any",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2025/03/sardanes-colles.jpg",
+      "municipality": "Olot",
+      "venue": "Firal Activitat gratuïta Activitat gratuïta",
+      "category": null,
+      "description": null,
+      "url": "https://www.olotcultura.cat/agenda/acte/ballada-de-sardanes-la-primera-ballada-de-lany/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-01",
+      "date_end": "2027-01-01",
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "time": "11:30"
         }
       ]
     },
@@ -783,7 +783,7 @@
     {
       "id": "Olot Cultura-e00bef0f9d13",
       "title": "Taller familiar: Laboratori de mons volcànics",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Laboratori-de-mons-volcanics.jpg",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/laboratori-de-mons-volcanics.jpg",
       "municipality": "Olot",
       "venue": "Espai Cràter",
       "category": null,
@@ -1047,6 +1047,25 @@
       ]
     },
     {
+      "id": "Olot Cultura-648451f40bc7",
+      "title": "Projecció del documental “Naza”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/naza_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Espai Cràter",
+      "category": null,
+      "description": "Visionat del documental NAZA, premiat al festival de Venècia, com a activitat complementària a l’exposició Gaza, les seves càmeres, els nostres ulls. També hi haurà noves fotografies a l’exposició que es podran visitar fins al dia 2 de febrer. NAZA , dels cineastes israelians Yuval Abraham i Rachel Szor , es construeix a través de les entrevistes a diversos agents anònims de les FDI (Forces de Defensa d’Israel), que descriuen els mecanismes mitjançant els quals han aconseguit reduir Gaza a enderrocs i convertir-la en inhabitable. Però sobretot el documental parla de la capacitat de la burocràcia moderna i de les administracions estatals per deformar qüestions ètiques i convertir-les en problemes tècnics, per deshumanitzar allò inherentment humà i amagar la barbàrie. NAZA també parla de llibertat, pel que fa als drets bàsics, a la llibertat d’expressió, a la intimitat, però sobretot el dret a existir. Organitza: Plataforma de la Garrotxa amb Palestina Amb la col·laboració de l’Àrea de Cultura i Educació de l’Ajuntament d’Olot i de Can Trona LA Vall d’en Bas, Centre de Cultura i Natura",
+      "url": "https://www.olotcultura.cat/agenda/acte/projeccio-del-documental-naza/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-23",
+      "date_end": "2027-01-23",
+      "sessions": [
+        {
+          "date": "2027-01-23",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-0c5c9c35bcfb",
       "title": "Raúl Rodríguez",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/RAUL-RODRIGUEZ-agenda-web.jpeg",
@@ -1087,7 +1106,7 @@
     {
       "id": "Olot Cultura-92fb06583d59",
       "title": "Taller familiar: Minerals que fan història",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Minerals-que-fan-historia.jpg",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/minerals-que-fan-historia.jpg",
       "municipality": "Olot",
       "venue": "Espai Cràter",
       "category": null,
@@ -1119,25 +1138,6 @@
         {
           "date": "2027-01-23",
           "time": "11:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-d073154b7486",
-      "title": "Cobla Bisbal Jove",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/bisbal-jove_blog.jpg",
-      "municipality": "Olot",
-      "venue": "Sala El Torín",
-      "category": null,
-      "description": "De la mà de la Cobla Bisbal Jove neix el projecte Funk & Cobla, el qual fusiona l’estil de la música funk amb les sonoritats i instruments característics de la cobla. Així doncs, aquesta formació ens ofereix un repertori que recupera els clàssics del funk de Stevie Wonder, James Brown, The Jackson 5, Amy Winehouse, Earth Wind & Fire, etc., combinats amb sardanes versionades al més pur estil funk, a més d’alguns temes propis composts per membres interns de la Cobla Bisbal Jove. És una mescla de sonoritats que segur que no us deixarà indiferents! Organitza: Cobla Bisbal Jove amb la col·laboració de la Diputació de Girona",
-      "url": "https://www.olotcultura.cat/agenda/acte/cobla-bisbal-jove/",
-      "source": "Olot Cultura",
-      "date_start": "2027-01-24",
-      "date_end": "2027-01-24",
-      "sessions": [
-        {
-          "date": "2027-01-24",
-          "time": "18:00"
         }
       ]
     },
@@ -1237,6 +1237,25 @@
       ]
     },
     {
+      "id": "Olot Cultura-34b9ad33ff00",
+      "title": "Presentació del llibre “L’Eixample Malagrida d’Olot: ciutat jardí, ciutat radial o geometria natural?”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/10/eixample-malagrida.jpg",
+      "municipality": "Olot",
+      "venue": "Arxiu Comarcal de la Garrotxa",
+      "category": null,
+      "description": "El llibre recull la tesi de l’arquitecte Arnau Vergés Tejero (Olot, 1979), “L’Eixample Malagrida d’Olot: urbanisme i arquitectura a la Catalunya-ciutat-jardí”, com a continuació de la Beca Ernest Lluch 2017. Qui va projectar aquest barri? És realment una ciutat jardí? Quin paper hi juga la metàfora de la conquesta d’Amèrica? Més enllà de l’estudi del projecte urbanístic concebut per l’industrial Manuel Malagrida Fontanet (Olot, 1860–Barcelona, 1946) durant la segona i tercera dècada del segle XX, aquest treball també es fixa en les famílies residents a l’Eixample Malagrida en la seva època d’esplendor —prèvia a la Guerra Civil i a l’aiguat del 1940— i entra a les cases on van viure. Aquest és el tercer títol de la col·lecció ‘Trama Urbana’; centrada en la informació i la reflexió al voltant de les parets i els carrers que hem anat construint al llarg dels segles. La presentació forma part del cicle Olot Arquitectura. Organitza: Arxiu Comarcal de la Garrotxa",
+      "url": "https://www.olotcultura.cat/agenda/acte/presentacio-del-llibre-leixample-malagrida-dolot-ciutat-jardi-ciutat-radial-o-geometria-natural/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-29",
+      "date_end": "2027-01-29",
+      "sessions": [
+        {
+          "date": "2027-01-29",
+          "time": "19:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-f4949c1d46dd",
       "title": "“La recerca del foc”, de Jean-Jaques Annau",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/la-recerca-del-foc_agenda-web.jpg",
@@ -1309,6 +1328,25 @@
         {
           "date": "2027-01-30",
           "time": "12:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-d073154b7486",
+      "title": "Cobla Bisbal Jove",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/bisbal-jove_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Sala El Torín",
+      "category": null,
+      "description": "De la mà de la Cobla Bisbal Jove neix el projecte Funk & Cobla, el qual fusiona l’estil de la música funk amb les sonoritats i instruments característics de la cobla. Així doncs, aquesta formació ens ofereix un repertori que recupera els clàssics del funk de Stevie Wonder, James Brown, The Jackson 5, Amy Winehouse, Earth Wind & Fire, etc., combinats amb sardanes versionades al més pur estil funk, a més d’alguns temes propis composts per membres interns de la Cobla Bisbal Jove. És una mescla de sonoritats que segur que no us deixarà indiferents! Organitza: Cobla Bisbal Jove amb la col·laboració de la Diputació de Girona",
+      "url": "https://www.olotcultura.cat/agenda/acte/cobla-bisbal-jove/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-31",
+      "date_end": "2027-01-31",
+      "sessions": [
+        {
+          "date": "2027-01-31",
+          "time": "18:00"
         }
       ]
     },
@@ -1446,25 +1484,6 @@
       ]
     },
     {
-      "id": "Olot Cultura-3a4267a32492",
-      "title": "Visita guiada al Gabinet de curiositats de Can Bolòs",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/gabinet-de-cursiositat-can-bolos_blog.jpg",
-      "municipality": "Olot",
-      "venue": "Can Bolòs",
-      "category": null,
-      "description": "El valor i la singularitat del Gabinet de curiositats de Can Bolòs rau en la seva excepcional col·lecció de botànica, zoologia, fòssils, minerals, gravats o pintures, i també en la seva extensa biblioteca. Entrar al Gabinet és com entrar en una cambra de meravelles del segle XVIII congelada en el temps. Com si encara hi poguéssim trobar al farmacèutic i naturalista Francesc Xavier de Bolòs treballant a la taula del seu despatx rodejat de llibres, classificant i etiquetant tota mena d’objectes de la seva extraordinària col·lecció científica. Ho organitzen: Museus d’Olot i Espai Cràter (Ajuntament d’Olot) Amb la col·laboració de: PEHOC",
-      "url": "https://www.olotcultura.cat/agenda/acte/visita-guiada-al-gabinet-de-curiositats-de-can-bolos/",
-      "source": "Olot Cultura",
-      "date_start": "2027-02-06",
-      "date_end": "2027-02-06",
-      "sessions": [
-        {
-          "date": "2027-02-06",
-          "time": "10:00"
-        }
-      ]
-    },
-    {
       "id": "Olot Cultura-b5c239c0278c",
       "title": "“El meu poble”, d’Albert Capel",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/el-meu-poble_agenda-web.jpg",
@@ -1598,6 +1617,25 @@
       ]
     },
     {
+      "id": "Olot Cultura-29c5e8e7f998",
+      "title": "“Gaza, les seves càmeres, els nostres ulls”",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/gaza-les-seves-cameres-els-nostres-ulls.jpg",
+      "municipality": "Olot",
+      "venue": "Pati de l’Hospici",
+      "category": null,
+      "description": "La Plataforma de la Garrotxa amb Palestina, ens presenta una exposició fotogràfica que reuneix instantànies colpidores captades per vuit fotoperiodistes palestins que, amb coratge i compromís, documenten la realitat del seu poble, i fan una crida a no mirar a un altre cantó. Aquesta exposició serà completada amb el visionat del documental NAZA, premiat al festival de Venècia, a l’Espai Cràter el dissabte 23 de gener a les 18 h; amb noves fotografies, que es podran veure fins al dia 2 de febrer. Posteriorment a Can Trona (St. Esteve d’en Bas) el divendres 12 de febrer a les 19 h es tornarà a passar el documental NAZA acompanyant una nova exposició fotogràfica sobre Palestina, que es podrà veure del 3 al 12 de febrer. Inauguració, dissabte 16 de gener al pati de l’Hospici, a les 12 h. Hi haurà una lectura de poemes palestins i la participació de la Coral Tutti Quanti. Organitza: Plataforma de la Garrotxa amb Palestina Amb la col·laboració de l’Àrea de Cultura i Educació de l’Ajuntament d’Olot i de Can Trona LA Vall d’en Bas, Centre de Cultura i Natura.",
+      "url": "https://www.olotcultura.cat/agenda/acte/gaza-les-seves-cameres-els-nostres-ulls/",
+      "source": "Olot Cultura",
+      "date_start": "2027-02-16",
+      "date_end": "2027-02-16",
+      "sessions": [
+        {
+          "date": "2027-02-16",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-737995d04c82",
       "title": "Lear",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Lear-agenda-web.jpg",
@@ -1714,7 +1752,7 @@
     {
       "id": "Olot Cultura-003adc522abc",
       "title": "Taller familiar: Laboratori de mons volcànics",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Laboratori-de-mons-volcanics.jpg",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/laboratori-de-mons-volcanics.jpg",
       "municipality": "Olot",
       "venue": "Espai Cràter",
       "category": null,
@@ -1961,7 +1999,7 @@
     {
       "id": "Olot Cultura-0cbde34d3f96",
       "title": "Taller familiar: Minerals que fan història",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Minerals-que-fan-historia.jpg",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/minerals-que-fan-historia.jpg",
       "municipality": "Olot",
       "venue": "Espai Cràter",
       "category": null,
@@ -2151,7 +2189,7 @@
     {
       "id": "Olot Cultura-00773c56e11d",
       "title": "Taller familiar: Laboratori de mons volcànics",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Laboratori-de-mons-volcanics.jpg",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/laboratori-de-mons-volcanics.jpg",
       "municipality": "Olot",
       "venue": "Espai Cràter",
       "category": null,
@@ -2164,25 +2202,6 @@
         {
           "date": "2027-03-06",
           "time": "10:30"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-7bcc1072d388",
-      "title": "Visita guiada al Gabinet de curiositats de Can Bolòs",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/gabinet-de-cursiositat-can-bolos_blog.jpg",
-      "municipality": "Olot",
-      "venue": "Can Bolòs",
-      "category": null,
-      "description": "El valor i la singularitat del Gabinet de curiositats de Can Bolòs rau en la seva excepcional col·lecció de botànica, zoologia, fòssils, minerals, gravats o pintures, i també en la seva extensa biblioteca. Entrar al Gabinet és com entrar en una cambra de meravelles del segle XVIII congelada en el temps. Com si encara hi poguéssim trobar al farmacèutic i naturalista Francesc Xavier de Bolòs treballant a la taula del seu despatx rodejat de llibres, classificant i etiquetant tota mena d’objectes de la seva extraordinària col·lecció científica. Ho organitzen: Museus d’Olot i Espai Cràter (Ajuntament d’Olot) Amb la col·laboració de: PEHOC",
-      "url": "https://www.olotcultura.cat/agenda/acte/visita-guiada-al-gabinet-de-curiositats-de-can-bolos-2/",
-      "source": "Olot Cultura",
-      "date_start": "2027-03-06",
-      "date_end": "2027-03-06",
-      "sessions": [
-        {
-          "date": "2027-03-06",
-          "time": "10:00"
         }
       ]
     },
@@ -2472,9 +2491,28 @@
       ]
     },
     {
+      "id": "Olot Cultura-c5768ac488d0",
+      "title": "“L’illa deserta”, de MaGreT Companyia Teatral",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/illa-deserta_blog.jpg",
+      "municipality": "Olot",
+      "venue": "Els Catòlics",
+      "category": null,
+      "description": "L’illa deserta és la història d’Ella i d’Ell. De tot el que va poder ser. Ella que treballa en un banc i que pintava grafitis per la ciutat. Ell que és repartidor a domicili i que somia en ser actor. Ella i ell que ens expliquen com van ser, com són i com seran, ara que una trobada fortuïta, tancats dins d’un ascensor, els pot canviar (o no) l’existència per sempre. Què t’emportaries a una illa deserta? Una vida contada des del principi fins al final, tenint en compte totes les possibilitats, totes les variables. Aquesta mateixa nit, quan per fi surten de l’ascensor, una xifra malentesa, un cinc per un sis, pot fer que no es tornin a veure mai més o tal vegada serà el principi d’una llarga història. L’illa deserta reflexiona –en una comèdia trista– sobre quines casualitats ens han portat fins aquí? De quines decisions ens penedim…? Com serien les nostres vides si ens enamorem o si finalment prenem altres camins. Organitza: Els Catòlics",
+      "url": "https://www.olotcultura.cat/agenda/acte/lilla-deserta-de-magret-companyia-teatral/",
+      "source": "Olot Cultura",
+      "date_start": "2027-03-21",
+      "date_end": "2027-03-21",
+      "sessions": [
+        {
+          "date": "2027-03-21",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-edb655adac56",
       "title": "Taller familiar: Laboratori de mons volcànics",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Laboratori-de-mons-volcanics.jpg",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/laboratori-de-mons-volcanics.jpg",
       "municipality": "Olot",
       "venue": "Espai Cràter",
       "category": null,
@@ -2493,7 +2531,7 @@
     {
       "id": "Olot Cultura-ddf5826395d7",
       "title": "Taller familiar: Minerals que fan història",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Minerals-que-fan-historia.jpg",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/minerals-que-fan-historia.jpg",
       "municipality": "Olot",
       "venue": "Espai Cràter",
       "category": null,
@@ -2567,21 +2605,21 @@
       ]
     },
     {
-      "id": "Olot Cultura-ff0478368bc9",
-      "title": "Visita guiada al Gabinet de curiositats de Can Bolòs",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/gabinet-de-cursiositat-can-bolos_blog.jpg",
+      "id": "Olot Cultura-34b256e8ab7a",
+      "title": "“La mort i la donzella” d’Ariel Dorfman",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/la-mort-de-la-donzella_web.jpg",
       "municipality": "Olot",
-      "venue": "Can Bolòs",
+      "venue": "Els Catòlics",
       "category": null,
-      "description": "El valor i la singularitat del Gabinet de curiositats de Can Bolòs rau en la seva excepcional col·lecció de botànica, zoologia, fòssils, minerals, gravats o pintures, i també en la seva extensa biblioteca. Entrar al Gabinet és com entrar en una cambra de meravelles del segle XVIII congelada en el temps. Com si encara hi poguéssim trobar al farmacèutic i naturalista Francesc Xavier de Bolòs treballant a la taula del seu despatx rodejat de llibres, classificant i etiquetant tota mena d’objectes de la seva extraordinària col·lecció científica. Ho organitzen: Museus d’Olot i Espai Cràter (Ajuntament d’Olot) Amb la col·laboració de: PEHOC",
-      "url": "https://www.olotcultura.cat/agenda/acte/visita-guiada-al-gabinet-de-curiositats-de-can-bolos-3/",
+      "description": "Durant la dictadura d’Augusto Pinochet a Xile es van suspendre drets civils i polítics: violacions de drets humans amb milers de detinguts, torturats, assassinats o desapareguts. En el procés de transició posterior, damnificats i responsables es trobaran inevitablement amb la necessitat de reconstruir junts la nova democràcia. L’obra ens ofereix una trobada fortuïta i inesperada entre un agressor i la seva víctima, qui haurà de lidiar emocionalment amb les ferides del passat que no han cicatritzat. En una societat nova, els papers poden canviar i la justícia ensordida per la Llei d’Amnistia… podria ressorgir fatalment. Organitza: Els Catòlics",
+      "url": "https://www.olotcultura.cat/agenda/acte/la-mort-i-la-donzella-dariel-dorfman/",
       "source": "Olot Cultura",
-      "date_start": "2027-04-03",
-      "date_end": "2027-04-03",
+      "date_start": "2027-04-04",
+      "date_end": "2027-04-04",
       "sessions": [
         {
-          "date": "2027-04-03",
-          "time": "10:00"
+          "date": "2027-04-04",
+          "time": "18:00"
         }
       ]
     },
@@ -2852,6 +2890,25 @@
       ]
     },
     {
+      "id": "Olot Cultura-db8634adb3fe",
+      "title": "“Un Déu salvatge”, de Yasmine Reza",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Un-Deu-Salvatge.jpg",
+      "municipality": "Olot",
+      "venue": "Els Catòlics",
+      "category": null,
+      "description": "Dues parelles es reuneixen. Han quedat per solucionar un assumpte de la manera més civilitzada possible. Però s’inicia un canvi d’actitud. Un canvi porta a un altre una mica més gran. Fins a desembocar en un enfrontament obert que deixa de costat qualsevol mena de civisme. Una profunda tragèdia, les situacions de la qual la converteixen en una divertidíssima comèdia. Això sí, deixant intacte el missatge sobre la complexitat en les relacions humanes. Organitza: Els Catòlics",
+      "url": "https://www.olotcultura.cat/agenda/acte/un-deu-salvatge-de-yasmine-reza/",
+      "source": "Olot Cultura",
+      "date_start": "2027-04-18",
+      "date_end": "2027-04-18",
+      "sessions": [
+        {
+          "date": "2027-04-18",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-335c06229569",
       "title": "Hora del conte: La llegenda de Sant Jordi",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/03/TradicionsSantJordi.jpg",
@@ -3057,25 +3114,6 @@
         {
           "date": "2027-05-07",
           "time": "20:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-e7bc2430707f",
-      "title": "Visita guiada al Gabinet de curiositats de Can Bolòs",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/gabinet-de-cursiositat-can-bolos_blog.jpg",
-      "municipality": "Olot",
-      "venue": "Can Bolòs",
-      "category": null,
-      "description": "El valor i la singularitat del Gabinet de curiositats de Can Bolòs rau en la seva excepcional col·lecció de botànica, zoologia, fòssils, minerals, gravats o pintures, i també en la seva extensa biblioteca. Entrar al Gabinet és com entrar en una cambra de meravelles del segle XVIII congelada en el temps. Com si encara hi poguéssim trobar al farmacèutic i naturalista Francesc Xavier de Bolòs treballant a la taula del seu despatx rodejat de llibres, classificant i etiquetant tota mena d’objectes de la seva extraordinària col·lecció científica. Ho organitzen: Museus d’Olot i Espai Cràter (Ajuntament d’Olot) Amb la col·laboració de: PEHOC",
-      "url": "https://www.olotcultura.cat/agenda/acte/visita-guiada-al-gabinet-de-curiositats-de-can-bolos-4/",
-      "source": "Olot Cultura",
-      "date_start": "2027-05-08",
-      "date_end": "2027-05-08",
-      "sessions": [
-        {
-          "date": "2027-05-08",
-          "time": "10:00"
         }
       ]
     },
@@ -3436,7 +3474,7 @@
       "sessions": [
         {
           "date": "2027-06-17",
-          "time": "11:00"
+          "time": "18:00"
         }
       ]
     },
@@ -3455,7 +3493,7 @@
       "sessions": [
         {
           "date": "2027-06-18",
-          "time": "11:00"
+          "time": "18:00"
         }
       ]
     },
@@ -3493,7 +3531,7 @@
       "sessions": [
         {
           "date": "2027-06-19",
-          "time": "11:00"
+          "time": "18:00"
         }
       ]
     },
@@ -3608,13 +3646,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 183,
-      "events_published": 183,
+      "events_found": 185,
+      "events_published": 185,
       "rejected_no_valid_image": 0,
-      "with_image": 183,
-      "with_sessions": 183,
-      "with_venue": 183,
-      "with_municipality": 183
+      "with_image": 185,
+      "with_sessions": 185,
+      "with_venue": 185,
+      "with_municipality": 185
     },
     {
       "connector": "connectors.celra",
