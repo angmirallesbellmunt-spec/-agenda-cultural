@@ -1,25 +1,6 @@
 {
-  "generated_at": "2026-12-14T21:06:39.694490+00:00",
+  "generated_at": "2026-12-16T00:44:26.853074+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-d4f14e923ee5",
-      "title": "Club de lectura: ‘El futur és una petita flama’, de Jordi Nopca",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/07/3-5.jpg",
-      "municipality": "Olot",
-      "venue": "Biblioteca Marià Vayreda",
-      "category": null,
-      "description": "Places limitades a 20 persones. Inscripcions a la Biblioteca Marià Vayreda a partir del dimarts 10 de novembre a les 18 h.",
-      "url": "https://www.olotcultura.cat/agenda/acte/club-de-lectura-el-futur-es-una-petita-flama-de-jordi-nopca/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-15",
-      "date_end": "2026-12-15",
-      "sessions": [
-        {
-          "date": "2026-12-15",
-          "time": "19:00"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-96ba54fe67db",
       "title": "Presentació del llibre ‘Narcís Molins i Fàbrega, el periodista compromès’",
@@ -553,6 +534,25 @@
       ]
     },
     {
+      "id": "Olot Cultura-21e124322694",
+      "title": "Campament reial",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/campament-guilla.jpg",
+      "municipality": "Olot",
+      "venue": "Plaça Clarà",
+      "category": null,
+      "description": "Per accedir al Campament Reial és necessari disposar d’una entrada individual del dia i hora en qüestió. Les entrades només es podran adquirir online, i de manera gratuïta, al web que es proporciona a l’enllaç d’entrades. Es posaran a la venda a partir del dia 30 de desembre a les 10 h. Es podrà adquirir un màxim de 4 entrades per persona. Els menors de 4 anys no necessiten entrada. Hi haurà una cua per aquelles persones que no hagin pogut aconseguir una entrada i s’accedirà a poc a poc a mesura que l’aforament del Campament ho permeti. Qui no pugui accedir al Campament podrà deixar la seva carta en una bústia a l’exterior del Campament o bé enviar-la electrònicament a reis@olot.cat Organitza: Associació Centre Catòlics",
+      "url": "https://www.olotcultura.cat/agenda/acte/campament-reial-19/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-02",
+      "date_end": "2027-01-02",
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "time": "10:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-41422645e97e",
       "title": "Els Pastorets d’Olot",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/10/pastorets-orfeo_guilla_agenda-web.jpg",
@@ -591,6 +591,25 @@
       ]
     },
     {
+      "id": "Olot Cultura-f605c580bac3",
+      "title": "Campament reial",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/campament-guilla.jpg",
+      "municipality": "Olot",
+      "venue": "Plaça Clarà",
+      "category": null,
+      "description": "Les persones que vulguin gaudir dels Resi d’Orient en un ambient de baixos estímuls, es poden apropar al Campament de 17.45 a 18 h. Per accedir al Campament Reial és necessari disposar d’una entrada individual del dia i hora en qüestió. Les entrades només es podran adquirir online, i de manera gratuïta, al web que es proporciona a l’enllaç d’entrades. Es posaran a la venda a partir del dia 30 de desembre a les 10 h. Es podrà adquirir un màxim de 4 entrades per persona. Els menors de 4 anys no necessiten entrada. Hi haurà una cua per aquelles persones que no hagin pogut aconseguir una entrada i s’accedirà a poc a poc a mesura que l’aforament del Campament ho permeti. Qui no pugui accedir al Campament podrà deixar la seva carta en una bústia a l’exterior del Campament o bé enviar-la electrònicament a reis@olot.cat Organitza: Associació Centre Catòlics",
+      "url": "https://www.olotcultura.cat/agenda/acte/campament-reial-de-baixos-estimuls/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-03",
+      "date_end": "2027-01-03",
+      "sessions": [
+        {
+          "date": "2027-01-03",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-f1a6a095840b",
       "title": "Els Pastorets d’Olot",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/10/pastorets-orfeo_guilla_agenda-web.jpg",
@@ -606,6 +625,101 @@
         {
           "date": "2027-01-03",
           "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-f2c065dad935",
+      "title": "Tallers de manualitats gratuïts al Campament Reial",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/tallers-campament-reis.jpg",
+      "municipality": "Olot",
+      "venue": "Plaça Clarà",
+      "category": null,
+      "description": "Pel que fa a les activitats matinals, d’11.30 a 13.30 h, hi haurà el taller ‘Retrat del rei’. A la tarda, de 16 a 17.30 h, es farà una corona reial. Organitza: Associació Centre Catòlics",
+      "url": "https://www.olotcultura.cat/agenda/acte/tallers-de-manualitats-gratuits-al-campament-reial/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-03",
+      "date_end": "2027-01-03",
+      "sessions": [
+        {
+          "date": "2027-01-03",
+          "time": "13:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-7aac452edd5d",
+      "title": "Campament reial",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/campament-guilla.jpg",
+      "municipality": "Olot",
+      "venue": "Plaça Clarà",
+      "category": null,
+      "description": "Les persones que vulguin gaudir dels Resi d’Orient en un ambient de baixos estímuls i amb interpretació en llengua dels signes, es poden apropar al Campament de 17.45 a 18 h. Per accedir al Campament Reial és necessari disposar d’una entrada individual del dia i hora en qüestió. Les entrades només es podran adquirir online, i de manera gratuïta, al web que es proporciona a l’enllaç d’entrades. Es posaran a la venda a partir del dia 30 de desembre a les 10 h. Es podrà adquirir un màxim de 4 entrades per persona. Els menors de 4 anys no necessiten entrada. Hi haurà una cua per aquelles persones que no hagin pogut aconseguir una entrada i s’accedirà a poc a poc a mesura que l’aforament del Campament ho permeti. Qui no pugui accedir al Campament podrà deixar la seva carta en una bústia a l’exterior del Campament o bé enviar-la electrònicament a reis@olot.cat Organitza: Associació Centre Catòlics",
+      "url": "https://www.olotcultura.cat/agenda/acte/campament-reial-20/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-04",
+      "date_end": "2027-01-04",
+      "sessions": [
+        {
+          "date": "2027-01-04",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-05c2248b16c7",
+      "title": "Tallers de manualitats gratuïts al Campament Reial",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/tallers-campament-reis.jpg",
+      "municipality": "Olot",
+      "venue": "Plaça Clarà",
+      "category": null,
+      "description": "Pel que fa a les activitats matinals, d’11.30 a 13.30 h, hi haurà el taller per fer un marc de fotos, i a la tarda, de 16 a 17.30 h, el taller del ‘Camell’. Organitza: Associació Centre Catòlics",
+      "url": "https://www.olotcultura.cat/agenda/acte/tallers-de-manualitats-gratuits-al-campament-reial-2/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-04",
+      "date_end": "2027-01-04",
+      "sessions": [
+        {
+          "date": "2027-01-04",
+          "time": "13:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-78659e854559",
+      "title": "Cavalcada dels Reis d’Orient",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/cavalcada-reis.jpg",
+      "municipality": "Olot",
+      "venue": "Plaça Clarà",
+      "category": null,
+      "description": "18.30 h – Inici de la Cavalcada Reial Quan els Reis s’asseguin als trons, començarà el concurs de fanals Miquel Gou al Firal Petit. 21.00 h – Lliurament dels premis del concurs de fanals Miquel Gou. Organitza: Associació Centre Catòlics",
+      "url": "https://www.olotcultura.cat/agenda/acte/cavalcada-dels-reis-dorient/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-05",
+      "date_end": "2027-01-05",
+      "sessions": [
+        {
+          "date": "2027-01-05",
+          "time": "18:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-9c6f3f0e3920",
+      "title": "Taller de manualitat gratuïts al Campament Reial: Fanalet",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/tallers-campament-reis.jpg",
+      "municipality": "Olot",
+      "venue": "Plaça Clarà",
+      "category": null,
+      "description": "Durant el matí es confeccionarà un fanalet per anar a esperar els Reis d’Orient al vespre. Organitza: Associació Centre Catòlics",
+      "url": "https://www.olotcultura.cat/agenda/acte/tallers-de-manualitats-gratuits-al-campament-reial-3/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-05",
+      "date_end": "2027-01-05",
+      "sessions": [
+        {
+          "date": "2027-01-05",
+          "time": "11:00"
         }
       ]
     },
@@ -2182,7 +2296,7 @@
       "sessions": [
         {
           "date": "2027-03-11",
-          "time": "19:00"
+          "time": "10:00"
         }
       ]
     },
@@ -2201,7 +2315,7 @@
       "sessions": [
         {
           "date": "2027-03-12",
-          "time": "19:00"
+          "time": "10:00"
         }
       ]
     },
@@ -2220,7 +2334,7 @@
       "sessions": [
         {
           "date": "2027-03-13",
-          "time": "19:00"
+          "time": "10:00"
         }
       ]
     },
@@ -3494,13 +3608,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 177,
-      "events_published": 177,
+      "events_found": 183,
+      "events_published": 183,
       "rejected_no_valid_image": 0,
-      "with_image": 177,
-      "with_sessions": 177,
-      "with_venue": 177,
-      "with_municipality": 177
+      "with_image": 183,
+      "with_sessions": 183,
+      "with_venue": 183,
+      "with_municipality": 183
     },
     {
       "connector": "connectors.celra",
