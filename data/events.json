@@ -1,44 +1,6 @@
 {
-  "generated_at": "2026-12-16T15:34:15.836411+00:00",
+  "generated_at": "2026-12-17T11:08:22.408258+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-96ba54fe67db",
-      "title": "Presentació del llibre ‘Narcís Molins i Fàbrega, el periodista compromès’",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/aquarela-vlady_llibre-barnadas.jpg",
-      "municipality": "Olot",
-      "venue": "Arxiu Comarcal de la Garrotxa",
-      "category": null,
-      "description": "Presentació del llibre Narcís Molins i Fàbrega, el periodista compromès (Olot, 2026), de la col·lecció “Nova Biblioteca Olotina”, de l’escriptor Joan Barnadas i Puigferrer. A l’acte intervindran el mateix autor del llibre i el filòleg Luis Delgado Alfonso. Els presentadors parlaran de la importància que té el coneixement de la figura de Narcís Molins, garrotxí que va desenvolupar la seva activitat política i periodística a Barcelona, des de l’epicentre dels esdeveniments històrics dels convulsos anys trenta del segle XX.",
-      "url": "https://www.olotcultura.cat/agenda/acte/presentacio-del-llibre-narcis-molins-i-fabrega-el-periodista-compromes/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-16",
-      "date_end": "2026-12-16",
-      "sessions": [
-        {
-          "date": "2026-12-16",
-          "time": "19:30"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-1b031ab030a8",
-      "title": "Taula rodona: “Veus que travessen fronteres. Nosaltres en lletres.”",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/veus-que-travessen-fronteres_agenda-web.jpg",
-      "municipality": "Olot",
-      "venue": "Sala El Torín",
-      "category": null,
-      "description": "Taula rodona amb escriptors i escriptores que han nascut fora de Catalunya i escriuen en català: Gagandeep Singh, Xènia Dyakonova, Agnès Agboton i Youssef el Maimouni. Faciliten la taula: Eloi Domínguez i Joaquim Monturiol, autors del llibre El parlar de la Garrotxa . La trobada acabarà amb un petit refrigeri. Organitza: CASG i CEPAIM",
-      "url": "https://www.olotcultura.cat/agenda/acte/taula-rodona-veus-que-travessen-fronteres-nosaltres-en-lletres/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-16",
-      "date_end": "2026-12-16",
-      "sessions": [
-        {
-          "date": "2026-12-16",
-          "time": "18:00"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-770ca688c27b",
       "title": "Arts Simfònica Jove",
@@ -197,7 +159,7 @@
       "image": "https://cultura.banyoles.cat/img/image/fotos/9922.jpeg?w=1500&aoe=1&q=80&h=1000&zc=1",
       "municipality": "Banyoles",
       "venue": null,
-      "category": "Teatre i dansa",
+      "category": "Biblioteca",
       "description": "Direcció: Irene Iborra / Guió: Irene Iborra, Maite Carranza, Júlia Prats / Productora: Cornelius Films, S.L., Bigaro Films, S.L., Citoplasmas Stop Motion, S.L., Terremoto, A.I.E., Corporació Catalana de Mitjans Audiovisuals, S.A., Kinetic Armatures, S.L., Les Productions Vivement Lundi, Panique!, Personne N Est Parfait, RTBF / Intèrprets (veus): Emma Suárez, Abril Pujols, Ali Ahchach, Didac Cano, Ona Bagué, Idaira Azuara, Sarah Bea Irene Iborra presenta L ’ Olivia i el terratrèmol invisibl e, l’adaptació cinematogràfica de la novel·la infantil i juvenil La pel·lícula de la vida de Maite Carranza. Un drama d’animació que aborda temes com el dret a l’habitatge, la precarietat laboral o la salut mental i que s’ha consolidat com una de les propostes d’animació més originals i destacades després del seu recorregut per festivals internacionals. La pel·lícula narra la història de l’Olivia, una nena de 12 anys que veu com la seva vida colꞏlapsa quan desnonen a tota la seva família. Sense un lloc on anar, l’Olívia, el seu germà petit Tim i la seva mare Íngrid ocupen un apartament buit en un barri perifèric. Però, quan la seva mare, naturalment optimista i plena d’energia, cau en una depressió, l’Olívia es veu obligada a cuidar d’ella i d’en Tim mentre s’enfronta al seu propi terratrèmol emocional. En l’epicentre de la dificultat i quan veu com el seu món cau a troços al seu voltant, l’Olívia troba en el nou barri una nova “família”: veïns i veïnes que l’ajuden a reconstruir la seva vida i a aprendre a sobreviure els terratrèmols vital. Entre riures, plors, màgia i amistat, tots tres descobriran que són els increïbles herois quotidians de les seves pròpies vides. Perquè no sempre podem controlar què ens succeeix, però sí que podem canviar la manera de viure-­ho. L’Olivia i el terratrèmol invisible, òpera prima d’lrene Iborra, és el primer llargmetratge d’animació produït a Catalunya amb la tècnica del stop-motion i dirigit per una dona. Nominada als Premis del Cinema Europeu, als Goya i de ser guardonada al Festival d’Annecy amb el Premi de la Fundació Gan i guanyar el Premi Gaudí a millor pel·lícula d’animació, L’Olivia i el terratrèmol invisible ens convida a reflexionar sobre la capacitat de resistir i reconstruir-se davant les adversitats, tot reivindicant la imaginació com una eina poderosa per fer front a una realitat sovint injusta. Una conmovedora història que obre camins cap a noves formes de família i de resiliència.",
       "url": "https://cultura.banyoles.cat/ca/programacio/c/34191-lolivia-i-el-terratremol-invisible.html",
       "source": "Cultura Banyoles",
@@ -3646,13 +3608,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 185,
-      "events_published": 185,
+      "events_found": 183,
+      "events_published": 183,
       "rejected_no_valid_image": 0,
-      "with_image": 185,
-      "with_sessions": 185,
-      "with_venue": 185,
-      "with_municipality": 185
+      "with_image": 183,
+      "with_sessions": 183,
+      "with_venue": 183,
+      "with_municipality": 183
     },
     {
       "connector": "connectors.celra",
