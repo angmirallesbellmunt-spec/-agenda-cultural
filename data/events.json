@@ -1,120 +1,6 @@
 {
-  "generated_at": "2026-12-18T10:45:58.091371+00:00",
+  "generated_at": "2026-12-19T10:16:11.670999+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-770ca688c27b",
-      "title": "Arts Simfònica Jove",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/07/12-19-concert-de-nadal-agenda-web.jpg",
-      "municipality": "Olot",
-      "venue": "Teatre Principal d’Olot",
-      "category": null,
-      "description": "Viu la màgia del Nadal amb l’Arts Simfònica Jove, l’orquestra del nou talent! Sota la batuta de Josep Maria Sauret, us convidem a un concert extraordinari amb grans obres simfòniques. Els valsos, les polques, la música catalana i obres emblemàtiques del repertori simfònic seran els protagonistes per omplir l’aire d’esperit festiu. Més de cinquanta joves músics desbordaran energia dalt de l’escenari en un projecte plenament consolidat que uneix la passió de les noves generacions amb el mestratge de mentors professionals. Deixeu-vos seduir pel ritme i el virtuosisme d’aquest repertori clàssic i simfònic, interpretat amb una frescor i energia única que farà vibrar tot l’auditori. No us perdeu la cita més esperada i musical de les festes! Josep Maria Sauret: direcció",
-      "url": "https://www.olotcultura.cat/agenda/acte/arts-simfonica-jove/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-18",
-      "date_end": "2026-12-18",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "20:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-70d2a93e6f7b",
-      "title": "Concert de Cantabile cor de cambra",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/cantabile_agenda-web.jpg",
-      "municipality": "Olot",
-      "venue": "Casino Olotí",
-      "category": null,
-      "description": "Un concert de cant coral que estarà dividit en un primer bloc format per obres musicals que s’han escrit a partir de poemes de diferents autors (Maragall, Desclot, Marià Manent, Lorca, Koskenniemi). Al segon bloc s’interpretaran nadales de diversos països i tradicionals catalanes. Acompanyats al piano per Guillem Martí. Tots dirigits per Laia Santanach. Organitza: Casino Olotí",
-      "url": "https://www.olotcultura.cat/agenda/acte/concert-de-cantabile-cor-de-cambra/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-18",
-      "date_end": "2026-12-18",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "20:00"
-        }
-      ]
-    },
-    {
-      "id": "Cultura Banyoles-561e6cf93052",
-      "title": "Mar Loi & Vic Moliner",
-      "image": "https://cultura.banyoles.cat/img/image/fotos/9752.jpeg?w=1500&aoe=1&q=80&h=1000&zc=1",
-      "municipality": "Banyoles",
-      "venue": null,
-      "category": "Música",
-      "description": "Mar Loi: composició, handpan, percussió i sintetitzadors / Vic Moliner: composició baix elèctric i sintetitzadors La creadora canària establerta a Girona Mar Loi i el músic banyolí Vic Moliner fusionen el handpan amb el baix elèctric, les percussions i l’electrònica per crear un univers sonor únic. Un espai d’experimentació que obre nous paisatges sonors. Organitza: Alter Sinergies En conveni amb: Ajuntament de Banyoles",
-      "url": "https://cultura.banyoles.cat/ca/programacio/c/34163-mar-loi-vic-moliner.html",
-      "source": "Cultura Banyoles",
-      "date_start": "2026-12-18",
-      "date_end": "2026-12-18",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "20:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-5f7f13b64fcc",
-      "title": "Premis Jordi Pujiula: treballs i projectes guanyadors",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/Premis-Jordi-Pujiula-2026_agenda-web.jpg",
-      "municipality": "Olot",
-      "venue": "Espai Cràter",
-      "category": null,
-      "description": "Presentació dels treballs guanyadors dels Premis Jordi Pujiula 2026. Els guanyadors dels premis dels diferents àmbits de treballs de recerca de batxillerat i de projectes finals de cicles formatius exposaran els seus treballs. -Treballs de recerca de batxillerat: Ciències de la Salut, Ciències Naturals, Tecnologia, i Comarcal. -Projectes finals de cicles formatius: Ciències de la Salut i dels Aliments, Disseny Tècnic i Edificació, i Ciències Aplicades i Tecnologia. Ho organitza: Espai Cràter",
-      "url": "https://www.olotcultura.cat/agenda/acte/premis-jordi-pujiula-treballs-i-projectes-guanyadors/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-18",
-      "date_end": "2026-12-18",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "19:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-91b4c8c973a7",
-      "title": "Presentació i recital poètic: “Aquesta llum, escampada per l’escenari. Tatatatatata”",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/pressentacio-i-recital-de-poesia.jpg",
-      "municipality": "Olot",
-      "venue": "Llibreria Isop",
-      "category": null,
-      "description": "Conversa amb lis autoris de Palpentes (Cap de Brot), Martell Maleta Metralleta (Galerada) i Martina (LaBreu), tres poemaris que es van conèixer al certamen Salvador Iborra i que s’han publicat recentment. Les tres joves poetes, que han guanyat recentment els premis Amadeu Oller, Salvador Iborra i Francesc Garriga, s’aplegaran per parlar del que s’ha imprès i donar-li veu en un recital experimental que barrejarà les tres propostes fins que no es distingiran entre elles. Organitza: Llibreria Isop",
-      "url": "https://www.olotcultura.cat/agenda/acte/presentacio-i-recital-poetic-aquesta-llum-escampada-per-lescenari-tatatatatata/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-18",
-      "date_end": "2026-12-18",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "19:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-151f6247af5a",
-      "title": "Taller: “És Nadal i falta el teu nom”",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/es-nadal-i-falta-el-teu-nom_blog.jpg",
-      "municipality": "Olot",
-      "venue": "Hospital d’Olot i comarcal de la Garrotxa",
-      "category": null,
-      "description": "Un espai per compartir i adquirir recursos per poder afrontar aquestes festes quan estem en dol. A càrrec de Berta Galindo, psicooncòloga de la Fundació Oncolliga Girona i amb la participació de diversos testimonis. La sessió es durà a terme a l’Espai Comunitari de consultes externes de l’Hospital d’Olot. Organitza: Fundació Oncolliga i Fundació Hospital d’Olot i Comarcal de la Garrotxa",
-      "url": "https://www.olotcultura.cat/agenda/acte/taller-es-nadal-i-falta-el-teu-nom/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-18",
-      "date_end": "2026-12-18",
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "time": "19:00"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-815654082579",
       "title": "Els Pastorets d’Olot",
@@ -270,7 +156,7 @@
     {
       "id": "Olot Cultura-35275cce1117",
       "title": "Calendari d’advent de la sala infantil de la Biblioteca",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/calendari-advent_agenda-web-1.jpg",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/calendari-dadvent_guilla-lletres.jpg",
       "municipality": "Olot",
       "venue": "Biblioteca Marià Vayreda",
       "category": null,
@@ -302,6 +188,25 @@
         {
           "date": "2026-12-26",
           "time": "18:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-f28b6aacd88a",
+      "title": "EL CERCLE: cultura de club i música electrònica",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/EL-CERCLE_Premsa_Sessio04.jpg",
+      "municipality": "Olot",
+      "venue": "Club Stromboli",
+      "category": null,
+      "description": "El Cercle celebra Nadal amb una sessió especial al Club Stromboli, amb Less DJ, que presentarà una proposta progressiva, fosca i elegant, amb atmosferes que embolcallen i un groove ballable. També hi serà dj Monrø, alter ego de Ferran Valls, artista multidisciplinari de Girona amb trajectòria com a DJ des de l’any 2000, es caracteritza per combinar techno , minimal , house i tech house amb un estil eclèctic i elegant. Per últim, Claire Marshall tancarà la nit amb el seu projecte centrat en l’electrònica profunda i atmosfèrica. Organitza: EL CERCLE",
+      "url": "https://www.olotcultura.cat/agenda/acte/el-cercle-cultura-de-club-i-musica-electronica-5/",
+      "source": "Olot Cultura",
+      "date_start": "2026-12-26",
+      "date_end": "2026-12-26",
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "time": "20:00"
         }
       ]
     },
@@ -967,6 +872,25 @@
         {
           "date": "2027-01-22",
           "time": "21:30"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-2713baab54d2",
+      "title": "Presentació del llibre “Vivències i pervivències. El Noguer de Segueró”, d’Anna Vayreda i Torrent",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/vivencies-i-pervivencies.jpg",
+      "municipality": "Olot",
+      "venue": "Museu dels Sants",
+      "category": null,
+      "description": "Olot acull la presentació d’un llibre sobre la memòria del Noguer de Segueró El Museu dels Sants d’Olot acollirà la presentació de Vivències i pervivències. El Noguer de Segueró, d’Anna Vayreda i Torrent . A partir dels records que li van transmetre els avis i de la documentació conservada a l’arxiu de la casa, l’autora reconstrueix la història d’aquesta casa pairal i de les generacions que hi han viscut. El llibre recull també els testimonis d’una manera de viure en el món rural català. A la presentació hi intervindran Anna Vayreda i Torrent, autora del llibre i actual propietària del Noguer de Segueró, i dos representants de l’editorial. També hi participaran Miquel Oliveras Coll, amic i familiar de l’autora, i Joaquim Vayreda Casadevall, president de Vayreda Fundació. Després de la presentació, l’acte continuarà a Casa Vayreda, on es podrà veure un recull de fotografies del Noguer de Segueró i adquirir el llibre. Organitza: Fundació Vayreda",
+      "url": "https://www.olotcultura.cat/agenda/acte/presentacio-del-llibre-vivencies-i-pervivencies-el-noguer-de-seguero-danna-vayreda-i-torrent/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-22",
+      "date_end": "2027-01-22",
+      "sessions": [
+        {
+          "date": "2027-01-22",
+          "time": "18:30"
         }
       ]
     },
@@ -2771,7 +2695,7 @@
       "sessions": [
         {
           "date": "2027-04-16",
-          "time": "19:00"
+          "time": "17:00"
         }
       ]
     },
@@ -2809,7 +2733,7 @@
       "sessions": [
         {
           "date": "2027-04-17",
-          "time": "19:00"
+          "time": "17:00"
         }
       ]
     },
@@ -2828,7 +2752,7 @@
       "sessions": [
         {
           "date": "2027-04-18",
-          "time": "19:00"
+          "time": "17:00"
         }
       ]
     },
@@ -3578,24 +3502,24 @@
     {
       "connector": "connectors.banyoles",
       "ok": true,
-      "events_found": 6,
-      "events_published": 6,
+      "events_found": 5,
+      "events_published": 5,
       "rejected_no_valid_image": 0,
-      "with_image": 6,
-      "with_sessions": 6,
+      "with_image": 5,
+      "with_sessions": 5,
       "with_venue": 0,
-      "with_municipality": 6
+      "with_municipality": 5
     },
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 182,
-      "events_published": 182,
+      "events_found": 179,
+      "events_published": 179,
       "rejected_no_valid_image": 0,
-      "with_image": 182,
-      "with_sessions": 182,
-      "with_venue": 182,
-      "with_municipality": 182
+      "with_image": 179,
+      "with_sessions": 179,
+      "with_venue": 179,
+      "with_municipality": 179
     },
     {
       "connector": "connectors.celra",
