@@ -1,82 +1,6 @@
 {
-  "generated_at": "2026-12-19T10:16:11.670999+00:00",
+  "generated_at": "2026-12-20T10:24:36.601802+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-815654082579",
-      "title": "Els Pastorets d’Olot",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Pastorets-Catolics-2026.jpg",
-      "municipality": "Olot",
-      "venue": "Els Catòlics",
-      "category": null,
-      "description": "Els Pastorets d’Olot tornen a escena al Teatre Pere Serrat dels Catòlics amb la versió catalana de Joaquim Danès , una adaptació de l’obra original d’Ignasi Rubió i Antoni Molins, escrita l’any 1880. Una representació plena de tradició, humor i esperit nadalenc. Es recomana arribar amb un mínim de 15 minuts d’antelació. Espectacle apte per a tots els públics. Organitza: Els Catòlics",
-      "url": "https://www.olotcultura.cat/agenda/acte/els-pastorets-dolot-28/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-19",
-      "date_end": "2026-12-19",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "18:00"
-        }
-      ]
-    },
-    {
-      "id": "Cultura Banyoles-d568f0b70491",
-      "title": "L'Olivia i el terratrèmol invisible",
-      "image": "https://cultura.banyoles.cat/img/image/fotos/9922.jpeg?w=1500&aoe=1&q=80&h=1000&zc=1",
-      "municipality": "Banyoles",
-      "venue": null,
-      "category": "Teatre i dansa",
-      "description": "Direcció: Irene Iborra / Guió: Irene Iborra, Maite Carranza, Júlia Prats / Productora: Cornelius Films, S.L., Bigaro Films, S.L., Citoplasmas Stop Motion, S.L., Terremoto, A.I.E., Corporació Catalana de Mitjans Audiovisuals, S.A., Kinetic Armatures, S.L., Les Productions Vivement Lundi, Panique!, Personne N Est Parfait, RTBF / Intèrprets (veus): Emma Suárez, Abril Pujols, Ali Ahchach, Didac Cano, Ona Bagué, Idaira Azuara, Sarah Bea Irene Iborra presenta L ’ Olivia i el terratrèmol invisibl e, l’adaptació cinematogràfica de la novel·la infantil i juvenil La pel·lícula de la vida de Maite Carranza. Un drama d’animació que aborda temes com el dret a l’habitatge, la precarietat laboral o la salut mental i que s’ha consolidat com una de les propostes d’animació més originals i destacades després del seu recorregut per festivals internacionals. La pel·lícula narra la història de l’Olivia, una nena de 12 anys que veu com la seva vida colꞏlapsa quan desnonen a tota la seva família. Sense un lloc on anar, l’Olívia, el seu germà petit Tim i la seva mare Íngrid ocupen un apartament buit en un barri perifèric. Però, quan la seva mare, naturalment optimista i plena d’energia, cau en una depressió, l’Olívia es veu obligada a cuidar d’ella i d’en Tim mentre s’enfronta al seu propi terratrèmol emocional. En l’epicentre de la dificultat i quan veu com el seu món cau a troços al seu voltant, l’Olívia troba en el nou barri una nova “família”: veïns i veïnes que l’ajuden a reconstruir la seva vida i a aprendre a sobreviure els terratrèmols vital. Entre riures, plors, màgia i amistat, tots tres descobriran que són els increïbles herois quotidians de les seves pròpies vides. Perquè no sempre podem controlar què ens succeeix, però sí que podem canviar la manera de viure-­ho. L’Olivia i el terratrèmol invisible, òpera prima d’lrene Iborra, és el primer llargmetratge d’animació produït a Catalunya amb la tècnica del stop-motion i dirigit per una dona. Nominada als Premis del Cinema Europeu, als Goya i de ser guardonada al Festival d’Annecy amb el Premi de la Fundació Gan i guanyar el Premi Gaudí a millor pel·lícula d’animació, L’Olivia i el terratrèmol invisible ens convida a reflexionar sobre la capacitat de resistir i reconstruir-se davant les adversitats, tot reivindicant la imaginació com una eina poderosa per fer front a una realitat sovint injusta. Una conmovedora història que obre camins cap a noves formes de família i de resiliència.",
-      "url": "https://cultura.banyoles.cat/ca/programacio/c/34191-lolivia-i-el-terratremol-invisible.html",
-      "source": "Cultura Banyoles",
-      "date_start": "2026-12-19",
-      "date_end": "2026-12-19",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "20:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-c8bbb10ec2cb",
-      "title": "Laboratori de mons volcànics",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/laboratori-de-mons-volcanics.jpg",
-      "municipality": "Olot",
-      "venue": "Espai Cràter",
-      "category": null,
-      "description": "Què fa tan especials els volcans de la Garrotxa? En aquest taller explorarem les formes, els colors i els elements que caracteritzen el nostre paisatge volcànic. A partir d’aquesta descoberta, crearem els nostres minimons volcànics, un espai on imaginar, experimentar i crear les nostres històries volcàniques. Edat recomanada: Famílies amb infants amb edats entre 4 i 8 anys. Organitza: Espai Cràter",
-      "url": "https://www.olotcultura.cat/agenda/acte/laboratori-de-mons-volcanics-3/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-19",
-      "date_end": "2026-12-19",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "17:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-2c42fa6820b6",
-      "title": "Vermut musical: Toti Torrent Trio",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/toti-torrent-trio.jpg",
-      "municipality": "Olot",
-      "venue": "La Volianna del Parc Nou",
-      "category": null,
-      "description": "Toti Torrent Trio ens convida a descobrir un univers musical propi de la mà de Toti Torrent , guitarrista i compositor amb una llarga trajectòria dins del món del jazz. El trio centra el seu repertori en les seves pròpies composicions, obres contemporànies que fusionen influències de diferents èpoques i estils: el jazz, la música clàssica, la música brasilera i les bandes sonores cinematogràfiques . Una proposta plena de matisos, perfecta per deixar-se portar per la música i gaudir d’un vermut diferent a La Volianna. Organitza: La Volianna del parc Nou",
-      "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-toti-torrent-trio/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-19",
-      "date_end": "2026-12-19",
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "time": "12:00"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-1fec689bd809",
       "title": "Els Pastorets d’Olot",
@@ -93,25 +17,6 @@
         {
           "date": "2026-12-20",
           "time": "18:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-3e384c6f05d5",
-      "title": "Joana Cera i Bernad",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/10/Joana-Cera-i-Bernad.jpg",
-      "municipality": "Olot",
-      "venue": "Vayreda Fundació",
-      "category": null,
-      "description": "HORARI D'OBERTURA: Divendres de 17 a 20 h. Dissabtes d'11 a 14 h i de 17 a 20 h. Diumenges i festius d'11 a 14 h.",
-      "url": "https://www.olotcultura.cat/agenda/acte/joana-cera-i-bernad/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-20",
-      "date_end": "2026-12-20",
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "20:00"
         }
       ]
     },
@@ -2657,7 +2562,7 @@
       "sessions": [
         {
           "date": "2027-04-15",
-          "time": "17:00"
+          "time": "16:30"
         }
       ]
     },
@@ -2695,7 +2600,7 @@
       "sessions": [
         {
           "date": "2027-04-16",
-          "time": "17:00"
+          "time": "16:30"
         }
       ]
     },
@@ -2733,7 +2638,7 @@
       "sessions": [
         {
           "date": "2027-04-17",
-          "time": "17:00"
+          "time": "16:30"
         }
       ]
     },
@@ -2752,7 +2657,7 @@
       "sessions": [
         {
           "date": "2027-04-18",
-          "time": "17:00"
+          "time": "16:30"
         }
       ]
     },
@@ -3502,24 +3407,24 @@
     {
       "connector": "connectors.banyoles",
       "ok": true,
-      "events_found": 5,
-      "events_published": 5,
+      "events_found": 4,
+      "events_published": 4,
       "rejected_no_valid_image": 0,
-      "with_image": 5,
-      "with_sessions": 5,
+      "with_image": 4,
+      "with_sessions": 4,
       "with_venue": 0,
-      "with_municipality": 5
+      "with_municipality": 4
     },
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 179,
-      "events_published": 179,
+      "events_found": 175,
+      "events_published": 175,
       "rejected_no_valid_image": 0,
-      "with_image": 179,
-      "with_sessions": 179,
-      "with_venue": 179,
-      "with_municipality": 179
+      "with_image": 175,
+      "with_sessions": 175,
+      "with_venue": 175,
+      "with_municipality": 175
     },
     {
       "connector": "connectors.celra",
