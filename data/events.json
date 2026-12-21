@@ -1,25 +1,6 @@
 {
-  "generated_at": "2026-12-20T10:24:36.601802+00:00",
+  "generated_at": "2026-12-21T12:02:41.456558+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-1fec689bd809",
-      "title": "Els Pastorets d’Olot",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Pastorets-Catolics-2026.jpg",
-      "municipality": "Olot",
-      "venue": "Els Catòlics",
-      "category": null,
-      "description": "Els Pastorets d’Olot tornen a escena al Teatre Pere Serrat dels Catòlics amb la versió catalana de Joaquim Danès , una adaptació de l’obra original d’Ignasi Rubió i Antoni Molins, escrita l’any 1880. Una representació plena de tradició, humor i esperit nadalenc. Es recomana arribar amb un mínim de 15 minuts d’antelació. Espectacle apte per a tots els públics. Organitza: Els Catòlics",
-      "url": "https://www.olotcultura.cat/agenda/acte/els-pastorets-dolot-29-2/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-20",
-      "date_end": "2026-12-20",
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "time": "18:00"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-124efbc24557",
       "title": "Recital de poesia: Maria-Mercè Marçal: la dona sense duanes",
@@ -253,7 +234,7 @@
       "title": "Ballada de sardanes: La primera ballada de l’any",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2025/03/sardanes-colles.jpg",
       "municipality": "Olot",
-      "venue": "Firal Activitat gratuïta Activitat gratuïta",
+      "venue": "Firal Activitat gratuïta Organitza: Agrupació sardanista de la Garrotxa Activitat gratuïta",
       "category": null,
       "description": null,
       "url": "https://www.olotcultura.cat/agenda/acte/ballada-de-sardanes-la-primera-ballada-de-lany/",
@@ -1252,6 +1233,25 @@
         {
           "date": "2027-02-06",
           "time": "22:00"
+        }
+      ]
+    },
+    {
+      "id": "Celrà Cultura-5e78da6198fa",
+      "title": "Sit",
+      "image": "https://www.celracultura.cat/img/image/fotos/2024.jpeg?w=1200&aoe=1&q=80&h=800&zc=1",
+      "municipality": "Celrà",
+      "venue": "Teatre L'Ateneu",
+      "category": "Teatre",
+      "description": "Dins delPrograma \"Coneguem els nostres creadors/es 2027\" Actuació de laSeeds Company, la junior Company de CobosMika a l'Ateneu de Celrà a les 18'30. El mateix dia a l'EMDC Olga Cobos imparteix dues classes magistral: 11.30 a13.00 alumnat de 8 a 13 anys i de 16:00 a 17;30 alumnat a partir de 14 iadults. Amb aquesta jornada realitzem la cloenda del programa que s'inicia al'EMDC l'11 de gener amb una exposició sobre la companyia i diversos visionats oberts al públic en general.",
+      "url": "https://www.celracultura.cat/ca/agenda-entrades/c/716-sit.html",
+      "source": "Celrà Cultura",
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-06",
+      "sessions": [
+        {
+          "date": "2027-02-06",
+          "time": "18:30"
         }
       ]
     },
@@ -3246,7 +3246,7 @@
       "sessions": [
         {
           "date": "2027-06-17",
-          "time": "18:00"
+          "time": "19:00"
         }
       ]
     },
@@ -3265,7 +3265,7 @@
       "sessions": [
         {
           "date": "2027-06-18",
-          "time": "18:00"
+          "time": "19:00"
         }
       ]
     },
@@ -3303,7 +3303,7 @@
       "sessions": [
         {
           "date": "2027-06-19",
-          "time": "18:00"
+          "time": "19:00"
         }
       ]
     },
@@ -3418,24 +3418,24 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 175,
-      "events_published": 175,
+      "events_found": 174,
+      "events_published": 174,
       "rejected_no_valid_image": 0,
-      "with_image": 175,
-      "with_sessions": 175,
-      "with_venue": 175,
-      "with_municipality": 175
+      "with_image": 174,
+      "with_sessions": 174,
+      "with_venue": 174,
+      "with_municipality": 174
     },
     {
       "connector": "connectors.celra",
       "ok": true,
-      "events_found": 0,
-      "events_published": 0,
+      "events_found": 1,
+      "events_published": 1,
       "rejected_no_valid_image": 0,
-      "with_image": 0,
-      "with_sessions": 0,
-      "with_venue": 0,
-      "with_municipality": 0
+      "with_image": 1,
+      "with_sessions": 1,
+      "with_venue": 1,
+      "with_municipality": 1
     }
   ]
 }
