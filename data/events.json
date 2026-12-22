@@ -1,25 +1,6 @@
 {
-  "generated_at": "2026-12-21T12:02:41.456558+00:00",
+  "generated_at": "2026-12-22T11:52:12.731701+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-124efbc24557",
-      "title": "Recital de poesia: Maria-Mercè Marçal: la dona sense duanes",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/recital-de-poesia-Maria-Merce-Marcal_blog.jpg",
-      "municipality": "Olot",
-      "venue": "Sala El Torín",
-      "category": null,
-      "description": "El recital de poesia de Nadal, que ja és tradició, serà obert a tothom i anirà a càrrec dels alumnes de l’Institut Montsacopa. Aquest recital, amb muntatge audiovisual, consistirà en una selecció antològica de poemes de la Maria-Mercè Marçal. Organitza: Institut Montsacopa",
-      "url": "https://www.olotcultura.cat/agenda/acte/recital-de-poesia-maria-merce-marcal-la-dona-sense-duanes/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-21",
-      "date_end": "2026-12-21",
-      "sessions": [
-        {
-          "date": "2026-12-21",
-          "time": "19:30"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-d800bd955979",
       "title": "Laboratori de mons volcànics",
@@ -3418,13 +3399,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 174,
-      "events_published": 174,
+      "events_found": 173,
+      "events_published": 173,
       "rejected_no_valid_image": 0,
-      "with_image": 174,
-      "with_sessions": 174,
-      "with_venue": 174,
-      "with_municipality": 174
+      "with_image": 173,
+      "with_sessions": 173,
+      "with_venue": 173,
+      "with_municipality": 173
     },
     {
       "connector": "connectors.celra",
