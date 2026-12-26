@@ -1,25 +1,6 @@
 {
-  "generated_at": "2026-12-25T11:43:39.548662+00:00",
+  "generated_at": "2026-12-26T11:12:27.241381+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-c1193c2b686a",
-      "title": "Concert de Sant Esteve",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2020/08/Sardanes_.jpg",
-      "municipality": "Olot",
-      "venue": "Sala El Torín Activitat gratuïta Amb la cobla La Principal d’Olot. Organitza: Agrupació Sardanista Olot Activitat gratuïta",
-      "category": null,
-      "description": null,
-      "url": "https://www.olotcultura.cat/agenda/acte/concert-de-sant-esteve-4/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-26",
-      "date_end": "2026-12-26",
-      "sessions": [
-        {
-          "date": "2026-12-26",
-          "time": "18:00"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-f28b6aacd88a",
       "title": "EL CERCLE: cultura de club i música electrònica",
@@ -3361,13 +3342,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 171,
-      "events_published": 171,
+      "events_found": 170,
+      "events_published": 170,
       "rejected_no_valid_image": 0,
-      "with_image": 171,
-      "with_sessions": 171,
-      "with_venue": 171,
-      "with_municipality": 171
+      "with_image": 170,
+      "with_sessions": 170,
+      "with_venue": 170,
+      "with_municipality": 170
     },
     {
       "connector": "connectors.celra",
