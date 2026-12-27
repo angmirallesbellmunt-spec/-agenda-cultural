@@ -1,44 +1,6 @@
 {
-  "generated_at": "2026-12-26T11:12:27.241381+00:00",
+  "generated_at": "2026-12-27T11:21:48.058174+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-f28b6aacd88a",
-      "title": "EL CERCLE: cultura de club i música electrònica",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/EL-CERCLE_Premsa_Sessio04.jpg",
-      "municipality": "Olot",
-      "venue": "Club Stromboli",
-      "category": null,
-      "description": "El Cercle celebra Nadal amb una sessió especial al Club Stromboli, amb Less DJ, que presentarà una proposta progressiva, fosca i elegant, amb atmosferes que embolcallen i un groove ballable. També hi serà dj Monrø, alter ego de Ferran Valls, artista multidisciplinari de Girona amb trajectòria com a DJ des de l’any 2000, es caracteritza per combinar techno , minimal , house i tech house amb un estil eclèctic i elegant. Per últim, Claire Marshall tancarà la nit amb el seu projecte centrat en l’electrònica profunda i atmosfèrica. Organitza: EL CERCLE",
-      "url": "https://www.olotcultura.cat/agenda/acte/el-cercle-cultura-de-club-i-musica-electronica-5/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-26",
-      "date_end": "2026-12-26",
-      "sessions": [
-        {
-          "date": "2026-12-26",
-          "time": "20:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-5b2f984f7d1b",
-      "title": "Els Pastorets d’Olot",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/10/pastorets-orfeo_guilla_agenda-web.jpg",
-      "municipality": "Olot",
-      "venue": "Orfeó Popular Olotí",
-      "category": null,
-      "description": "Les companyies teatrals de l’Orfeó Popular Olotí tornen a portar a escena Els Pastorets d’Olot , una de les representacions tradicionals de les festes de Nadal. Sota la direcció de Marta Puig i Alba Soler. Organitza: Orfeó Popular Olotí",
-      "url": "https://www.olotcultura.cat/agenda/acte/els-pastorest-dolot/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-26",
-      "date_end": "2026-12-26",
-      "sessions": [
-        {
-          "date": "2026-12-26",
-          "time": "19:00"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-3be07054398a",
       "title": "Els Pastorets d’Olot",
@@ -93,25 +55,6 @@
         {
           "date": "2026-12-27",
           "time": "18:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-4bbca0285de9",
-      "title": "Vermut musical: La Veu del Bosc",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/la-veu-del-bosc_blog.jpg",
-      "municipality": "Olot",
-      "venue": "La Volianna del Parc Nou",
-      "category": null,
-      "description": "La Veu del Bosc és cançó d’autor en català de desenvolupament personal, amb un estil únic que combina rumba, folk, música electrònica i mil influències amb un rap poètic carregat de valors i ètica. Des de l’Empordà, Narcís Massa construeix una cançó en directe amb un pedal de loop , en un concert ple d’alegria que inspira el públic a créixer i a estimar. Organitza: La Volianna del Parc Nou",
-      "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-la-veu-del-bosc/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-27",
-      "date_end": "2026-12-27",
-      "sessions": [
-        {
-          "date": "2026-12-27",
-          "time": "12:00"
         }
       ]
     },
@@ -3170,7 +3113,7 @@
       "sessions": [
         {
           "date": "2027-06-17",
-          "time": "19:00"
+          "time": "18:00"
         }
       ]
     },
@@ -3189,7 +3132,7 @@
       "sessions": [
         {
           "date": "2027-06-18",
-          "time": "19:00"
+          "time": "18:00"
         }
       ]
     },
@@ -3227,7 +3170,7 @@
       "sessions": [
         {
           "date": "2027-06-19",
-          "time": "19:00"
+          "time": "18:00"
         }
       ]
     },
@@ -3342,13 +3285,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 170,
-      "events_published": 170,
+      "events_found": 167,
+      "events_published": 167,
       "rejected_no_valid_image": 0,
-      "with_image": 170,
-      "with_sessions": 170,
-      "with_venue": 170,
-      "with_municipality": 170
+      "with_image": 167,
+      "with_sessions": 167,
+      "with_venue": 167,
+      "with_municipality": 167
     },
     {
       "connector": "connectors.celra",
