@@ -1,63 +1,6 @@
 {
-  "generated_at": "2026-12-27T11:21:48.058174+00:00",
+  "generated_at": "2026-12-28T13:26:25.903964+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-3be07054398a",
-      "title": "Els Pastorets d’Olot",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/09/Pastorets-Catolics-2026.jpg",
-      "municipality": "Olot",
-      "venue": "Els Catòlics",
-      "category": null,
-      "description": "Els Pastorets d’Olot tornen a escena al Teatre Pere Serrat dels Catòlics amb la versió catalana de Joaquim Danès , una adaptació de l’obra original d’Ignasi Rubió i Antoni Molins, escrita l’any 1880. Una representació plena de tradició, humor i esperit nadalenc. Es recomana arribar amb un mínim de 15 minuts d’antelació. Espectacle apte per a tots els públics. Organitza: Els Catòlics",
-      "url": "https://www.olotcultura.cat/agenda/acte/els-pastorets-dolot-30-2/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-27",
-      "date_end": "2026-12-27",
-      "sessions": [
-        {
-          "date": "2026-12-27",
-          "time": "18:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-c559a8950caf",
-      "title": "Els Pastorets d’Olot",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/10/pastorets-orfeo_guilla_agenda-web.jpg",
-      "municipality": "Olot",
-      "venue": "Orfeó Popular Olotí",
-      "category": null,
-      "description": "Les companyies teatrals de l’Orfeó Popular Olotí tornen a portar a escena Els Pastorets d’Olot , una de les representacions tradicionals de les festes de Nadal. Sota la direcció de Marta Puig i Alba Soler. Organitza: Orfeó Popular Olotí",
-      "url": "https://www.olotcultura.cat/agenda/acte/els-pastorest-dolot-2/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-27",
-      "date_end": "2026-12-27",
-      "sessions": [
-        {
-          "date": "2026-12-27",
-          "time": "19:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-7fde732b2f81",
-      "title": "La xerinola de Nadal",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/11/XERINOLA-AGENDA-WEB.png",
-      "municipality": "Olot",
-      "venue": "Sala El Torín",
-      "category": null,
-      "description": "La Xerinola de Nadal és un concert pensat per recuperar i posar en valor les nadales tradicionals —i alguna altra proposta no tan habitual— cantades íntegrament en català. L’espectacle reunirà sobre l’escenari una selecció d’artistes de la Garrotxa per donar nova vida al repertori d’aquestes dates d’una manera propera i participativa. Com a cap de cartell i col·laboració especial d’aquesta edició a Olot, es comptarà amb la presència d’en Quim Carandell , cantant de la Ludwig Band. També hi participarà la Tura Sala , finalista de la 4a edició d’Eufòria; el grup de Riudaura Aram , i el músic olotí Tutu . L’acte estarà conduït per la Mònica Font .",
-      "url": "https://www.olotcultura.cat/agenda/acte/la-xerinola-de-nadal/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-27",
-      "date_end": "2026-12-27",
-      "sessions": [
-        {
-          "date": "2026-12-27",
-          "time": "18:00"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-3e30adc1ed74",
       "title": "Minerals que fan història",
@@ -3113,7 +3056,7 @@
       "sessions": [
         {
           "date": "2027-06-17",
-          "time": "18:00"
+          "time": "19:00"
         }
       ]
     },
@@ -3132,7 +3075,7 @@
       "sessions": [
         {
           "date": "2027-06-18",
-          "time": "18:00"
+          "time": "19:00"
         }
       ]
     },
@@ -3170,7 +3113,7 @@
       "sessions": [
         {
           "date": "2027-06-19",
-          "time": "18:00"
+          "time": "19:00"
         }
       ]
     },
@@ -3285,13 +3228,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 167,
-      "events_published": 167,
+      "events_found": 164,
+      "events_published": 164,
       "rejected_no_valid_image": 0,
-      "with_image": 167,
-      "with_sessions": 167,
-      "with_venue": 167,
-      "with_municipality": 167
+      "with_image": 164,
+      "with_sessions": 164,
+      "with_venue": 164,
+      "with_municipality": 164
     },
     {
       "connector": "connectors.celra",
