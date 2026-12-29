@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:26:25.903964+00:00",
+  "generated_at": "2026-12-29T12:48:55.209689+00:00",
   "events": [
     {
       "id": "Olot Cultura-3e30adc1ed74",
@@ -378,6 +378,25 @@
         {
           "date": "2027-01-12",
           "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Olot Cultura-dd4174cd26b9",
+      "title": "Presentació de l’Agenda Llatinoamericana 2027",
+      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/agenda-llatinoamericana_web.jpg",
+      "municipality": "Olot",
+      "venue": "Casino Olotí",
+      "category": null,
+      "description": "Una vegada més, tenim el goig de presentar a Olot l’Agenda Llatinoamericana. Enguany el tema de l’Agenda és “Defensar la mare terra per salvar la vida”. La presentació anirà a càrrec del Sr. Llorenç Carreras, membre de la Comissió de l’Agenda, també intervindran durant l’acte el Sr. Josué Alemán, coordinador internacional de l’Agenda Llatinoamericana Mundial, Carrie Dorca, col·laboradora, i la Sra. Imma Muñoz, regidora d’Acció Social i Cooperació, Salut, Coordinació de Barris i Règim Intern, de la ciutat. En el seu gènere, l’Agenda és el llibre llatinoamericà més difós cada any dins i fora d’aquest continent. Un anuari d’esperança; un manual de companyia per anar creant “l’altra mundialitat”; un recull de memòria històrica de la militància; una antologia de solidaritat i creativitat, i una eina pedagògica per a l’educació, la comunicació i l’acció social populars. Organitza: Amics de les Lletres Garrotxines",
+      "url": "https://www.olotcultura.cat/agenda/acte/presentacio-de-lagenda-llatinoamericana-2027/",
+      "source": "Olot Cultura",
+      "date_start": "2027-01-12",
+      "date_end": "2027-01-12",
+      "sessions": [
+        {
+          "date": "2027-01-12",
+          "time": "18:00"
         }
       ]
     },
@@ -3228,13 +3247,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 164,
-      "events_published": 164,
+      "events_found": 165,
+      "events_published": 165,
       "rejected_no_valid_image": 0,
-      "with_image": 164,
-      "with_sessions": 164,
-      "with_venue": 164,
-      "with_municipality": 164
+      "with_image": 165,
+      "with_sessions": 165,
+      "with_venue": 165,
+      "with_municipality": 165
     },
     {
       "connector": "connectors.celra",
