@@ -1,25 +1,6 @@
 {
-  "generated_at": "2026-12-29T12:48:55.209689+00:00",
+  "generated_at": "2026-12-30T12:04:14.789860+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-3e30adc1ed74",
-      "title": "Minerals que fan història",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/minerals-que-fan-historia.jpg",
-      "municipality": "Olot",
-      "venue": "Espai Cràter",
-      "category": null,
-      "description": "Des de la prehistòria, els minerals i les seves propietats han despertat la curiositat de les persones i han tingut un paper fonamental en el desenvolupament de les societats. En aquest taller descobrirem quins minerals s’amaguen en els objectes quotidians i coneixerem els impactes ambientals i socials de la seva extracció. Finalment, ens posarem en la pell d’enginyers i enginyeres per dissenyar un nou invent a partir de roques i minerals. Edat recomanada: Famílies amb infants amb edats entre 8 i 12 anys. Organitza: Espai Cràter",
-      "url": "https://www.olotcultura.cat/agenda/acte/minerals-que-fan-historia-4/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-29",
-      "date_end": "2026-12-29",
-      "sessions": [
-        {
-          "date": "2026-12-29",
-          "time": "16:30"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-de2bd91ffd53",
       "title": "L’Home dels Nassos",
@@ -2391,7 +2372,7 @@
       "sessions": [
         {
           "date": "2027-04-15",
-          "time": "16:30"
+          "time": "10:00"
         }
       ]
     },
@@ -2429,7 +2410,7 @@
       "sessions": [
         {
           "date": "2027-04-16",
-          "time": "16:30"
+          "time": "10:30"
         }
       ]
     },
@@ -2467,7 +2448,7 @@
       "sessions": [
         {
           "date": "2027-04-17",
-          "time": "16:30"
+          "time": "10:30"
         }
       ]
     },
@@ -2486,7 +2467,7 @@
       "sessions": [
         {
           "date": "2027-04-18",
-          "time": "16:30"
+          "time": "10:30"
         }
       ]
     },
@@ -3247,13 +3228,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 165,
-      "events_published": 165,
+      "events_found": 164,
+      "events_published": 164,
       "rejected_no_valid_image": 0,
-      "with_image": 165,
-      "with_sessions": 165,
-      "with_venue": 165,
-      "with_municipality": 165
+      "with_image": 164,
+      "with_sessions": 164,
+      "with_venue": 164,
+      "with_municipality": 164
     },
     {
       "connector": "connectors.celra",
