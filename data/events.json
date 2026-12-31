@@ -1,25 +1,6 @@
 {
-  "generated_at": "2026-12-30T12:04:14.789860+00:00",
+  "generated_at": "2026-12-31T12:36:45.385951+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-de2bd91ffd53",
-      "title": "L’Home dels Nassos",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2025/11/home-dels-nassos-guilla.jpg",
-      "municipality": "Olot",
-      "venue": "Església de Sant Esteve",
-      "category": null,
-      "description": "L’Home dels Nassos es passejarà pel centre de la ciutat acompanyat de música en directe i repartirà monedes de xocolata pels més petits. El trobareu a partir de les 11 h del matí, davant de la Basílica de Sant Esteve d’Olot, es podrà adquirir la làmina solidària a la parada. Ho organitza: Centre d’Iniciatives Turístiques d’Olot",
-      "url": "https://www.olotcultura.cat/agenda/acte/lhome-dels-nassos-3/",
-      "source": "Olot Cultura",
-      "date_start": "2026-12-31",
-      "date_end": "2026-12-31",
-      "sessions": [
-        {
-          "date": "2026-12-31",
-          "time": "11:00"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-220787e00d7e",
       "title": "Ballada de sardanes: La primera ballada de l’any",
@@ -3228,13 +3209,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 164,
-      "events_published": 164,
+      "events_found": 163,
+      "events_published": 163,
       "rejected_no_valid_image": 0,
-      "with_image": 164,
-      "with_sessions": 164,
-      "with_venue": 164,
-      "with_municipality": 164
+      "with_image": 163,
+      "with_sessions": 163,
+      "with_venue": 163,
+      "with_municipality": 163
     },
     {
       "connector": "connectors.celra",
