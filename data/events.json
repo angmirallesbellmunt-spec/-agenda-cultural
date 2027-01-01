@@ -1,44 +1,6 @@
 {
-  "generated_at": "2026-12-31T12:36:45.385951+00:00",
+  "generated_at": "2027-01-01T13:03:45.238221+00:00",
   "events": [
-    {
-      "id": "Olot Cultura-220787e00d7e",
-      "title": "Ballada de sardanes: La primera ballada de l’any",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2025/03/sardanes-colles.jpg",
-      "municipality": "Olot",
-      "venue": "Firal Activitat gratuïta Organitza: Agrupació sardanista de la Garrotxa Activitat gratuïta",
-      "category": null,
-      "description": null,
-      "url": "https://www.olotcultura.cat/agenda/acte/ballada-de-sardanes-la-primera-ballada-de-lany/",
-      "source": "Olot Cultura",
-      "date_start": "2027-01-01",
-      "date_end": "2027-01-01",
-      "sessions": [
-        {
-          "date": "2027-01-01",
-          "time": "11:30"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-968a5196e97f",
-      "title": "Vermut musical: Paxofon",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/paxofon_blog.jpg",
-      "municipality": "Olot",
-      "venue": "La Volianna del Parc Nou",
-      "category": null,
-      "description": "Cantautor gironí que alterna la presentació del seu projecte propi de folk rock d’autor i el nou treball discogràfic amb aquest espectacle de versions acústiques. Amb guitarra acústica, veu o harmònica, prepara al gust un còctel d’energia i sensibilitat que s’adapta a les necessitats del moment amb un repertori ampli que parteix de clàssics internacionals del pop i rock de tots els temps fins a temes més actuals d’àmbit nacional. Des de Neil Young, Beatles o Johnny Cash, passant per Bob Marley, David Bowie, The Police, fins a Oasis, Jason Mraz o Mclan, Fito, Los Rodriguez o Sopa de Cabra, Joan Colomo… Organitza: La Volianna del Parc Nou",
-      "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-paxofon/",
-      "source": "Olot Cultura",
-      "date_start": "2027-01-01",
-      "date_end": "2027-01-01",
-      "sessions": [
-        {
-          "date": "2027-01-01",
-          "time": "12:00"
-        }
-      ]
-    },
     {
       "id": "Olot Cultura-21e124322694",
       "title": "Campament reial",
@@ -74,6 +36,25 @@
         {
           "date": "2027-01-02",
           "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Celrà Cultura-bb2a496d5dc2",
+      "title": "Pastorets de Celrà",
+      "image": "https://www.celracultura.cat/img/image/fotos/2001.jpeg?w=1200&aoe=1&q=80&h=800&zc=1",
+      "municipality": "Celrà",
+      "venue": "Teatre L'Ateneu",
+      "category": "Teatre",
+      "description": "L'Associació de Pastorets de Celrà fa més d'una dècada que actuem, gaudim i organitzem els pastorets, una obra de teatre folklòrica i còmica per celebrar el Nadal, les nostres festivitats d'hivern, seguint una tradició molt arrelada al nostre territori. Ho fem des del poble i de manera voluntària, som celranenques joves i celranencs grans, som petits i no tant, però al final us convidem a riure amb nosaltres els dies de les representacions i que vingueu l'any vinent als assajos.",
+      "url": "https://www.celracultura.cat/ca/agenda-entrades/c/707-pastorets-de-celra.html",
+      "source": "Celrà Cultura",
+      "date_start": "2027-01-02",
+      "date_end": "2027-01-02",
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "time": "18:00"
         }
       ]
     },
@@ -131,6 +112,25 @@
         {
           "date": "2027-01-03",
           "time": "19:00"
+        }
+      ]
+    },
+    {
+      "id": "Celrà Cultura-cf2491e23000",
+      "title": "Pastorets de Celrà",
+      "image": "https://www.celracultura.cat/img/image/fotos/2001.jpeg?w=1200&aoe=1&q=80&h=800&zc=1",
+      "municipality": "Celrà",
+      "venue": "Teatre L'Ateneu",
+      "category": "Teatre",
+      "description": "L'Associació de Pastorets de Celrà fa més d'una dècada que actuem, gaudim i organitzem els pastorets, una obra de teatre folklòrica i còmica per celebrar el Nadal, les nostres festivitats d'hivern, seguint una tradició molt arrelada al nostre territori. Ho fem des del poble i de manera voluntària, som celranenques joves i celranencs grans, som petits i no tant, però al final us convidem a riure amb nosaltres els dies de les representacions i que vingueu l'any vinent als assajos.",
+      "url": "https://www.celracultura.cat/ca/agenda-entrades/c/708-pastorets-de-celra.html",
+      "source": "Celrà Cultura",
+      "date_start": "2027-01-03",
+      "date_end": "2027-01-03",
+      "sessions": [
+        {
+          "date": "2027-01-03",
+          "time": "12:00"
         }
       ]
     },
@@ -1180,6 +1180,25 @@
       ]
     },
     {
+      "id": "Celrà Cultura-3fa47f0e64c2",
+      "title": "Sense lluna",
+      "image": "https://www.celracultura.cat/img/image/fotos/2023.jpeg?w=1200&aoe=1&q=80&h=800&zc=1",
+      "municipality": "Celrà",
+      "venue": "Teatre L'Ateneu",
+      "category": "Teatre",
+      "description": "Capvespre. Una noia espera la lluna cantant i tocant els seus instruments per crear l’harmonia de la nit. Quan la música creix, la lluna creix. Quan la música es torna fosca, la lluna s’apaga. Un mussol i un llop acompanyen aquest dolç moviment del vaivé de la lluna. Negra nit. Sense lluna. Sense lluna és una reflexió sobre l’harmonia i l’equilibri universal a través de la música. Les fases lunars representen al·legòricament el cicle de la vida. Reivindiquem el moment sense lluna com a bonic i necessari. La foscor simbolitza la introspecció, la reflexió i la calma. Quina emoció ens envaeix quan estem en aquest moment fràgil del Sense lluna? Un espectacle sense text on la música és el llenguatge per comunicar els sentiments i les emocions que ens guien en aquest viatge evocador. Delicadesa visual i música en directe. Una oportunitat ideal per endinsar-nos en la bellesa i la màgia de la nit. Espectacle recomanat a partir d'1 any.",
+      "url": "https://www.celracultura.cat/ca/agenda-entrades/c/717-sense-lluna.html",
+      "source": "Celrà Cultura",
+      "date_start": "2027-02-14",
+      "date_end": "2027-02-14",
+      "sessions": [
+        {
+          "date": "2027-02-14",
+          "time": "12:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-29c5e8e7f998",
       "title": "“Gaza, les seves càmeres, els nostres ulls”",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/gaza-les-seves-cameres-els-nostres-ulls.jpg",
@@ -1560,6 +1579,25 @@
       ]
     },
     {
+      "id": "Celrà Cultura-3a0e5945f1b3",
+      "title": "La Dharma a un pam",
+      "image": "https://www.celracultura.cat/img/image/fotos/2022.jpeg?w=1200&aoe=1&q=80&h=800&zc=1",
+      "municipality": "Celrà",
+      "venue": "Teatre L'Ateneu",
+      "category": "Teatre",
+      "description": "“La Dharma a un pam” és un espectacle de la Companyia Elèctrica Dharma concebut com un concert íntim i proper, on el públic envolta literalment els músics, creant una atmosfera de gran complicitat i proximitat emocional. L’actuació s’allunya del format de gran escenari i es transforma en una experiència pensada per viure’s a tocar dels músics i el repertori s’adapta a aquest context especial, oferint una selecció de temes emblemàtics en versions més íntimes i que permeten redescobrir la seva música des d’una nova perspectiva. L’espectacle convida l’espectador a una vivència musical única, propera, emocional i plena de complicitat, que connecta directament amb l’essència de la Dharma i amb la força evocadora de les seves melodies.",
+      "url": "https://www.celracultura.cat/ca/agenda-entrades/c/718-la-dharma-a-un-pam.html",
+      "source": "Celrà Cultura",
+      "date_start": "2027-02-27",
+      "date_end": "2027-02-27",
+      "sessions": [
+        {
+          "date": "2027-02-27",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-0cbde34d3f96",
       "title": "Taller familiar: Minerals que fan història",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/minerals-que-fan-historia.jpg",
@@ -1917,6 +1955,44 @@
         {
           "date": "2027-03-13",
           "time": "10:00"
+        }
+      ]
+    },
+    {
+      "id": "Celrà Cultura-f00c67b39172",
+      "title": "Teoria King Kong",
+      "image": "https://www.celracultura.cat/img/image/fotos/2021.jpeg?w=1200&aoe=1&q=80&h=800&zc=1",
+      "municipality": "Celrà",
+      "venue": "Teatre L'Ateneu",
+      "category": "Teatre",
+      "description": "La companyia La Virgueria porta a Celrà l’assaig icònic de Virginie Despentes transformat en un monòleg directe i colpidor interpretat per Maria Pau Pigem.",
+      "url": "https://www.celracultura.cat/ca/agenda-entrades/c/719-teoria-king-kong.html",
+      "source": "Celrà Cultura",
+      "date_start": "2027-03-13",
+      "date_end": "2027-03-13",
+      "sessions": [
+        {
+          "date": "2027-03-13",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Celrà Cultura-1b243f3d2143",
+      "title": "Fe de rutes",
+      "image": "https://www.celracultura.cat/img/image/fotos/2020.jpeg?w=1200&aoe=1&q=80&h=800&zc=1",
+      "municipality": "Celrà",
+      "venue": "Teatre L'Ateneu",
+      "category": "Teatre",
+      "description": "Fe de rutes, en homenatge al poeta Joan Brossa, és un espectacle en què Toti torna a l’escenari per redescobrir-se a través del seu pallasso més naïf i de disciplines com la pintura, la música, la ceràmica, la màgia o el teatre d’objectes. Amb humor surrealista i una poètica inspirada en el circ brossià, l’espectacle traça les rutes d’una vida i converteix cada gest, respiració i mirada en poesia capaç d’emocionar l’espectador.",
+      "url": "https://www.celracultura.cat/ca/agenda-entrades/c/720-fe-de-rutes.html",
+      "source": "Celrà Cultura",
+      "date_start": "2027-03-14",
+      "date_end": "2027-03-14",
+      "sessions": [
+        {
+          "date": "2027-03-14",
+          "time": "18:00"
         }
       ]
     },
@@ -2301,6 +2377,25 @@
       ]
     },
     {
+      "id": "Celrà Cultura-f8cb39206946",
+      "title": "Cobla in blue",
+      "image": "https://www.celracultura.cat/img/image/fotos/2018.jpeg?w=1200&aoe=1&q=80&h=800&zc=1",
+      "municipality": "Celrà",
+      "venue": "Teatre L'Ateneu",
+      "category": "Teatre",
+      "description": null,
+      "url": "https://www.celracultura.cat/ca/agenda-entrades/c/722-cobla-in-blue.html",
+      "source": "Celrà Cultura",
+      "date_start": "2027-04-11",
+      "date_end": "2027-04-11",
+      "sessions": [
+        {
+          "date": "2027-04-11",
+          "time": "18:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-d1b27303d8d9",
       "title": "El nostre refugi galàctic",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/Refugi-galactic-agenda-web.jpg",
@@ -2392,6 +2487,25 @@
         {
           "date": "2027-04-16",
           "time": "10:30"
+        }
+      ]
+    },
+    {
+      "id": "Celrà Cultura-16ebc6395a37",
+      "title": "L'estiueig",
+      "image": "https://www.celracultura.cat/img/image/fotos/2017.jpeg?w=1200&aoe=1&q=80&h=800&zc=1",
+      "municipality": "Celrà",
+      "venue": "Teatre L'Ateneu",
+      "category": "Teatre",
+      "description": "Els Pirates Teatre adapten la trilogia de La villeggiatura de Carlo Goldoni, una de les comèdies més vives i desimboltes del popular dramaturg venecià. A través del creuament de dues famílies disposades a fer l’estiueig més fastuós possible, Goldoni retrata el xoc entre les velles tradicions i les noves modes sempre canviants amb el seu estil directe i popular.",
+      "url": "https://www.celracultura.cat/ca/agenda-entrades/c/723-lestiueig.html",
+      "source": "Celrà Cultura",
+      "date_start": "2027-04-17",
+      "date_end": "2027-04-17",
+      "sessions": [
+        {
+          "date": "2027-04-17",
+          "time": "20:00"
         }
       ]
     },
@@ -2506,6 +2620,25 @@
         {
           "date": "2027-04-24",
           "time": "20:00"
+        }
+      ]
+    },
+    {
+      "id": "Celrà Cultura-00d666a418bc",
+      "title": "Mala herba sempre creix",
+      "image": "https://www.celracultura.cat/img/image/fotos/2016.jpeg?w=1200&aoe=1&q=80&h=800&zc=1",
+      "municipality": "Celrà",
+      "venue": "Teatre L'Ateneu",
+      "category": "Teatre",
+      "description": "A partir de la idea que les males herbes són les veus oblidades del territori, aquesta peça immersiva convida els infants a entrar en una nova oralitat: una manera d’escoltar, percebre i relacionar-se amb el lloc que connecta amb l’arrel de totes les cultures. L’experiència culmina en un ritual col·lectiu, coreogràfic i sonor, on els infants activen l’espai públic, donant veu al territori. Edat recomanada: a partir de 7 anys. activitat que es fa amb infant i acompanyant adult.",
+      "url": "https://www.celracultura.cat/ca/agenda-entrades/c/724-mala-herba-sempre-creix.html",
+      "source": "Celrà Cultura",
+      "date_start": "2027-04-25",
+      "date_end": "2027-04-25",
+      "sessions": [
+        {
+          "date": "2027-04-25",
+          "time": "11:00"
         }
       ]
     },
@@ -2947,6 +3080,25 @@
       ]
     },
     {
+      "id": "Cultura Banyoles-4f2e22605534",
+      "title": "Les Fourchettes",
+      "image": "https://cultura.banyoles.cat/img/image/fotos/10377.png?w=1500&aoe=1&q=80&h=1000&zc=1&f=png",
+      "municipality": "Banyoles",
+      "venue": null,
+      "category": "Música",
+      "description": "Paula Sánchez-Valverde, soprano | Elena Ribera, soprano | Sara López, contralt | Elia Piera, contralt Les Fourchettes és un quartet vocal de Barcelona, format per quatre cantants procedents de diferents disciplines (la música clàssica, el musical, el jazz i el gòspel) unides per la música vocal. Inspirades en l’estil close harmony i els grups vocals femenins de les dècades de 1940, 1950 i 1960, el seu repertori reivindica amb irreverència el Barbershop, un gènere tradicionalment masculí amb el qual reinterpreten des d’estàndards de jazz a versions pop-rock modern. Les Fourchettes inicien la seva trajectòria el 2015, actuant en petites sales emblemàtiques com El Milano Jazzclub, la sala Voilà o el Búho Real, a Madrid. Poc després, amb el seu primer espectacle, fan el salt cap a festivals de la talla de Jardins de Pedralbes, Vinyasons, Girona A Capella o el festival internacional Moscow Spring a Cappella. El 2017 debuten en el concurs nacional de Barbershop (SABS) i són guardonades amb el premi a millor quartet novell. El 2018 aconsegueixen la medalla de bronze i l’any següent es proclamen guanyadores, convertint-se en el primer quartet femení que rep l’or en aquesta categoria. El 2023 Les Fourchettes es classifiquen per a la categoria internacional i obtenen la segona posició. Les avalen més de 100 concerts per tot Catalunya i part d’Espanya, així com diverses aparicions en programes de ràdio i televisió. Organitza: Joventuts Musicals de Banyoles En conveni amb: Ajuntament de Banyoles",
+      "url": "https://cultura.banyoles.cat/ca/programacio/c/34260-les-fourchettes.html",
+      "source": "Cultura Banyoles",
+      "date_start": "2027-06-05",
+      "date_end": "2027-06-05",
+      "sessions": [
+        {
+          "date": "2027-06-05",
+          "time": "20:00"
+        }
+      ]
+    },
+    {
       "id": "Olot Cultura-8cb3c40b0a59",
       "title": "Taller de cistelleria",
       "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/taller-cistelleria-museu-sants-2027.jpg",
@@ -3198,35 +3350,35 @@
     {
       "connector": "connectors.banyoles",
       "ok": true,
-      "events_found": 4,
-      "events_published": 4,
+      "events_found": 5,
+      "events_published": 5,
       "rejected_no_valid_image": 0,
-      "with_image": 4,
-      "with_sessions": 4,
+      "with_image": 5,
+      "with_sessions": 5,
       "with_venue": 0,
-      "with_municipality": 4
+      "with_municipality": 5
     },
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 163,
-      "events_published": 163,
+      "events_found": 161,
+      "events_published": 161,
       "rejected_no_valid_image": 0,
-      "with_image": 163,
-      "with_sessions": 163,
-      "with_venue": 163,
-      "with_municipality": 163
+      "with_image": 161,
+      "with_sessions": 161,
+      "with_venue": 161,
+      "with_municipality": 161
     },
     {
       "connector": "connectors.celra",
       "ok": true,
-      "events_found": 1,
-      "events_published": 1,
+      "events_found": 10,
+      "events_published": 10,
       "rejected_no_valid_image": 0,
-      "with_image": 1,
-      "with_sessions": 1,
-      "with_venue": 1,
-      "with_municipality": 1
+      "with_image": 10,
+      "with_sessions": 10,
+      "with_venue": 10,
+      "with_municipality": 10
     }
   ]
 }
