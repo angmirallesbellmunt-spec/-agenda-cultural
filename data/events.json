@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:03:45.238221+00:00",
+  "generated_at": "2027-01-02T11:41:05.510678+00:00",
   "events": [
     {
       "id": "Olot Cultura-21e124322694",
@@ -55,25 +55,6 @@
         {
           "date": "2027-01-02",
           "time": "18:00"
-        }
-      ]
-    },
-    {
-      "id": "Olot Cultura-1dfdeb6a6c76",
-      "title": "Vermut musical: Dos a la carta",
-      "image": "https://www.olotcultura.cat/wp-content/uploads/2026/12/2-a-la-carta_blog.jpg",
-      "municipality": "Olot",
-      "venue": "La Volianna del Parc Nou",
-      "category": null,
-      "description": "Dos a la carta és un projecte de versions en format acústic pensat per aquells que volen formar part de l’espectacle. El duet a cada concert presenta un menú musical on el públic pot escollir què vol escoltar. Després de 12 anys de trajectòria musical amb el grup The Blackiss s’endinsen en un espectacle més proper, més ampli i on el públic se sent més involucrat. Dins el seu llarg repertori hi pots trobar versions de Lady Gaga, John Lennon, Jarabe de palo, Gipsy Kings, Dover, Alanis Morissette, Los Manolos, Monica Naranjo, Maná, Natalie Imbruglia, La oreja de Van Gogh, Queen… i molts més! Organitza: La Volianna del Parc Nou",
-      "url": "https://www.olotcultura.cat/agenda/acte/vermut-musical-dos-a-la-carta/",
-      "source": "Olot Cultura",
-      "date_start": "2027-01-02",
-      "date_end": "2027-01-02",
-      "sessions": [
-        {
-          "date": "2027-01-02",
-          "time": "12:00"
         }
       ]
     },
@@ -3361,13 +3342,13 @@
     {
       "connector": "connectors.olot",
       "ok": true,
-      "events_found": 161,
-      "events_published": 161,
+      "events_found": 160,
+      "events_published": 160,
       "rejected_no_valid_image": 0,
-      "with_image": 161,
-      "with_sessions": 161,
-      "with_venue": 161,
-      "with_municipality": 161
+      "with_image": 160,
+      "with_sessions": 160,
+      "with_venue": 160,
+      "with_municipality": 160
     },
     {
       "connector": "connectors.celra",
